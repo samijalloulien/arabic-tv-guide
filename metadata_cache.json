@@ -82307,6 +82307,66 @@
       "stadium_city": null,
       "stadium_image": null,
       "color": null
+    },
+    "14 12 26": {
+      "tv": 3,
+      "name_en": null,
+      "badge": null,
+      "jersey": null,
+      "stadium": null,
+      "stadium_city": null,
+      "stadium_image": null,
+      "color": null
+    },
+    "nba cup": {
+      "tv": 3,
+      "name_en": "NBA Cup",
+      "badge": null,
+      "jersey": null,
+      "stadium": null,
+      "stadium_city": null,
+      "stadium_image": null,
+      "color": null
+    },
+    "fifa world cup u 17": {
+      "tv": 3,
+      "name_en": "FIFA World Cup",
+      "badge": "https://commons.wikimedia.org/wiki/Special:FilePath/FIFA%20World%20Cup%20Trophy%20photo%20by%20Djuradj%20Vujcic.jpg?width=200",
+      "jersey": null,
+      "stadium": null,
+      "stadium_city": null,
+      "stadium_image": null,
+      "color": null
+    },
+    "qatar cup 2026": {
+      "tv": 3,
+      "name_en": "Qatar Cup 2026",
+      "badge": null,
+      "jersey": null,
+      "stadium": null,
+      "stadium_city": null,
+      "stadium_image": null,
+      "color": null
+    },
+    "2026 2027 ep 14": {
+      "tv": 3,
+      "name_en": null,
+      "badge": null,
+      "jersey": null,
+      "stadium": null,
+      "stadium_city": null,
+      "stadium_image": null,
+      "color": null
+    },
+    "albacete": {
+      "tv": 3,
+      "name_en": "Albacete",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/17oqja1616436316.png",
+      "jersey": null,
+      "stadium": "Estadio Carlos Belmonte",
+      "stadium_city": null,
+      "stadium_image": null,
+      "color": null
     }
   },
   "_leagues": {
@@ -183436,6 +183496,3141 @@
     "trailer_url": null,
     "seasons_count": 1,
     "episodes_count": 20,
+    "status": "Ended",
+    "content_type": "series"
+  },
+  "تين تايتنز، غو_2023": null,
+  "ترنسفورمرز ايرثسبارك_2022": null,
+  "غابات المعرفه_": null,
+  "ذا توم اند جيري شوه_": null,
+  "بالعربيه cn_2005": null,
+  "سكوبي دوو فرانكريبي_2014": null,
+  "هومستيد ريسكيو هوم سويت هومستيد_": null,
+  "كوموول اير 999_": null,
+  "champions league matchday 6 arsenal press conference_": null,
+  "fifa women s world cup 2027 final draw_": null,
+  "al hassila 14 12 26_": null,
+  "special interview 14 12 26_": null,
+  "special report 14 12 26_": null,
+  "the summary 1 14 12 26_": null,
+  "اكستريم كار هوردرز_": null,
+  "بيغ فيش مان_": null,
+  "كلير هستوري_2013": null,
+  "تحدي البناء في البراري_": null,
+  "تكا عربي_": null,
+  "شارل ديغول عملاق البحر_": null,
+  "بيوتي كوين ميردرز_": null,
+  "ذا لايز ذات بايند_2019": null,
+  "الكونت دي مونتي كريستو_": null,
+  "هندسه العالم_": null,
+  "عالم الالعاب_": null,
+  "ساحه المعركه_": {
+    "fv": 10,
+    "tmdb_id": 51512,
+    "tmdb_media": "tv",
+    "tmdb_title": "Battlefield Friends",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Battlefield Friends",
+        "overview": "Adventures and misadventures, ups and downs of three friends and a \"noob\" playing the popular video game Battlefield.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": null,
+    "original_title": "Battlefield Friends",
+    "poster": "https://image.tmdb.org/t/p/w500/wk0hdkWwhsFHrtEo4lpbh1hDOuk.jpg",
+    "backdrop": null,
+    "description": "",
+    "rating": 9.4,
+    "vote_count": 5,
+    "age_rating": null,
+    "year": "2012",
+    "release_date": "2012-01-27",
+    "genres": [
+      "رسوم متحركة",
+      "كوميديا"
+    ],
+    "country": "الولايات المتحدة",
+    "language": "الإنجليزية",
+    "director": "Neebs Gaming",
+    "cast": [
+      {
+        "name": "Jon Etheridge",
+        "character": "Engineer (voice)",
+        "profile_image": null
+      },
+      {
+        "name": "Nate Panning",
+        "character": "Medic (voice)",
+        "profile_image": null
+      },
+      {
+        "name": "Tony Schnur",
+        "character": "Sniper (voice)",
+        "profile_image": null
+      },
+      {
+        "name": "Brent Triplett",
+        "character": "Noob (voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/nkXaF2oegQkgGZjWPtZ4FlscHSx.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=eSsc1K27gek",
+    "seasons_count": 7,
+    "episodes_count": 91,
+    "status": "Ended",
+    "content_type": "animation"
+  },
+  "اميركا الاسيويه_": null,
+  "سوبرمان iv ذا كويست فور بيس_1987": null,
+  "نعمه الافوكاتو_": {
+    "fv": 10,
+    "tmdb_id": 246925,
+    "tmdb_media": "tv",
+    "tmdb_title": "نعمة الافوكاتو",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Ne'ma, The Lawyer",
+        "overview": "Madly in love with her no-good husband, a skilled lawyer goes above and beyond to help him. But when she discovers he’s cheating on her, she plots her revenge.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 51,
+    "original_title": "نعمة الافوكاتو",
+    "poster": "https://image.tmdb.org/t/p/w500/c68sx6jwADFWnjSWdxKcpiH5yLi.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/tmeptl3o7eLzVEWVJE7NfmIuT2f.jpg",
+    "description": "في إطار درامي، تعمل المحامية الشابة الطموحة (نعمة) على مساندة زوجها الفاشل كي ينجح في حياته، لكن حياتها تنقلب رأسًا على عقب بعد اكتشافها خيانته لها، وتحاول الانتقام منه.",
+    "rating": 9,
+    "vote_count": 2,
+    "age_rating": null,
+    "year": "2024",
+    "release_date": "2024-03-11",
+    "genres": [
+      "دراما"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "محمد سامي",
+    "cast": [
+      {
+        "name": "مي عمر",
+        "character": "نعمة",
+        "profile_image": "https://image.tmdb.org/t/p/w185/52e4H8J66b2jMBSt9SrlQgisirB.jpg"
+      },
+      {
+        "name": "أحمد زاهر",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/hbhHnt2G2FBFS3HNfwjGc0klL5O.jpg"
+      },
+      {
+        "name": "أروى جودة",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/j4G85Ddx2E0Lr6zXNcviCx9jkFs.jpg"
+      },
+      {
+        "name": "كمال أبو رية",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/1EktBy2LmZjKaldAjBObiISq4D8.jpg"
+      },
+      {
+        "name": "سلوى عثمان",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/75uA46kdbm9GdmR3a6TK2S8lFEC.jpg"
+      },
+      {
+        "name": "سامي مغاوري",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/675TmIEoWDqpHYF5BCe0moimtXr.jpg"
+      },
+      {
+        "name": "لبنى ونس",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/nG3TOOaWYsBpLEWjo12VrydCaMQ.jpg"
+      },
+      {
+        "name": "عماد زيادة",
+        "character": null,
+        "profile_image": null
+      },
+      {
+        "name": "طارق النهري",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/h1vFZ7tTQ0i3c7p4xHavvuDi0FC.jpg"
+      },
+      {
+        "name": "أحمد ماجد",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/5gyyXeaAybTfO9pDQgV5clqqgIS.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=aQjTbPBgPSE",
+    "seasons_count": 1,
+    "episodes_count": 16,
+    "status": "Ended",
+    "content_type": "series"
+  },
+  "ام رجا_": {
+    "fv": 10,
+    "tmdb_id": 314104,
+    "tmdb_media": "tv",
+    "tmdb_title": "أم رجا",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Um Raja",
+        "overview": "A Gulf family drama following a resilient matriarch whose strength anchors a community facing shifting loyalties, hidden tensions, and generational conflict. As personal struggles collide with tradition, Um Raja becomes the moral center holding her family together while confronting choices that test identity, honor, and the bonds that define them.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": null,
+    "original_title": "أم رجا",
+    "poster": "https://image.tmdb.org/t/p/w500/g2jYDj5vpl7FnNmee87h1C5Epoj.jpg",
+    "backdrop": null,
+    "description": "مستوحى من أحداث حقيقية في كويت الخمسينيات، يروي العمل قصة امرأة تواجه قسوة المجتمع وتحديات الحياة بعد طلاقها. تزداد معاناتها حين يتعرض ابنها لسرقة غامضة، ما يدخلها في دوامة من الصراعات لإثبات حقه واستعادة كرامتها.",
+    "rating": 8,
+    "vote_count": 1,
+    "age_rating": null,
+    "year": "2026",
+    "release_date": "2026-02-18",
+    "genres": [],
+    "country": "السعودية",
+    "language": "العربية",
+    "director": null,
+    "cast": [],
+    "trailer_url": null,
+    "seasons_count": 1,
+    "episodes_count": 1,
+    "status": "Returning Series",
+    "content_type": "series"
+  },
+  "في محطه مصر_": {
+    "fv": 10,
+    "tmdb_id": 57408,
+    "tmdb_media": "movie",
+    "tmdb_title": "في محطة مصر",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "At Cairo's Railway Station",
+        "overview": "Reda, a young salesperson meets Malak in the railway station who asks him to play the role of her husband before her rich parents who live in Upper Egypt.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 103,
+    "original_title": "في محطة مصر",
+    "poster": "https://image.tmdb.org/t/p/w500/fjbdAIEDGPgu1Lod2I4G6hmvgcn.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/elqnjE1wMU34IkeMn6O5E3Zaapz.jpg",
+    "description": "تدور أحداث الفيلم حول شخص بسيط تخرج من الجامعة ويعاني من البطالة وخلال عمله كمندوب مبيعات تعرف على فتاة تطلب منه المساعدة بأن يدعي أنه زوجها أمام أسرتها الثرية التي تقطن في الصعيد.",
+    "rating": 6.5,
+    "vote_count": 34,
+    "age_rating": "PG-13",
+    "year": "2006",
+    "release_date": "2006-08-14",
+    "genres": [
+      "كوميديا",
+      "رومنسية",
+      "دراما"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "أحمد نادر جلال",
+    "cast": [
+      {
+        "name": "كريم عبدالعزيز",
+        "character": "رضا",
+        "profile_image": "https://image.tmdb.org/t/p/w185/2BOyYiFfU1nCPjehs2RCCTmXIxu.jpg"
+      },
+      {
+        "name": "منة شلبي",
+        "character": "ملك",
+        "profile_image": "https://image.tmdb.org/t/p/w185/oxX093z8VFpDUTDTR0T0WFaMIos.jpg"
+      },
+      {
+        "name": "لطفي لبيب",
+        "character": "والد ملك",
+        "profile_image": "https://image.tmdb.org/t/p/w185/guGZ0Xv4csBj10ipPlQAgf0yq6o.jpg"
+      },
+      {
+        "name": "إنعام سالوسة",
+        "character": "جدة ملك",
+        "profile_image": "https://image.tmdb.org/t/p/w185/bbvYQgJBUXDOUkkoZ609kgFD9wD.jpg"
+      },
+      {
+        "name": "زيزي مصطفى",
+        "character": "والدة ملك",
+        "profile_image": "https://image.tmdb.org/t/p/w185/iOIwzGDMa4gwnr3IJJ3X8HUwa74.jpg"
+      },
+      {
+        "name": "سعيد طرابيك",
+        "character": "عبده",
+        "profile_image": "https://image.tmdb.org/t/p/w185/4oFrjTGPqio4pOxmEDD1RBYLfwV.jpg"
+      },
+      {
+        "name": "ساندي علي",
+        "character": "سهى - خطيبة شقيق ملك",
+        "profile_image": "https://image.tmdb.org/t/p/w185/gpTGA2AKaQrJ9Tonb6Wd2IkB6B2.jpg"
+      },
+      {
+        "name": "إدوارد",
+        "character": "شقيق ملك",
+        "profile_image": "https://image.tmdb.org/t/p/w185/4zMVIGh9IQoDiTWvEy9i2lGYCZA.jpg"
+      },
+      {
+        "name": "فايق عزب",
+        "character": "ابو رضا",
+        "profile_image": "https://image.tmdb.org/t/p/w185/8jU5KOHyaMTxiIKK9YE6E9cJNsO.jpg"
+      },
+      {
+        "name": "بلال فضل",
+        "character": "مجدي صاحب محل الفيديو",
+        "profile_image": "https://image.tmdb.org/t/p/w185/gcvl4OggZEVvDjEe755AGak5px3.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "معكم علي الهواء هايم عبدالدايم_": null,
+  "البوسطجي_": {
+    "fv": 10,
+    "tmdb_id": 258767,
+    "tmdb_media": "movie",
+    "tmdb_title": "البوسطجي",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "The Postman",
+        "overview": "Abbas, a resident of Cairo, is appointed by the government to hold the office of supervisor in a post office in a small village in Upper Egypt.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 114,
+    "original_title": "البوسطجي",
+    "poster": "https://image.tmdb.org/t/p/w500/njH1PU2nAYa5yvrJAmwRGmvxqFo.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/eZS4it7T69m6mstZhZdGSVdDbSU.jpg",
+    "description": "ينقل البوسطجي عباس من القاهرة إلى قرية كوم النحل بمحافظة أسيوط ليتولى مسئولية مكتب البريد في القرية، وهناك يحاول أن يتآلف مع الحياة هناك حتى يصل به الحال للتلصص على محتوى الرسائل.",
+    "rating": 6.6,
+    "vote_count": 14,
+    "age_rating": null,
+    "year": "1968",
+    "release_date": "1968-04-15",
+    "genres": [
+      "دراما"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "حسين كمال",
+    "cast": [
+      {
+        "name": "شكري سرحان",
+        "character": "Abbas",
+        "profile_image": "https://image.tmdb.org/t/p/w185/aDtuqqgvwAMkmbjVK4jFhKDaLPr.jpg"
+      },
+      {
+        "name": "زيزي مصطفى",
+        "character": "Gamila",
+        "profile_image": "https://image.tmdb.org/t/p/w185/iOIwzGDMa4gwnr3IJJ3X8HUwa74.jpg"
+      },
+      {
+        "name": "صلاح منصور",
+        "character": "Gamilas father",
+        "profile_image": null
+      },
+      {
+        "name": "سهير المرشدي",
+        "character": "Naasa",
+        "profile_image": "https://image.tmdb.org/t/p/w185/m63cmGbvdPO4ZXzNyDD82H6IHeR.jpg"
+      },
+      {
+        "name": "حسن مصطفى",
+        "character": "Semeda",
+        "profile_image": "https://image.tmdb.org/t/p/w185/AwjOe9xr4saKbCxAvFFoZggyUCS.jpg"
+      },
+      {
+        "name": "سيف عبد الرحمن",
+        "character": "khalil",
+        "profile_image": "https://image.tmdb.org/t/p/w185/6yt65PM6dGwOaarKt9xXdZ8z1gf.jpg"
+      },
+      {
+        "name": "عبدالغني قمر",
+        "character": "Abul samee wahdan",
+        "profile_image": "https://image.tmdb.org/t/p/w185/7w9JefNQqdML24ZvEkj2XftaPH9.jpg"
+      },
+      {
+        "name": "ناهد سمير",
+        "character": "halema",
+        "profile_image": "https://image.tmdb.org/t/p/w185/cIVm4BJ9pNiYAZmnUxvkFmSKuQP.jpg"
+      },
+      {
+        "name": "مشيرة إسماعيل",
+        "character": "Soher",
+        "profile_image": "https://image.tmdb.org/t/p/w185/qHEsQkgOhojuAGYyebwIElIQCV2.jpg"
+      },
+      {
+        "name": "إحسان شريف",
+        "character": "Om Ahmed",
+        "profile_image": "https://image.tmdb.org/t/p/w185/2cKujbcmpDjhaJCX1LeY3TkukXD.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "emm el banet_": null,
+  "انا الحقير 2_": null,
+  "ماذا يحدث لاحقا_": null,
+  "لي_": {
+    "fv": 10,
+    "tmdb_id": 575923,
+    "tmdb_media": "movie",
+    "tmdb_title": "لي وحدي",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Only Mine",
+        "overview": "Tormented and left for dead by a scorned lover, a woman finds the strength within herself to recover and retaliate against her abuser.",
+        "tagline": "Once his, always his."
+      },
+      "fr": {
+        "title": "Ma fille, harcelée et laissée pour morte",
+        "overview": "Dans la petite ville de Crestwater Hills, Julie, une serveuse, fait la connaissance de David, un nouvel agent et protègé de Doos, chef de la police. Elle ne tarde pas à tomber amoureuse de lui...",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 88,
+    "original_title": "Only Mine",
+    "poster": "https://image.tmdb.org/t/p/w500/1EbeDRaqYTpkw35ntQGlskuak1c.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/zwHCbRtJy1qGhZVgoUFAIedFAmu.jpg",
+    "description": "عندما يُصبح الشرطيّ الجذّاب الذي تواعده رجلًا مهووسًا بمطاردتها، يتعيّن على فتاة من بلدة صغيرة النجاة بنفسها من أساليبه المميتة.",
+    "rating": 5.2,
+    "vote_count": 138,
+    "age_rating": "PG-13",
+    "year": "2019",
+    "release_date": "2019-01-15",
+    "genres": [
+      "إثارة",
+      "دراما",
+      "فيلم تلفازي"
+    ],
+    "country": "الولايات المتحدة",
+    "language": "الإنجليزية",
+    "director": "Michael Civille",
+    "cast": [
+      {
+        "name": "Amber Midthunder",
+        "character": "Julie Dillon",
+        "profile_image": "https://image.tmdb.org/t/p/w185/f8VWGyaIS38NkDIzQ2hapXKt0N5.jpg"
+      },
+      {
+        "name": "Brett Zimmerman",
+        "character": "David Barragan",
+        "profile_image": "https://image.tmdb.org/t/p/w185/wAjRzvfKYEp4DkNYxZfaYZGwDvA.jpg"
+      },
+      {
+        "name": "Chris Browning",
+        "character": "Chief Dodd",
+        "profile_image": "https://image.tmdb.org/t/p/w185/jKsUctww9FbZXlY04kyzIM0tBse.jpg"
+      },
+      {
+        "name": "Claudia Ferri",
+        "character": "Karen Dillon",
+        "profile_image": "https://image.tmdb.org/t/p/w185/mWFY9va5C9w7MRZZzfd0nGk0i1r.jpg"
+      },
+      {
+        "name": "Walter Fauntleroy",
+        "character": "Sergeant Miller",
+        "profile_image": "https://image.tmdb.org/t/p/w185/1NzHLxNzqmJkLVrd3r3CfG7ImMw.jpg"
+      },
+      {
+        "name": "Lorenzo James Henrie",
+        "character": "Tommy",
+        "profile_image": "https://image.tmdb.org/t/p/w185/gVpGy64FmvdvpKG8tbwa89SGyBX.jpg"
+      },
+      {
+        "name": "Ashley Holliday Tavares",
+        "character": "Suzanne",
+        "profile_image": "https://image.tmdb.org/t/p/w185/2txviQnztRylSonuhioDVAwQjfP.jpg"
+      },
+      {
+        "name": "Ellen Wroe",
+        "character": "Gail",
+        "profile_image": "https://image.tmdb.org/t/p/w185/eg2OBANrQRSbXxHTsm4fRxuDlcF.jpg"
+      },
+      {
+        "name": "Jonna Walsh",
+        "character": "Alicia",
+        "profile_image": "https://image.tmdb.org/t/p/w185/lpPQ2TULvT9cW4Uj6xA7OTuZpYU.jpg"
+      },
+      {
+        "name": "Ashly Kay Monei",
+        "character": "Kinsey",
+        "profile_image": null
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=GZTbXEkOW_c",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "هوكوم_": {
+    "fv": 10,
+    "tmdb_id": 1430077,
+    "tmdb_media": "movie",
+    "tmdb_title": "Hokum",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Hokum",
+        "overview": "When novelist Ohm Bauman retreats to a remote inn to scatter his parents' ashes, he is consumed by tales of a witch haunting the honeymoon suite. Disturbing visions and a shocking disappearance forces him to confront dark corners of his past.",
+        "tagline": "We've been expecting you."
+      },
+      "fr": {
+        "title": null,
+        "overview": "Peinant à terminer son dernier roman, l'Américain Ohm Bauman décide de se rendre en Irlande afin de s'acquitter d'une promesse longtemps différée: répandre les cendres de ses parents à proximité de l'hôtel où le couple avait passé son voyage de noces. Peu après son inscription dans ce même établissement, l'écrivain apprend de la bouche de la barmaid Fiona que la suite nuptiale, interdite d'accès, serait hantée par une sorcière. Quand la jeune employée disparaît mystérieusement, et que des soupçons pèsent sur un vieil homme au passé tragique vivant dans le bois voisin, Bauman ouvre sa propre enquête.",
+        "tagline": "Nous t'attendions"
+      }
+    },
+    "tagline": null,
+    "runtime": 108,
+    "original_title": "Hokum",
+    "poster": "https://image.tmdb.org/t/p/w500/jHKPnRPjX16Itl2jhfv3Ay4J6vL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/arNKUmatyuAjDsO8y3BNfu7jJZc.jpg",
+    "description": "عندما ينعزل الروائي أوم بومان في نُزل ناءٍ لينثر رماد والديه، تسيطر عليه حكايات عن ساحرة تطارد نزلاء جناح شهر العسل. لكن الرؤى المزعجة وحالة اختفاء صادمة تجبره على مواجهة الزوايا المظلمة من ماضيه",
+    "rating": 6.8,
+    "vote_count": 1133,
+    "age_rating": "R",
+    "year": "2026",
+    "release_date": "2026-04-29",
+    "genres": [
+      "رعب",
+      "إثارة"
+    ],
+    "country": "الولايات المتحدة",
+    "language": "الإنجليزية",
+    "director": "Damian McCarthy",
+    "cast": [
+      {
+        "name": "ادم سكوت",
+        "character": "Ohm Bauman",
+        "profile_image": "https://image.tmdb.org/t/p/w185/b82C29R6fGiPoqIglQ4lzS6q2YX.jpg"
+      },
+      {
+        "name": "Peter Coonan",
+        "character": "Mal",
+        "profile_image": "https://image.tmdb.org/t/p/w185/4CIPj53v871Gwwyean91BhXesfW.jpg"
+      },
+      {
+        "name": "ديفيد ويلموت",
+        "character": "Jerry",
+        "profile_image": "https://image.tmdb.org/t/p/w185/epb46N0iJyAmSOguMdFn6qQGSsy.jpg"
+      },
+      {
+        "name": "Florence Ordesh",
+        "character": "Fiona",
+        "profile_image": "https://image.tmdb.org/t/p/w185/vOSd53O4QOjZUl9U8LIP84lrvGk.jpg"
+      },
+      {
+        "name": "Michael Patric",
+        "character": "Fergal",
+        "profile_image": "https://image.tmdb.org/t/p/w185/mHbEIuUbc9wuqDRhVgLn4hnxVvn.jpg"
+      },
+      {
+        "name": "Will O'Connell",
+        "character": "Alby / Jack (The Jackass)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/9aQlrstSFoKQdsCigFWQibyfZhW.jpg"
+      },
+      {
+        "name": "Brendan Conroy",
+        "character": "Cob",
+        "profile_image": "https://image.tmdb.org/t/p/w185/pUyjqFWqBERIW0wIJkxwgvfq1VY.jpg"
+      },
+      {
+        "name": "Ezra Carlisle",
+        "character": "Boy",
+        "profile_image": "https://image.tmdb.org/t/p/w185/9R5EmE7JOU703wl43si2wMwp0MP.jpg"
+      },
+      {
+        "name": "Austin Amelio",
+        "character": "Conquistador",
+        "profile_image": "https://image.tmdb.org/t/p/w185/y4QTXuSSmD99n8dinMiTRBkUnAp.jpg"
+      },
+      {
+        "name": "Mallory Adams",
+        "character": "Ohm's Mother",
+        "profile_image": "https://image.tmdb.org/t/p/w185/c5CdKuNTubd0kZUA7oNizY7my8Z.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=qU_i5e48KzQ",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "بوغونيا_": {
+    "fv": 10,
+    "tmdb_id": 701387,
+    "tmdb_media": "movie",
+    "tmdb_title": "بوغونيا",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Bugonia",
+        "overview": "Two conspiracy obsessed young men kidnap the high-powered CEO of a major company, convinced that she is an alien intent on destroying planet Earth.",
+        "tagline": "Of all the abductions, this one is different."
+      },
+      "fr": {
+        "title": null,
+        "overview": "Deux jeunes hommes obsédés par les théories du complot kidnappent la PDG d’une grande entreprise, convaincus qu’elle est une extraterrestre déterminée à détruire la planète Terre.",
+        "tagline": "Est-elle humaine ou extraterrestre ?"
+      }
+    },
+    "tagline": null,
+    "runtime": 118,
+    "original_title": "Bugonia",
+    "poster": "https://image.tmdb.org/t/p/w500/42g0voL0ctcTNNGwV0c1EroCToZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/tN3pTxkQoP96wtaEahYuRVdUWb2.jpg",
+    "description": "شابان مهووسان بنظريات المؤامرة يختطفان الرئيسة التنفيذية القوية لشركة كبرى، مقتنعين بأنها كائن فضائي عازم على تدمير كوكب الأرض.",
+    "rating": 7.3,
+    "vote_count": 2696,
+    "age_rating": "R",
+    "year": "2025",
+    "release_date": "2025-10-23",
+    "genres": [
+      "خيال علمي",
+      "إثارة",
+      "كوميديا"
+    ],
+    "country": "الولايات المتحدة",
+    "language": "الإنجليزية",
+    "director": "يورجوس لانثيموس",
+    "cast": [
+      {
+        "name": "إيما ستون",
+        "character": "Michelle",
+        "profile_image": "https://image.tmdb.org/t/p/w185/mstXxlDqhoK0s0molsNpskJ1wLH.jpg"
+      },
+      {
+        "name": "جيسي بليمنز",
+        "character": "Teddy",
+        "profile_image": "https://image.tmdb.org/t/p/w185/v6WBJbm02mfzLhs8zeUzFRDtoly.jpg"
+      },
+      {
+        "name": "Aidan Delbis",
+        "character": "Don",
+        "profile_image": "https://image.tmdb.org/t/p/w185/k9xKpm9cVryO3dgdsyxvC46FyBW.jpg"
+      },
+      {
+        "name": "Stavros Halkias",
+        "character": "Casey",
+        "profile_image": "https://image.tmdb.org/t/p/w185/ifNnV7bO0DHzDEn1Dr5lKYW1mkp.jpg"
+      },
+      {
+        "name": "أليسيا سيلفرستون",
+        "character": "Sandy",
+        "profile_image": "https://image.tmdb.org/t/p/w185/pyxqkP4i0ubVdoRe5hoiiiwkHkb.jpg"
+      },
+      {
+        "name": "J. Carmen Galindez Barrera",
+        "character": "Ricky / Security Guard",
+        "profile_image": "https://image.tmdb.org/t/p/w185/2ktCkWgexsBTbh0UFsbdKoHX4D1.jpg"
+      },
+      {
+        "name": "Marc T. Lewis",
+        "character": "Tony",
+        "profile_image": "https://image.tmdb.org/t/p/w185/6WOS0OTGlAh61cpRBtEgclZrrop.jpg"
+      },
+      {
+        "name": "Vanessa Eng",
+        "character": "Corey",
+        "profile_image": "https://image.tmdb.org/t/p/w185/3HYU97U1wKR9byRBvu5SVpvifeH.jpg"
+      },
+      {
+        "name": "Cedric Dumornay",
+        "character": "Chris",
+        "profile_image": "https://image.tmdb.org/t/p/w185/t8YtnWbZV8To3PGLE6xHUB6o8Sm.jpg"
+      },
+      {
+        "name": "Momma Cherri",
+        "character": "Tina",
+        "profile_image": null
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=7VBigr-JHB0",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "افلام عيد الميلاد_": null,
+  "رغده متوحشه_": {
+    "fv": 10,
+    "tmdb_id": 546922,
+    "tmdb_media": "movie",
+    "tmdb_title": "رغدة متوحشة",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Savage Raghda",
+        "overview": "Ismail Desperate to support his son, after Ghada His ex-wife leaves,  he  uses his talent with makeup to dress up as a woman to try out for a part in a commercial.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 90,
+    "original_title": "رغدة متوحشة",
+    "poster": "https://image.tmdb.org/t/p/w500/7mSAUtjBMdyWYgq8GQSnxmgLFTQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/5lmxzmT4s66TjEJSmJWHMtat027.jpg",
+    "description": "عندما يعلم إسماعيل وهو شاب يعمل بأحد مراكز التجميل أن مخرج إعلانات يبحث عن وجه جديد، يحول نفسه إلى فتاة ليشارك في تصوير الإعلان.",
+    "rating": 3.7,
+    "vote_count": 13,
+    "age_rating": null,
+    "year": "2018",
+    "release_date": "2018-01-06",
+    "genres": [
+      "عائلي",
+      "كوميديا"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "محمود كريم",
+    "cast": [
+      {
+        "name": "رامز جلال",
+        "character": "إسماعيل الجارحي (رغدة)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/AtDCtYZBTswr4OXJVwvZOhrPUbj.jpg"
+      },
+      {
+        "name": "ريهام حجاج",
+        "character": "رانيا فهمي",
+        "profile_image": "https://image.tmdb.org/t/p/w185/u6AZlKahgCROJo18G5hWgp7jBdg.jpg"
+      },
+      {
+        "name": "بيومي فؤاد",
+        "character": "أدهم العشري",
+        "profile_image": "https://image.tmdb.org/t/p/w185/79rD72T50i6tohSW9OLrahNExjP.jpg"
+      },
+      {
+        "name": "محمد ثروت",
+        "character": "جريشة",
+        "profile_image": "https://image.tmdb.org/t/p/w185/3uqttDmL1KH7811E3plwINeGtUs.jpg"
+      },
+      {
+        "name": "أحمد فتحي",
+        "character": "سامح",
+        "profile_image": "https://image.tmdb.org/t/p/w185/mZtqVj2TP0qyrdsRZB8WwYeFKrq.jpg"
+      },
+      {
+        "name": "إنتصار",
+        "character": "يسرا",
+        "profile_image": "https://image.tmdb.org/t/p/w185/ljvthYcSu8we0v2CZ1511Dl5LUL.jpg"
+      },
+      {
+        "name": "نسرين أمين",
+        "character": "Ghada",
+        "profile_image": "https://image.tmdb.org/t/p/w185/xOqnEsfAEgZrAXS3MzgKDVGmywS.jpg"
+      },
+      {
+        "name": "دينا محسن",
+        "character": "عفت - مدرسة الباص",
+        "profile_image": "https://image.tmdb.org/t/p/w185/1kSwB3v1wc1jCBhCAIgqHVrEDwD.jpg"
+      },
+      {
+        "name": "سامي مغاوري",
+        "character": "د. ماهر العجاتي",
+        "profile_image": "https://image.tmdb.org/t/p/w185/675TmIEoWDqpHYF5BCe0moimtXr.jpg"
+      },
+      {
+        "name": "حمدي الوزير",
+        "character": "أيقونة التحرش",
+        "profile_image": "https://image.tmdb.org/t/p/w185/kbiEEFAYH4m3H1TgixwiLfoITH6.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "حديقه الديناصورات 3_": null,
+  "المتمرده_": {
+    "fv": 10,
+    "tmdb_id": 1151949,
+    "tmdb_media": "movie",
+    "tmdb_title": "المتمردة الشاردة",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": null,
+        "overview": "Skilled in the art of killing, a young assassin defies her mentor to save a boy from a ruthless crime syndicate — and she'll destroy anyone in her path.",
+        "tagline": "Violence is her only option."
+      },
+      "fr": {
+        "title": "L'Ombre Rebelle",
+        "overview": "Experte dans son art fatal, une jeune assassine défie sa mentore pour sauver un garçon d'un syndicat du crime sans merci, n'hésitant pas à éliminer quiconque lui barre la route.",
+        "tagline": "La violence est sa seule option."
+      }
+    },
+    "tagline": null,
+    "runtime": 145,
+    "original_title": "The Shadow Strays",
+    "poster": "https://image.tmdb.org/t/p/w500/pwD9rQJimSaRuYoYdgwgacrNCOY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/lkzBusEFoXTQnxFMEsYAZ1QwRqu.jpg",
+    "description": "تتمتع قاتلة مأجورة شابة بمهارة فن القتل، فتتحدى مرشدتها لإنقاذ صبي من منظمة إجرامية قاسية لا تعرف الرحمة... عازمة على تدمير أي شخص في طريقها.",
+    "rating": 7.3,
+    "vote_count": 373,
+    "age_rating": "NC-17",
+    "year": "2024",
+    "release_date": "2024-09-10",
+    "genres": [
+      "حركة",
+      "جريمة",
+      "إثارة"
+    ],
+    "country": "الولايات المتحدة",
+    "language": "id",
+    "director": "Timo Tjahjanto",
+    "cast": [
+      {
+        "name": "Aurora Ribero",
+        "character": "Agent 13 / Nomi",
+        "profile_image": "https://image.tmdb.org/t/p/w185/6hN6OEF0S4tG8osD6BZRSRtGxNV.jpg"
+      },
+      {
+        "name": "Hana Malasan",
+        "character": "Agent Umbra",
+        "profile_image": "https://image.tmdb.org/t/p/w185/g6ETjwEnzgoYpwb7zurcxyGCRE3.jpg"
+      },
+      {
+        "name": "Andri Mashadi",
+        "character": "Ariel",
+        "profile_image": "https://image.tmdb.org/t/p/w185/A4pylDeQctiJ98lNYOJel0hs7ad.jpg"
+      },
+      {
+        "name": "Adipati Dolken",
+        "character": "Prasetyo",
+        "profile_image": "https://image.tmdb.org/t/p/w185/p0RmTWjypOrRK613v763mpnQRiO.jpg"
+      },
+      {
+        "name": "Kristo Immanuel",
+        "character": "Jeki",
+        "profile_image": "https://image.tmdb.org/t/p/w185/xPaRIpL5PfiCB3qFPLOxHqzEKwf.jpg"
+      },
+      {
+        "name": "Ali Fikry",
+        "character": "Monji",
+        "profile_image": "https://image.tmdb.org/t/p/w185/zDmUZT2LZi3RiA8SWx8dzklbVYw.jpg"
+      },
+      {
+        "name": "Taskya Namya",
+        "character": "Soriah",
+        "profile_image": "https://image.tmdb.org/t/p/w185/cBlyNw0Ys8wlBOu1CGCfo8k0dGt.jpg"
+      },
+      {
+        "name": "Arswendy Bening Swara",
+        "character": "Soemitro",
+        "profile_image": "https://image.tmdb.org/t/p/w185/fzC4pbmAIeqFqBMoAVa42vHV4vz.jpg"
+      },
+      {
+        "name": "Chew Kin-Wah",
+        "character": "Handler",
+        "profile_image": "https://image.tmdb.org/t/p/w185/f2qVWixj7XIBnBxV9gBwIfJJDop.jpg"
+      },
+      {
+        "name": "Agra Piliang",
+        "character": "Haga",
+        "profile_image": "https://image.tmdb.org/t/p/w185/mpkV8wMrO7ccRD0yy3Pw5K3Wu7V.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=jsKo8nvOfck",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "الراعي والنساء_": {
+    "fv": 10,
+    "tmdb_id": 469347,
+    "tmdb_media": "movie",
+    "tmdb_title": "الراعي والنساء",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "The Shepherd and the Women",
+        "overview": "The widowed Wafaa lives with her teenage daughter Salma and her sister-in-law Azza in her late husband Kamel's remote house. When Kamel's former cellmate comes to offer his help, the three women are hesitant to accept at first, but they end up falling for him and competing for his affection.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 100,
+    "original_title": "الراعى والنساء",
+    "poster": "https://image.tmdb.org/t/p/w500/7vM2mXIVMQMA5wWoNccJmIEkOEQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/nkYb52vkgRUcwT1zOIHTevPcDvV.jpg",
+    "description": "تعيش الأرملة وفاء مع ابنتها الوحيدة المراهقة سلمى وعزة شقيقة زوجها في منزل كامل الصحراوى المنعزل، يصل للمنزل حسن خريج السجون وزميل المهندس كامل زوج وفاء الراحل في زنزانته ليعرض مساعداته على النساء الثلاثة وبعد تردد يوافقن على إقامته معهن، ولكنهن يقعن في حبه وتتنافس كل منهن للفوز به.",
+    "rating": 5.7,
+    "vote_count": 7,
+    "age_rating": null,
+    "year": "1991",
+    "release_date": "1991-10-14",
+    "genres": [
+      "دراما"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "علي بدرخان",
+    "cast": [
+      {
+        "name": "أحمد زكي",
+        "character": "حسن عبدالراضي",
+        "profile_image": "https://image.tmdb.org/t/p/w185/nEJQTsgWDh1aXQLFsWkXOAv7hD4.jpg"
+      },
+      {
+        "name": "سعاد حسني",
+        "character": "وفاء",
+        "profile_image": "https://image.tmdb.org/t/p/w185/ulWhmq32VFr98H5SoOqbEHa9T34.jpg"
+      },
+      {
+        "name": "يسرا",
+        "character": "عزة",
+        "profile_image": "https://image.tmdb.org/t/p/w185/8t6l70q7XT8Mv1hQSFqHqqnVSgX.jpg"
+      },
+      {
+        "name": "ميرنا وليد",
+        "character": "سلمى",
+        "profile_image": "https://image.tmdb.org/t/p/w185/vhPeEh71EptMchlKMmhljTxe7kJ.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=G565724AGEE",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "ايام وليالي_": {
+    "fv": 10,
+    "tmdb_id": 366136,
+    "tmdb_media": "movie",
+    "tmdb_title": "أيام وليالي",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Days and Nights",
+        "overview": "An athletic young man falls for a beautiful woman with a troubled brother. Handsome Yehia (Hafez) may come from a troubled background, but he's always strived to make the best of his life. When Yehia falls for the beautiful Samia (Iman), he believes he has finally found the woman with whom he could spend the rest of his life. Trouble soon arises, however, when Samia's delinquent stepbrother begins doing everything in his power to sabotage the couple's relationship.",
+        "tagline": null
+      },
+      "fr": {
+        "title": "Jours et nuits",
+        "overview": "Dans cette romance musicale, l'un des plus grands chanteurs égyptiens du siècle dernier tombe éperdument amoureux de la sublime Iman et nous enchante avec quelques standards de son répertoire. Mais toutes les romances ne sont pas si simples et des problèmes surgissent parfois entre les amoureux.",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 100,
+    "original_title": "أيام و ليالي",
+    "poster": "https://image.tmdb.org/t/p/w500/hiDgzTNNhV9qx8GnZHwIB45aXDm.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/7Hzpr2kf7sYs9NlEWrpSKIjspjL.jpg",
+    "description": "يشب ولدان غير أشقاء مع بعضهما البعض، هما يحيى وفتحي، يحيى فتى مستقيم بعكس والده السكير، أما فتحي فهو شاب عابث ولاهي، ونتيجة لإهماله وحنق والده منه طرده من المنزل، لكن يحيى صالح بينهم، في أثناء ذلك يتعرف يحيى على سامية فيحبها، لينافسه في ذلك فتحي لغيرته منه.",
+    "rating": 7.7,
+    "vote_count": 9,
+    "age_rating": null,
+    "year": "1955",
+    "release_date": "1955-09-08",
+    "genres": [
+      "دراما",
+      "رومنسية"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "هنري بركات",
+    "cast": [
+      {
+        "name": "عبدالحليم حافظ",
+        "character": "يحيي",
+        "profile_image": "https://image.tmdb.org/t/p/w185/teQrk75WZMLN6DikCHwnTy5FX2t.jpg"
+      },
+      {
+        "name": "إيمان",
+        "character": "سامية",
+        "profile_image": "https://image.tmdb.org/t/p/w185/b2xd6ONE84Qm62Wq3XWbKxcNrJl.jpg"
+      },
+      {
+        "name": "أحمد رمزي",
+        "character": "رأفت",
+        "profile_image": "https://image.tmdb.org/t/p/w185/qeuyXQVUdJsuWwsSEUYDWW22nVz.jpg"
+      },
+      {
+        "name": "كمال حسين",
+        "character": "فتحي",
+        "profile_image": "https://image.tmdb.org/t/p/w185/67MSMQN1oNTtq02NpRLJh7bvQwu.jpg"
+      },
+      {
+        "name": "محمود المليجي",
+        "character": "كامل",
+        "profile_image": "https://image.tmdb.org/t/p/w185/3WWkVGMG4KfWhn2XwPJYdUOasX7.jpg"
+      },
+      {
+        "name": "عقيلة راتب",
+        "character": "فاطمة",
+        "profile_image": "https://image.tmdb.org/t/p/w185/qghZ8ROKR4SzhkiwxadoA5QLNSu.jpg"
+      },
+      {
+        "name": "سراج منير",
+        "character": "عاصم",
+        "profile_image": "https://image.tmdb.org/t/p/w185/aMBKeRxBOItWY9qaiZzJbKbCbjq.jpg"
+      },
+      {
+        "name": "سهير الباروني",
+        "character": "نوال",
+        "profile_image": "https://image.tmdb.org/t/p/w185/v6lYYCO8ZowzxoQTOs2r2ubzEpL.jpg"
+      },
+      {
+        "name": "عدلي كاسب",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/vw0851A0RDLiwPJmOmqUqzKDJPK.jpg"
+      },
+      {
+        "name": "ثريا فخري",
+        "character": "أم فاطمة",
+        "profile_image": "https://image.tmdb.org/t/p/w185/pseBRgxQirXtWPuHKao71909f7I.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=lgUL-6lttEs",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "الحب الخالد_": {
+    "fv": 10,
+    "tmdb_id": 1277268,
+    "tmdb_media": "movie",
+    "tmdb_title": "الحب الخالد",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "the eternal love",
+        "overview": "The film is about a couple who live in a popular area and have a son, the husband works in smuggling contraband and encourages his son to walk this road and makes him his assistant. The mother strongly objects, so the husband divorces her and expels her from the house, so she resorts to a doctor in the neighborhood and works for him as a nurse, to see then what fate hides for her of surprises.",
+        "tagline": "The eternal love"
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 84,
+    "original_title": "الحب الخالد",
+    "poster": "https://image.tmdb.org/t/p/w500/m2j1mg1WxlD8N0lb8ahbxF7dwDZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/xA5xRTk1b5OvO26gsPP6GMP4TCB.jpg",
+    "description": "يدور الفيلم حول زوجين يعيشان في منطقة شعبية ولديهما ولد، يعمل الزوج في تهريب الممنوعات ويشجع ابنه على السير في هذا الطريق ويجعله مساعدًا له. تعترض الأم بشدة، فيطلقها الزوج ويطردها من البيت، فتلجأ الى دكتور في الحي وتعمل لديه ممرضة، لنرى بعدها ماذا يخفي لها القدر من مفاجآت.",
+    "rating": null,
+    "vote_count": null,
+    "age_rating": null,
+    "year": "1965",
+    "release_date": "1965-01-30",
+    "genres": [],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "زهير بكير",
+    "cast": [
+      {
+        "name": "هند رستم",
+        "character": "امينة",
+        "profile_image": "https://image.tmdb.org/t/p/w185/cFne5ykvLbSTq4LVfX1pz2CuiJa.jpg"
+      },
+      {
+        "name": "عماد حمدي",
+        "character": "لطفى",
+        "profile_image": "https://image.tmdb.org/t/p/w185/9s5AtkshCQReedy7EXg11C8xdyF.jpg"
+      },
+      {
+        "name": "حسن يوسف",
+        "character": "منصور",
+        "profile_image": "https://image.tmdb.org/t/p/w185/jPtJpKZxfOH7Cj2AfxdvHpLMYMx.jpg"
+      },
+      {
+        "name": "نادية الجندي",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/az5y9WqFd2FRJ2nAmzHH3KWVCWc.jpg"
+      },
+      {
+        "name": "جواهر",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/dY2J0oF8PxqX8pDeaNhRXm4AOFv.jpg"
+      },
+      {
+        "name": "جلال عيسى",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/6BOZy3IG3Y1iIC8NJ5GR3CWE5Z7.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "انها حقا عائله محترمه_": null,
+  "بئر الخيانه_": {
+    "fv": 10,
+    "tmdb_id": 514373,
+    "tmdb_media": "movie",
+    "tmdb_title": "بئر الخيانة",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "The Well of Treason",
+        "overview": "Gaber Abdel Ghaffar lives on stealing merchandise in Alexandria port, and one day he gets arrested and deported to the army to perform military service. He escapes from the army to Italy illegally, where he suffers from  harsh living conditions, so he goes to an employment agency belonging to the Mossad and decides to work with them, offering his services in espionage.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 120,
+    "original_title": "بئر الخيانة",
+    "poster": "https://image.tmdb.org/t/p/w500/vCVvXQzVcUa08tHW5cyaknjvR1A.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/rsE0mm403Id7ZQqfuLRYtQd6txj.jpg",
+    "description": "يعيش اللص جابر عبدالغفار (نور الشريف) على سرقة البضائع بميناء الإسكندرية، وذات يوم يتم القبض عليه وترحيله للجيش لتأدية الخدمة العسكرية، يهرب من الجيش إلى إيطاليا بطريقة غير مشروعة، بعد وصوله إيطاليا يعاني من قسوة المعيشة فيتوجه إلى مكتب عمل باحثا عن عمل، بعد اكتشافه إن هذا المكتب يتبع للموساد يقرر التعامل معهم ويعرض خدماته للعمل كجاسوس، يتم تجنيده وتدريبه على أعلى مستوى وإرساله لميناء الإسكندرية كرجل أعمال لجمع معلومات هامة عن النشاط البحري للجيش المصري، تعلم المخابرات المصرية حقيقة جابر منذ البداية ويتم إسناد مهمة القبض عليه وترحيله لمصر للضابط أحمد عزت (عزت العلايلي)، فتتصاعد الأحداث.",
+    "rating": 6,
+    "vote_count": 1,
+    "age_rating": null,
+    "year": "1987",
+    "release_date": "1987-08-13",
+    "genres": [
+      "دراما"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "علي عبدالخالق",
+    "cast": [
+      {
+        "name": "نور الشريف",
+        "character": "Gaber",
+        "profile_image": "https://image.tmdb.org/t/p/w185/wBFojkh5Tr2JCHWkQ7sfmo2SKgd.jpg"
+      },
+      {
+        "name": "عزت العلايلي",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/noiZR9ty9cPCHRYQJzfH2bX8Elm.jpg"
+      },
+      {
+        "name": "دلال عبدالعزيز",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/oIW8HsQaRbb1j81Fi4FghJryuTj.jpg"
+      },
+      {
+        "name": "عبدالعزيز مخيون",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/bNVEnr8LO2MzDL0XrYVp1GyvTnO.jpg"
+      },
+      {
+        "name": "أحمد لوكسر",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/t7QVzFkAhQXp063dbOhyUZTiaus.jpg"
+      },
+      {
+        "name": "هدى رمزي",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/eOwXyeGE5lzPZgrL7x0EqWgFmVQ.jpg"
+      },
+      {
+        "name": "مروة الخطيب",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/ytbAfEzqhYtgKIEpjZh6GmLMeLq.jpg"
+      },
+      {
+        "name": "حسني عبدالجليل",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/7syeOxeutJBnZRXlxrEBvM1UgES.jpg"
+      },
+      {
+        "name": "رأفت راجي",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/sVY60mUQ0leNdgblIHo8MR1Bt8A.jpg"
+      },
+      {
+        "name": "عبدالله حفني",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/e6EyDV9Ww2DThBpb4TAkNIMlyVY.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "نقطه سوده_": {
+    "fv": 10,
+    "tmdb_id": 273327,
+    "tmdb_media": "tv",
+    "tmdb_title": "نقطة سودة",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Black Point",
+        "overview": "Takes place in a social romantic setting, exploring the complex relationships between its diverse characters.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": null,
+    "original_title": "نقطة سودة",
+    "poster": "https://image.tmdb.org/t/p/w500/qgwSyvzvw1VIQCJdL9dTdVH0z33.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/vFJpFtQsYs6jY1CrAESGneVVI3o.jpg",
+    "description": "في إطار درامي، تضع (رضوى) وشقيقها (صلاح) خطة شيطانية للانتقام من عائلة (السويفي) وإمبراطوريتها، ويتعين على (عمر السويفي) و(علي السويفي) التصدي لهما، لكن الأمور تأخذ منعطفا خطيرا بعد أن يقع (عمر) و(رضوى) في حب بعضهما البعض رغم العداوة المشتعلة.",
+    "rating": 3,
+    "vote_count": 2,
+    "age_rating": null,
+    "year": "2024",
+    "release_date": "2024-11-11",
+    "genres": [
+      "دراما"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "محمد محرز, أمين جمال",
+    "cast": [
+      {
+        "name": "أحمد فهمي",
+        "character": "عمر",
+        "profile_image": "https://image.tmdb.org/t/p/w185/aEHKI3KscJB3c5wUK9nIY7IntZ0.jpg"
+      },
+      {
+        "name": "أحمد مجدي",
+        "character": "علي",
+        "profile_image": "https://image.tmdb.org/t/p/w185/kcbZnjkdCZaDm8CHZAhHo5PxgNK.jpg"
+      },
+      {
+        "name": "نضال الشافعي",
+        "character": "صلاح",
+        "profile_image": "https://image.tmdb.org/t/p/w185/8p85jHxtltLqMrerHvP1nHxJfZS.jpg"
+      },
+      {
+        "name": "ناهد السباعي",
+        "character": "منال",
+        "profile_image": "https://image.tmdb.org/t/p/w185/twgDjrSS472cFD84HytIwHrORNZ.jpg"
+      },
+      {
+        "name": "سارة سلامة",
+        "character": "فيروز",
+        "profile_image": "https://image.tmdb.org/t/p/w185/v12kkjF9kosrINKlqxj1vkhmrHj.jpg"
+      },
+      {
+        "name": "أحمد بدير",
+        "character": "مختار السيوفي",
+        "profile_image": "https://image.tmdb.org/t/p/w185/czumAPB9nIYytuVEELuhnBgqc10.jpg"
+      },
+      {
+        "name": "أشرف عبدالغفور",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/aIOtPaEJT3BrnJ5fyQsofvmw2Yq.jpg"
+      },
+      {
+        "name": "ناهد رشدي",
+        "character": "فادية / زوجة مختار السيوفي",
+        "profile_image": "https://image.tmdb.org/t/p/w185/3TEiG7wSGLnqELwfLMIMEkdrhBT.jpg"
+      },
+      {
+        "name": "هدى الإتربي",
+        "character": "ليلى",
+        "profile_image": "https://image.tmdb.org/t/p/w185/drvoyKGqgHPDc5fyfIkj9YriHgL.jpg"
+      },
+      {
+        "name": "خديجة أحمد",
+        "character": "ابنه صفا",
+        "profile_image": "https://image.tmdb.org/t/p/w185/uWHmPitbxKDzZ2UT7p43l2cRCgH.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": 1,
+    "episodes_count": 50,
+    "status": "Ended",
+    "content_type": "series"
+  },
+  "trigger point_": {
+    "fv": 10,
+    "tmdb_id": 127716,
+    "tmdb_media": "tv",
+    "tmdb_title": "Trigger Point",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Trigger Point",
+        "overview": "For London's bomb disposal experts, no day is ever the same as they risk their lives protecting the city from harm.",
+        "tagline": "Death is just a heartbeat away."
+      },
+      "fr": {
+        "title": null,
+        "overview": "Le quotidien haletant de la branche antiterroriste londonienne, la \" Metropolitan Police Bomb Disposal Squad \" dont les membres vivent toujours sur le fil...",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": null,
+    "original_title": "Trigger Point",
+    "poster": "https://image.tmdb.org/t/p/w500/cjMpwyWL0l1n0EkNw88QyzWRsHW.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/vG3U8t5OKHO2xHap9QqclincYl5.jpg",
+    "description": "",
+    "rating": 6.9,
+    "vote_count": 119,
+    "age_rating": "TV-MA",
+    "year": "2022",
+    "release_date": "2022-01-23",
+    "genres": [
+      "جريمة",
+      "دراما"
+    ],
+    "country": "المملكة المتحدة",
+    "language": "الإنجليزية",
+    "director": "Daniel Brierley",
+    "cast": [
+      {
+        "name": "Vicky McClure",
+        "character": "Lana Washington",
+        "profile_image": "https://image.tmdb.org/t/p/w185/iwX7okUAyokzACVR0XdXJlYOPO.jpg"
+      },
+      {
+        "name": "Eric Shango",
+        "character": "Danny Markham",
+        "profile_image": "https://image.tmdb.org/t/p/w185/10tSDjc5BRKzIEKgC2tD15y3ejW.jpg"
+      },
+      {
+        "name": "Natalie Simpson",
+        "character": "DS Helen Morgan",
+        "profile_image": "https://image.tmdb.org/t/p/w185/wAfm2HZ5mJOPfvebBdFcIpKUXIR.jpg"
+      },
+      {
+        "name": "Maisie Ayres",
+        "character": "Wren Cheshire",
+        "profile_image": "https://image.tmdb.org/t/p/w185/bdIBj8iwEflKLIOMdaykQ1DlqGC.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=o5UW95E_vJI",
+    "seasons_count": 4,
+    "episodes_count": 24,
+    "status": "Returning Series",
+    "content_type": "series"
+  },
+  "غاوي مشاكل_": {
+    "fv": 10,
+    "tmdb_id": 78009,
+    "tmdb_media": "movie",
+    "tmdb_title": "غاوي مشاكل",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Troublemaker",
+        "overview": "Azza escapes from her family’s home after being incessantly harassed by her stepfather. On her journey, she meets Medhat and agrees to live in his house, where she meets Magda and they become friends. Things get complicated when Magda dies and Azza pretends to be her.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 110,
+    "original_title": "غاوي مشاكل",
+    "poster": "https://image.tmdb.org/t/p/w500/3vR16WKVyXbFMUVHyAwlUf2diXf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/15GftCyy7WTxYJQDfdRVrjxYErB.jpg",
+    "description": "قصة الفيلم مأخوذة عن الرواية البريطانية \"تزوجت رجلًا\" للكاتب روبرت بارشي، وتدور قصته حول فتاة تدعى \"عزة\" التي تترك منزلها بسبب المشاكل بسبب زوج أمها، وتتعرف على \"مدحت\" وتنشأ بينهما علاقة ويعرض عليها الزواج فترفض لفقره وبعد ذلك وبالصدفة تجد نفسها متقمصه لشخصية \"ماجدة\" والتي توفيت وهي أرملة لابن أسرة ثرية إلا أنها تعترف لأسرة ذلك الرجل بشخصيتها لتعود وتتزوج من مدحت.",
+    "rating": 7.6,
+    "vote_count": 6,
+    "age_rating": null,
+    "year": "1980",
+    "release_date": "1980-07-19",
+    "genres": [
+      "دراما",
+      "كوميديا",
+      "رومنسية"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "محمد عبدالعزيز",
+    "cast": [
+      {
+        "name": "عادل إمام",
+        "character": "Medhat",
+        "profile_image": "https://image.tmdb.org/t/p/w185/vPEubkxYDRfkSUDoAfJUWQgg4cD.jpg"
+      },
+      {
+        "name": "نورا",
+        "character": "Azza",
+        "profile_image": "https://image.tmdb.org/t/p/w185/qQKaFfhCXx8zk2BJeA6CCkD6rxR.jpg"
+      },
+      {
+        "name": "محمد رضا",
+        "character": "Mahmoud",
+        "profile_image": "https://image.tmdb.org/t/p/w185/c45atsICuA4BShxcd8qIGOHp2QU.jpg"
+      },
+      {
+        "name": "إسعاد يونس",
+        "character": "Samira",
+        "profile_image": "https://image.tmdb.org/t/p/w185/jP7Sc5tSneEBTmni0npq87obq1g.jpg"
+      },
+      {
+        "name": "فاروق الفيشاوي",
+        "character": "Mourad",
+        "profile_image": "https://image.tmdb.org/t/p/w185/kSatrCW9N69Px33OTRzTwc90XmQ.jpg"
+      },
+      {
+        "name": "عزيزة حلمي",
+        "character": "Umm Mustafa",
+        "profile_image": "https://image.tmdb.org/t/p/w185/cAEgxKb7BrJ7P6OIyZtM7Hdie9E.jpg"
+      },
+      {
+        "name": "نعيمة الصغير",
+        "character": "Umm Azza",
+        "profile_image": "https://image.tmdb.org/t/p/w185/s1fVNL6G0eEcUlatHbdtBsdrnwF.jpg"
+      },
+      {
+        "name": "سلامة إلياس",
+        "character": "pediatrician",
+        "profile_image": "https://image.tmdb.org/t/p/w185/cJZ3OIIbEHNdtFKJDLvXj0vIsuw.jpg"
+      },
+      {
+        "name": "عبدالغني النجدي",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/xq3X0zogni5TVmpTwooF6kj3sgh.jpg"
+      },
+      {
+        "name": "رشوان مصطفى",
+        "character": "Fikri, Legal Advisor",
+        "profile_image": "https://image.tmdb.org/t/p/w185/x9bpVKyTOw1cNkvYiEyVmZlbvEc.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "غريب في بيتي_": {
+    "fv": 10,
+    "tmdb_id": 514142,
+    "tmdb_media": "movie",
+    "tmdb_title": "غريب في بيتي",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Stranger In My House",
+        "overview": "Shehata Abu Kaff, goes to Cairo to play for Zamalek club. The club buys him an apartment, but the owner sells the apartment to him and to another lady.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 100,
+    "original_title": "غريب فى بيتي",
+    "poster": "https://image.tmdb.org/t/p/w500/dx1T3DIO1k3YtkfyXWYxDYvU1Rm.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/kn1zsrsfP3m5BviJFtjShYt0GTE.jpg",
+    "description": "تدور الأحداث حول لاعب الكرة (شحاتة أبو كف) الذي يحترف الكرة في نادي الزمالك وهو من سكان الصعيد، يقوم بتأجير شقة ولكن يقوم صاحبها بعملية نصب ببيع الشقه له ولسيدة أخرى في نفس الوقت ويضطر الطرفان للعيش في بيت واحد، وتتوالى الأحداث.",
+    "rating": 6.2,
+    "vote_count": 10,
+    "age_rating": null,
+    "year": "1982",
+    "release_date": "1982-02-08",
+    "genres": [
+      "كوميديا",
+      "رومنسية"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "سمير سيف",
+    "cast": [
+      {
+        "name": "نور الشريف",
+        "character": "شحاتة أبو كف",
+        "profile_image": "https://image.tmdb.org/t/p/w185/wBFojkh5Tr2JCHWkQ7sfmo2SKgd.jpg"
+      },
+      {
+        "name": "سعاد حسني",
+        "character": "عفاف عبدالواحد",
+        "profile_image": "https://image.tmdb.org/t/p/w185/ulWhmq32VFr98H5SoOqbEHa9T34.jpg"
+      },
+      {
+        "name": "حسن مصطفى",
+        "character": "الكابتن علي الناشف مدير الكرة",
+        "profile_image": "https://image.tmdb.org/t/p/w185/AwjOe9xr4saKbCxAvFFoZggyUCS.jpg"
+      },
+      {
+        "name": "وحيد سيف",
+        "character": "فرج",
+        "profile_image": "https://image.tmdb.org/t/p/w185/eDLRmet0ePsP3GPN05wy4f6uxrS.jpg"
+      },
+      {
+        "name": "هياتم",
+        "character": "حنان",
+        "profile_image": "https://image.tmdb.org/t/p/w185/3N1VF6VybQrWeIT6XNqyyd1t7oB.jpg"
+      },
+      {
+        "name": "نبيلة السيد",
+        "character": "كوثر",
+        "profile_image": "https://image.tmdb.org/t/p/w185/4XFBOfYNvr630s6YRaWmEB1RmlI.jpg"
+      },
+      {
+        "name": "سيف الله مختار",
+        "character": "غازولي",
+        "profile_image": "https://image.tmdb.org/t/p/w185/6z6PXpWIAnwpEwNCViBKuVySxd4.jpg"
+      },
+      {
+        "name": "إبراهيم قدري",
+        "character": "المعلم فوزي",
+        "profile_image": "https://image.tmdb.org/t/p/w185/sXO9QqqH5Dz40mVlH3UwJM6fYba.jpg"
+      },
+      {
+        "name": "محمد أبو داود",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/x4DDTfsclsgHdGUA39a3OniHLxr.jpg"
+      },
+      {
+        "name": "جورج سيدهم",
+        "character": "سعد مرزوق",
+        "profile_image": "https://image.tmdb.org/t/p/w185/6saaUS66LzUs4hiIpmwNrO6wpq.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=gCL_FuxBMaM",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "عسل اسود_": {
+    "fv": 10,
+    "tmdb_id": 84250,
+    "tmdb_media": "movie",
+    "tmdb_title": "عسل أسود",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Bittersweet",
+        "overview": "An Egyptian-American returns to his homeland after twenty years abroad, filled with nostalgia and high hopes. But as he reconnects with his roots, he finds himself caught between two worlds—and begins to experience the reality of a country he thought he knew.",
+        "tagline": null
+      },
+      "fr": {
+        "title": "Bittersweet",
+        "overview": "Après 20 ans à l'étranger, un photographe retrouve l'Égypte, son pays natal, mais perd ses documents d'identité dans un environnement qui lui est désormais étranger.",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 120,
+    "original_title": "عسل أسود",
+    "poster": "https://image.tmdb.org/t/p/w500/7IRqRKyPth00lITljHES4zAsdyk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/fiXkW2f7HzkjrelKnkqwtpeROVU.jpg",
+    "description": "بعد غياب طويل، يعود شاب مصري يحمل الجنسية الأمريكية إلى وطنه مصر، وهو يحمل في قلبه الكثير من الحنين والصور الجميلة عن بلده الأم. لكن زيارته تكشف له واقعًا مختلفًا عمّا تخيله، وتضعه في مواقف تختبر فهمه للهوية والانتماء.",
+    "rating": 7.5,
+    "vote_count": 101,
+    "age_rating": "PG-13",
+    "year": "2010",
+    "release_date": "2010-05-25",
+    "genres": [
+      "كوميديا",
+      "دراما"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "خالد مرعي",
+    "cast": [
+      {
+        "name": "أحمد حلمي",
+        "character": "مصري",
+        "profile_image": "https://image.tmdb.org/t/p/w185/xVhX7ia3ptI43V65Os90gbfgxAe.jpg"
+      },
+      {
+        "name": "إدوارد",
+        "character": "سعيد",
+        "profile_image": "https://image.tmdb.org/t/p/w185/4zMVIGh9IQoDiTWvEy9i2lGYCZA.jpg"
+      },
+      {
+        "name": "لطفي لبيب",
+        "character": "راضي",
+        "profile_image": "https://image.tmdb.org/t/p/w185/guGZ0Xv4csBj10ipPlQAgf0yq6o.jpg"
+      },
+      {
+        "name": "إنعام سالوسة",
+        "character": "أم سعيد",
+        "profile_image": "https://image.tmdb.org/t/p/w185/bbvYQgJBUXDOUkkoZ609kgFD9wD.jpg"
+      },
+      {
+        "name": "طارق الأمير",
+        "character": "منصف",
+        "profile_image": "https://image.tmdb.org/t/p/w185/jj6DaKgiRZWdgpWVerr0IAfrEQY.jpg"
+      },
+      {
+        "name": "إيمي سمير غانم",
+        "character": "ميرفت",
+        "profile_image": "https://image.tmdb.org/t/p/w185/ugym5uaaNM0xeAOQBPe1LtLq7XD.jpg"
+      },
+      {
+        "name": "محمد شاهين",
+        "character": "رفيق الطائرة",
+        "profile_image": "https://image.tmdb.org/t/p/w185/6Qg3CvAQzWkANgz3gunfa1U9xta.jpg"
+      },
+      {
+        "name": "ياسر الطوبجي",
+        "character": "شاب السفارة والمطار",
+        "profile_image": "https://image.tmdb.org/t/p/w185/ibfMXbe2vGjJvdqcSh9NJLZ4wxf.jpg"
+      },
+      {
+        "name": "جيهان أنور",
+        "character": "ابتسام",
+        "profile_image": "https://image.tmdb.org/t/p/w185/k3qVAiX3oUdz8cVduBl3hB5MXJz.jpg"
+      },
+      {
+        "name": "شيماء عبدالقادر",
+        "character": "نوسة",
+        "profile_image": "https://image.tmdb.org/t/p/w185/d7PIddow4EcbZwgnNsqJcArDFzW.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=PXAheZ0J4B4",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "افواه وارانب_": {
+    "fv": 10,
+    "tmdb_id": 327579,
+    "tmdb_media": "movie",
+    "tmdb_title": "أفواه وأرانب",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Mouths and Rabbits",
+        "overview": "A story discussing the society problem during the seventies due to not having any family planning, also covering main issue of differences between poor society and rich society. This film introduces a family with 10 kids and lots of problems they get into through a funny story between an Aunt for the kids and her struggle for getting married to the man she loved because of her bother in law who got her married with someone behind her back, using false information.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 120,
+    "original_title": "أفواه وأرانب",
+    "poster": "https://image.tmdb.org/t/p/w500/gthawIIEE46ziD9C9ACUs8h751K.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/oSW79rkrKaXNEgyNWpNHaHVOc7G.jpg",
+    "description": "تقيم نعمة مع شقيقتها الكبرى وأسرتها المكونة من زوجها عبدالمجيد وأولادهم التسعة، ونتيجة لظروفهم المعيشية الصعبة يقبل عبدالمجيد زواج نعمة من المعلم البطاوي، لترفض نعمة وتهرب إلى المنصورة، وفي تلك الأثناء يعقد البطاوي الزواج بها بأوراق مزورة قدمها عبدالمجيد، لتتصاعد الأحداث.",
+    "rating": 7,
+    "vote_count": 10,
+    "age_rating": null,
+    "year": "1977",
+    "release_date": "1977-10-17",
+    "genres": [
+      "دراما",
+      "رومنسية"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "هنري بركات",
+    "cast": [
+      {
+        "name": "فاتن حمامة",
+        "character": "Nemat",
+        "profile_image": "https://image.tmdb.org/t/p/w185/7eYnaN8R2LcI6sOofYE5RPU5UTh.jpg"
+      },
+      {
+        "name": "محمود ياسين",
+        "character": "Mahmoud",
+        "profile_image": "https://image.tmdb.org/t/p/w185/pGYBLZoB2F0jokdFY1Gob7uJmA5.jpg"
+      },
+      {
+        "name": "فريد شوقي",
+        "character": "Abdelmagid",
+        "profile_image": "https://image.tmdb.org/t/p/w185/eGQniixtU1hjF2Fa5rYWlvt3nLk.jpg"
+      },
+      {
+        "name": "ماجدة الخطيب",
+        "character": "Rajia",
+        "profile_image": "https://image.tmdb.org/t/p/w185/b74kYc0mhEbsMaUlqeq1JyY6Lep.jpg"
+      },
+      {
+        "name": "حسن مصطفى",
+        "character": "Fathi",
+        "profile_image": "https://image.tmdb.org/t/p/w185/AwjOe9xr4saKbCxAvFFoZggyUCS.jpg"
+      },
+      {
+        "name": "أبو بكر عزت",
+        "character": "Yousuf",
+        "profile_image": "https://image.tmdb.org/t/p/w185/iVUhTgrfVe85iHUG7SUe198JEnT.jpg"
+      },
+      {
+        "name": "محسن محيي الدين",
+        "character": "Rifaie",
+        "profile_image": "https://image.tmdb.org/t/p/w185/Ag3MfgvFud06jAG2jkPf5uCLGQz.jpg"
+      },
+      {
+        "name": "وداد حمدي",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/rQYEW7WuwjNmhry4GbuMevC1i2Q.jpg"
+      },
+      {
+        "name": "إيناس الدغيدي",
+        "character": "Noha",
+        "profile_image": "https://image.tmdb.org/t/p/w185/tdrDaCgjeqLprFCh0hOWsuBJN5g.jpg"
+      },
+      {
+        "name": "رجاء حسين",
+        "character": "Gamalat",
+        "profile_image": "https://image.tmdb.org/t/p/w185/xtcKZphCVDGGXTFk0OWqtOQvnPy.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "الحلال يكسب_": {
+    "fv": 10,
+    "tmdb_id": 1326416,
+    "tmdb_media": "movie",
+    "tmdb_title": "الحلال يكسب",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "El-Halal Yksab",
+        "overview": "After Dr. Fouad performs an operation on Shams and saves her life, she becomes attached to him and asks him to marry her. He hides from her that he is engaged to Narges, fearing that her health will deteriorate, so he marries her and Narges at the same time, and convinces Shams that Narges is his sister, and events escalate.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 95,
+    "original_title": "الحلال يكسب",
+    "poster": "https://image.tmdb.org/t/p/w500/2BHoPJSSxHWkBwbNj6gePDvyHTJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/n30wkUmSM0zOPvlx4w7pdG37SIs.jpg",
+    "description": "بعد أن يجري الطبيب فؤاد عملية لشمس وينقذ حياتها، تتعلق به وتطلب منه الزواج، ليخفي عنها بأنه مرتبط بنرجس، خوفًا من تدهور حالتها الصحية، ليتزوج منها ومن نرجس بنفس الوقت، ويقنع شمس أن نرجس هي شقيقته، لتتصاعد الأحداث.",
+    "rating": null,
+    "vote_count": null,
+    "age_rating": null,
+    "year": "1985",
+    "release_date": "1985-01-07",
+    "genres": [
+      "دراما"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "أحمد السبعاوي",
+    "cast": [
+      {
+        "name": "آثار الحكيم",
+        "character": "شمس",
+        "profile_image": "https://image.tmdb.org/t/p/w185/rMReSo8HZHpOri7fbZQPmMzDGAn.jpg"
+      },
+      {
+        "name": "حسين فهمي",
+        "character": "فؤاد",
+        "profile_image": "https://image.tmdb.org/t/p/w185/6u4eciBbQGsq5fmTFXj7eznUQxv.jpg"
+      },
+      {
+        "name": "يونس شلبي",
+        "character": "علي",
+        "profile_image": "https://image.tmdb.org/t/p/w185/jLtc7MnYVPHGdIyIhKeVESVdpb7.jpg"
+      },
+      {
+        "name": "صلاح السعدني",
+        "character": "لمعي",
+        "profile_image": "https://image.tmdb.org/t/p/w185/28grVfa5TiWx8JP7MteCPR0AGND.jpg"
+      },
+      {
+        "name": "معالي زايد",
+        "character": "نرجس",
+        "profile_image": "https://image.tmdb.org/t/p/w185/oAALG7p4ReXhOgtZQehCtYcfkR1.jpg"
+      },
+      {
+        "name": "زيزي مصطفى",
+        "character": "زوبه",
+        "profile_image": "https://image.tmdb.org/t/p/w185/pg17ZdCBNhEKrwXYS8OlZpheSG5.jpg"
+      },
+      {
+        "name": "صلاح نظمي",
+        "character": "حمدى",
+        "profile_image": "https://image.tmdb.org/t/p/w185/n0jY20G7CvG7nS7aoKGa8Awfxpi.jpg"
+      },
+      {
+        "name": "لويس يوسف",
+        "character": "الجناينى",
+        "profile_image": "https://image.tmdb.org/t/p/w185/2SKzWLs0YD2wSAznZcvXPTlN3Rq.jpg"
+      },
+      {
+        "name": "صلاح يحيى",
+        "character": "صالح - السفرجى",
+        "profile_image": "https://image.tmdb.org/t/p/w185/7UZ8xbZ5AHwDoqxdo4oT73UXgcB.jpg"
+      },
+      {
+        "name": "بدرية عبدالجواد",
+        "character": "خادمة شمس",
+        "profile_image": "https://image.tmdb.org/t/p/w185/qnrgI77fwW2cJZ9y4fuOXJHg1X7.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "قبل زحمه الصيف_": {
+    "fv": 10,
+    "tmdb_id": 407937,
+    "tmdb_media": "movie",
+    "tmdb_title": "قبل زحمة الصيف",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Before the Summer Crowds",
+        "overview": "In a tourist resort on the northern coast, Dr. Yahya decides to spend the holiday with his wife Magda before the coast gets crowded . The two are introduced to a recently divorced translator and a mother of two called Hala .",
+        "tagline": null
+      },
+      "fr": {
+        "title": "Tant que c'est encore calme",
+        "overview": "Un couple se rend dans une station balnéaire où les interactions personnelles avec les autres villageois transforment l'escapade amoureuse en cauchemar.",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 85,
+    "original_title": "قبل زحمة الصيف",
+    "poster": "https://image.tmdb.org/t/p/w500/tt3UlNJGT1jvWFcQRaCBwPvdEi2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/xyzJlb2xLJ4Ocbah7EkyHaygmZX.jpg",
+    "description": "يقرر الدكتور يحيى قضاء إجازة مع زوجته ماجدة في منتجع بالساحل الشمالي قبل بدء موسم الزحام. وهناك يتعرفان على هالة، وهي مترجمة مطلقة حديثًا وأم لطفلين، فتتشابك حيواتهم خلال أيام الإجازة.",
+    "rating": 6.1,
+    "vote_count": 16,
+    "age_rating": null,
+    "year": "2016",
+    "release_date": "2016-04-13",
+    "genres": [
+      "دراما"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "محمد خان",
+    "cast": [
+      {
+        "name": "ماجد الكدواني",
+        "character": "Yahya al-Qadi",
+        "profile_image": "https://image.tmdb.org/t/p/w185/iBOBl5XrufQr67yqUU7YOUXoY54.jpg"
+      },
+      {
+        "name": "هنا شيحة",
+        "character": "Hala Sri",
+        "profile_image": "https://image.tmdb.org/t/p/w185/wLVWybflDcrp8rDWAmovBqbN4qA.jpg"
+      },
+      {
+        "name": "أحمد داود",
+        "character": "Gomaa",
+        "profile_image": "https://image.tmdb.org/t/p/w185/a7p4iWp2i5yymtdRmGMtyPHGZHh.jpg"
+      },
+      {
+        "name": "سلوى محمد علي",
+        "character": "Mona",
+        "profile_image": "https://image.tmdb.org/t/p/w185/mIgBQ3gZeP4EX83zlN8f8ISs6Co.jpg"
+      },
+      {
+        "name": "خيري بشارة",
+        "character": "Ossama",
+        "profile_image": "https://image.tmdb.org/t/p/w185/wulEZgJ5g548sl0IhMjfwpTvD4b.jpg"
+      },
+      {
+        "name": "Lana Mushtaq",
+        "character": "Magda",
+        "profile_image": "https://image.tmdb.org/t/p/w185/A5kAUhRA6hn3Nvhfm8jGxDodqN3.jpg"
+      },
+      {
+        "name": "Hassan Abu ElRous",
+        "character": null,
+        "profile_image": null
+      },
+      {
+        "name": "هاني المتناوي",
+        "character": "Hisham Saleh",
+        "profile_image": null
+      },
+      {
+        "name": "Raghda Saeed",
+        "character": null,
+        "profile_image": null
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=s18VyphI43I",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "بنت الشاطئ_": null,
+  "انهم يسرقون الارانب_": {
+    "fv": 10,
+    "tmdb_id": 757609,
+    "tmdb_media": "movie",
+    "tmdb_title": "إنهم يسرقون الأرانب",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "They're Stealing Millions",
+        "overview": "Two friends are thrown in jail for charges of sorcery, and they meet inside a famous businessman named Ali. The two friends get closer to Ali and discover that he has a map with a detailed plan to rob a bank.  They rob the bank, and prepare to carry out their next job once their sentence is over.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 100,
+    "original_title": "إنهم يسرقون الأرانب",
+    "poster": "https://image.tmdb.org/t/p/w500/6jJxGlkxgEOGMGYKJbCAtm2hXzl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/ljZLInXP9NMyz2CSkkEo7zOFtmQ.jpg",
+    "description": "",
+    "rating": null,
+    "vote_count": null,
+    "age_rating": null,
+    "year": "1983",
+    "release_date": "1983-04-25",
+    "genres": [
+      "كوميديا"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "نادر جلال",
+    "cast": [
+      {
+        "name": "يحيى الفخراني",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/lzQT2AX0yDTe63eYMjFuTIUGf4X.jpg"
+      },
+      {
+        "name": "سمير غانم",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/vSqmd98zrxOAnDFnBGnt4Wihn7B.jpg"
+      },
+      {
+        "name": "لبلبة",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/aS0lRbuphlsd0T2RlaVXn0QAhWr.jpg"
+      },
+      {
+        "name": "جميل راتب",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/9ZNYtVH3LAq5UtGVnyPZvoKqlSp.jpg"
+      },
+      {
+        "name": "نظيم شعراوي",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/y60J9E5llZKjniiZw288J4TrSrc.jpg"
+      },
+      {
+        "name": "مجدي إمام",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/owBlpbgqo18aH6l5oAgZHuXhMew.jpg"
+      },
+      {
+        "name": "نصر سيف",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/ooZAN9quh9MMQ60Vq6Mo2O2e1Sh.jpg"
+      },
+      {
+        "name": "سيف الله مختار",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/6z6PXpWIAnwpEwNCViBKuVySxd4.jpg"
+      },
+      {
+        "name": "علية علي",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/vC3ozpLctseDbNAmOOdRiEjekLP.jpg"
+      },
+      {
+        "name": "عبدالحميد أنيس",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/6wI9oeuSNVXPdFzrwWJSiz9WfFm.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "ارض الخوف_": {
+    "fv": 10,
+    "tmdb_id": 103448,
+    "tmdb_media": "movie",
+    "tmdb_title": "أرض الخوف",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Land of Fear",
+        "overview": "A police officer is chosen in the late 1960s for a unique and lifelong mission: to infiltrate Egypt’s criminal underworld. Stripped of his name and reputation, he adopts a new identity, living among smugglers, dealers, and nightclub owners. Over the years, he rises within this hidden world, all the while trying to balance his secret duty with the temptations of wealth, power, and desire. Against the backdrop of Egypt’s shifting political eras, his life becomes a meditation on morality, loyalty, and the fragile boundaries of identity and biblical-level metaphors.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 134,
+    "original_title": "أرض الخوف",
+    "poster": "https://image.tmdb.org/t/p/w500/7RAn2ejtIcqB6e6FZBNZWOrDwJa.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/4kGdCveGZS9LSV2nHvoMaU7hCmn.jpg",
+    "description": "يحيى ضابط في الشرطة وهو شخص مثالي لأعلى الدرجات. يوكل من قبل جهاز الشرطة بأن يصبح فاسدًا في العالم السفلي (عالم تجارة المخدارت) وذلك كما قيل له لخدمة الوطن، فيكلف بمهمة غريبة تسمى أرض الخوف، يعيش يحيي لسنوات كتاجر مخدرات، ولكنه بعد ذلك يكتشف الكارثة حيث أن الضباط الذين وضعوا يحيى في هذه المهمة، منهم من استقال ومنهم من مات ليصبح يحيى بالفعل تاجر مخدرات ولكن بقلب ضابط.",
+    "rating": 7.2,
+    "vote_count": 31,
+    "age_rating": null,
+    "year": "2000",
+    "release_date": "2000-03-15",
+    "genres": [
+      "دراما",
+      "جريمة"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "داوود عبدالسيد",
+    "cast": [
+      {
+        "name": "أحمد زكي",
+        "character": "Yehia / Adam",
+        "profile_image": "https://image.tmdb.org/t/p/w185/nEJQTsgWDh1aXQLFsWkXOAv7hD4.jpg"
+      },
+      {
+        "name": "Farah",
+        "character": "Farida",
+        "profile_image": "https://image.tmdb.org/t/p/w185/uaCu8eSn8WDN3Dreo3jH9bkw8ap.jpg"
+      },
+      {
+        "name": "سامي العدل",
+        "character": "Saady el manzlawy",
+        "profile_image": "https://image.tmdb.org/t/p/w185/3a866qPfEYhTa4ragVkg1lYnA5e.jpg"
+      },
+      {
+        "name": "حمدي غيث",
+        "character": "Hodhod",
+        "profile_image": "https://image.tmdb.org/t/p/w185/2ncZ7niUc54L0DWKqdb0EZkLpGh.jpg"
+      },
+      {
+        "name": "عزت أبو عوف",
+        "character": "Omar Elassiouty",
+        "profile_image": "https://image.tmdb.org/t/p/w185/b4YIsca9urhYbAUWf1ftW440gcd.jpg"
+      },
+      {
+        "name": "أحمد كمال",
+        "character": "Ragab abo hussien",
+        "profile_image": "https://image.tmdb.org/t/p/w185/jbcXAcGeSNCGwZ4xwoUf2d0Lp1X.jpg"
+      },
+      {
+        "name": "عبدالرحمن أبو زهرة",
+        "character": "Mousa",
+        "profile_image": "https://image.tmdb.org/t/p/w185/8IZuTHmfKwnPTxOGPoegE4mCW8r.jpg"
+      },
+      {
+        "name": "زينة",
+        "character": "Hanaa",
+        "profile_image": "https://image.tmdb.org/t/p/w185/rzViYmGwblIdvKbIqhr1t56MSO9.jpg"
+      },
+      {
+        "name": "صفاء الطوخي",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/yxOX751sJBUB5UdkSomgXT86hK5.jpg"
+      },
+      {
+        "name": "فتحي عبدالوهاب",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/kYIlzvwURNRxrQED5OtkqYCUN8Z.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=v9cy2zpCHxI",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "موال الاقدام الذهبيه_": {
+    "fv": 10,
+    "tmdb_id": 1143126,
+    "tmdb_media": "movie",
+    "tmdb_title": "موال (الأقدام الذهبية)",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": null,
+    "original_title": "Mawal",
+    "poster": "https://image.tmdb.org/t/p/w500/1w8u0QkgVpRJoGRf5zpd5FOZxc7.jpg",
+    "backdrop": null,
+    "description": "يسعى أحد الشباب إلى تكوين فرقة استعراضية من الحسناوات. ينشر إعلاناً في الصحف، وتنهال عليه عروض الفتيات، يوهم كل فتاة منهن أنه يحبها حتى يعيش مع كل واحدة منهن أوقاتاً سعيدة، ثم يتركها تكتشف الفتيات أمره ويقررن أن يلقننه درساً، ويتلاعبن به وينجحن في ذلك ويقررن أن يقمن الاستعراض من دونه.",
+    "rating": null,
+    "vote_count": null,
+    "age_rating": null,
+    "year": "1966",
+    "release_date": "1966-06-22",
+    "genres": [
+      "دراما"
+    ],
+    "country": "لبنان",
+    "language": "العربية",
+    "director": null,
+    "cast": [
+      {
+        "name": "صباح",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/99KbGfDOKrSOBqHY27fMXKv1VMA.jpg"
+      },
+      {
+        "name": "وحيد جلال",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/A9SBH2sxw6QJOrHULkPnvWuDnd7.jpg"
+      },
+      {
+        "name": "وديع الصافي",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/vU9VusE4nUUiXeuGwrbKrcYU25O.jpg"
+      },
+      {
+        "name": "Kigham",
+        "character": null,
+        "profile_image": null
+      },
+      {
+        "name": "نادية جمال",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/d47kebTMvnpYfHAoleR85CoMHqG.jpg"
+      },
+      {
+        "name": "عصام رجي",
+        "character": null,
+        "profile_image": null
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "يا صديقي كم تساوي_": null,
+  "سنوات الخطر_": {
+    "fv": 10,
+    "tmdb_id": 1381007,
+    "tmdb_media": "movie",
+    "tmdb_title": "سنوات الخطر",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Sanawat Al Khatar",
+        "overview": "Wael and his sister Marwa suffer from their parents being busy with them. Their father, Ahmed, is a senior lawyer and their mother, Nawal, is the deputy editor-in-chief of a magazine. Wael and his friends come up with the idea of ​​taking revenge on the rich, like their family, by stealing their cars and giving them to the poor, claiming that they are representatives of the Night of Power. Their crimes are repeated and the press is busy with the issue.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 108,
+    "original_title": "سنوات الخطر",
+    "poster": "https://image.tmdb.org/t/p/w500/uCqYFSjHMBc68nDCCPm7bzNgj4w.jpg",
+    "backdrop": null,
+    "description": "",
+    "rating": 9,
+    "vote_count": 1,
+    "age_rating": null,
+    "year": "1985",
+    "release_date": "1985-12-16",
+    "genres": [],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "نجدي حافظ",
+    "cast": [
+      {
+        "name": "شويكار",
+        "character": "Nawal Al-Manasterly",
+        "profile_image": "https://image.tmdb.org/t/p/w185/bWeR0PIZR1E809vfKEPXuH6vibn.jpg"
+      },
+      {
+        "name": "سماح أنور",
+        "character": "Marwa Ahmed",
+        "profile_image": "https://image.tmdb.org/t/p/w185/l8qoHeDrHdqYZz1wUDCfurbHMzF.jpg"
+      },
+      {
+        "name": "هشام سليم",
+        "character": "Wael Ahmed",
+        "profile_image": "https://image.tmdb.org/t/p/w185/mEsLAwETgrWHGwLviulP8TlXclb.jpg"
+      },
+      {
+        "name": "جميل راتب",
+        "character": "Ahmed Al-Manasterly",
+        "profile_image": "https://image.tmdb.org/t/p/w185/9ZNYtVH3LAq5UtGVnyPZvoKqlSp.jpg"
+      },
+      {
+        "name": "علاء عوض",
+        "character": "Sameh Tawfiq Abdel-Wadoud",
+        "profile_image": "https://image.tmdb.org/t/p/w185/4neYg1kykq4KfMeYItacuUZxeZf.jpg"
+      },
+      {
+        "name": "نهى العمروسي",
+        "character": "Maha",
+        "profile_image": "https://image.tmdb.org/t/p/w185/iWyui5pnCCRQ61lNnzLBmNb7Drs.jpg"
+      },
+      {
+        "name": "وائل نور",
+        "character": "Tarek",
+        "profile_image": "https://image.tmdb.org/t/p/w185/hDudGtpcqGIjtw2zkHDvwtAz2c9.jpg"
+      },
+      {
+        "name": "عبدالله محمود",
+        "character": "Abdullah",
+        "profile_image": "https://image.tmdb.org/t/p/w185/jRZWNpqe62wozZQcCi8RcDptSmn.jpg"
+      },
+      {
+        "name": "فكري صادق",
+        "character": "Campbell / Zaki Al-Qafl",
+        "profile_image": "https://image.tmdb.org/t/p/w185/dCiZd4fBOuYNW50e1oOJwEm2IOt.jpg"
+      },
+      {
+        "name": "عبدالله إسماعيل",
+        "character": "Anis - Attorney's Agent",
+        "profile_image": "https://image.tmdb.org/t/p/w185/dfkKdLGjvb80P3UM9fIkKiIcnwa.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "بنت الحته_": {
+    "fv": 10,
+    "tmdb_id": 1048601,
+    "tmdb_media": "movie",
+    "tmdb_title": "بنت الحتة",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "The Next-Door Girl",
+        "overview": "A drug dealer in love with university student Ikhlas resorts to taking revenge when she refuses to marry him because of her love for Omar.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 125,
+    "original_title": "بنت الحتة",
+    "poster": "https://image.tmdb.org/t/p/w500/b1lD3UbR9rPJ4XqcjLAlnyLUa6H.jpg",
+    "backdrop": null,
+    "description": "",
+    "rating": 9,
+    "vote_count": 1,
+    "age_rating": null,
+    "year": "1964",
+    "release_date": "1964-04-21",
+    "genres": [
+      "كوميديا",
+      "عائلي"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "حسن الصيفي",
+    "cast": [
+      {
+        "name": "أحمد رمزي",
+        "character": "Saleem, Solomon",
+        "profile_image": "https://image.tmdb.org/t/p/w185/qeuyXQVUdJsuWwsSEUYDWW22nVz.jpg"
+      },
+      {
+        "name": "زهرة العلا",
+        "character": "Ekhlas",
+        "profile_image": "https://image.tmdb.org/t/p/w185/mb3nrkoYuKVfQsrkkoCe4nYhjxa.jpg"
+      },
+      {
+        "name": "محمود إسماعيل",
+        "character": "Zaki Al-Fayoumi",
+        "profile_image": "https://image.tmdb.org/t/p/w185/wjfSquIDT51YMH8k4v0txqF1LZH.jpg"
+      },
+      {
+        "name": "سامية جمال",
+        "character": "Dancer Hassaniya",
+        "profile_image": "https://image.tmdb.org/t/p/w185/7oEqOHkig8YMOZUQQ041rNapJZ5.jpg"
+      },
+      {
+        "name": "شكري سرحان",
+        "character": "Omar Al-Labban",
+        "profile_image": "https://image.tmdb.org/t/p/w185/aDtuqqgvwAMkmbjVK4jFhKDaLPr.jpg"
+      },
+      {
+        "name": "توفيق الدقن",
+        "character": "Humbeke",
+        "profile_image": "https://image.tmdb.org/t/p/w185/wSEkxb6F73sfvntyIQoPRfBnxJr.jpg"
+      },
+      {
+        "name": "زوزو نبيل",
+        "character": "Um Ikhlas",
+        "profile_image": "https://image.tmdb.org/t/p/w185/xozRPPfJFkxL0bQQCTYmzsFZxwI.jpg"
+      },
+      {
+        "name": "عزيزة حلمي",
+        "character": "Umm Omar",
+        "profile_image": "https://image.tmdb.org/t/p/w185/cAEgxKb7BrJ7P6OIyZtM7Hdie9E.jpg"
+      },
+      {
+        "name": "جورج سيدهم",
+        "character": "Labib",
+        "profile_image": "https://image.tmdb.org/t/p/w185/6saaUS66LzUs4hiIpmwNrO6wpq.jpg"
+      },
+      {
+        "name": "حسن حسني",
+        "character": "Ganzir",
+        "profile_image": "https://image.tmdb.org/t/p/w185/vMG9Carh5bi18v5unk06aYvvKZw.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "الحلم القاتل_": {
+    "fv": 10,
+    "tmdb_id": 1412332,
+    "tmdb_media": "movie",
+    "tmdb_title": "الحلم القاتل",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "The Deadly Dream",
+        "overview": "The Deadly Dream  is a crime thriller film based on a story written and directed by Adel Al-Aasar in 1986. The screenplay and dialogue were written by Atef Beshay , and the film stars Elham Shaheen , Youssef Shaaban , Mahmoud Massoud , Randa, Sabry Abdel Moneim , and Medhat Morsi . The film revolves around Rami, a young graduate and the only son of a wealthy widow, and his friendship with the beautiful young woman, Nany, who devises a plan with her lover, \"The Prince,\" to control the young man and then push him to kill his mother.  The film was released in Egyptian cinemas on June 7, 1986.",
+        "tagline": "The Deadly Dream"
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 104,
+    "original_title": "الحلم القاتل",
+    "poster": "https://image.tmdb.org/t/p/w500/sel1TKQ05PdBlU5j3UmINnLN7Ig.jpg",
+    "backdrop": null,
+    "description": "",
+    "rating": null,
+    "vote_count": null,
+    "age_rating": null,
+    "year": "1986",
+    "release_date": "1986-06-07",
+    "genres": [
+      "جريمة",
+      "إثارة"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": null,
+    "cast": [
+      {
+        "name": "يوسف شعبان",
+        "character": "Adham El Prince",
+        "profile_image": "https://image.tmdb.org/t/p/w185/svhdm3fdJKkJdG5tCSSYV6Mynju.jpg"
+      },
+      {
+        "name": "إلهام شاهين",
+        "character": "Nany Ibrahim",
+        "profile_image": "https://image.tmdb.org/t/p/w185/hG3IfVj7D51Qm42ML64IR8dW3h8.jpg"
+      },
+      {
+        "name": "Mahmoud Massoud",
+        "character": "Ramy",
+        "profile_image": null
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "مين يجنن مين؟_": {
+    "fv": 10,
+    "tmdb_id": 771404,
+    "tmdb_media": "movie",
+    "tmdb_title": "مين يجنن مين؟",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Min yajnn myn?",
+        "overview": "When his ex-wife cheated on him, Adham has a nervous breakdown. After getting treated in a mental institution, he goes to live with his sister and two cousins. He falls in love with Noura, but her cousin disapproves and asks him to marry his sister instead.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 95,
+    "original_title": "مين يجنن مين؟",
+    "poster": "https://image.tmdb.org/t/p/w500/bCvwaWyMF7mXFXOpSc3kFnqxPIH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/qYxl9EDuqwEeWTkVIeYavTj8xbJ.jpg",
+    "description": "أدهم تعرض لخيانة زوجته وأصيب بانهيار عصبي ودخل مصحة عقلية وخرج ليعيش مع أخته عزيزة وبنات عمه نورة وشفيقة، وأصبح لا يؤمن بالحب ونتيجة لذلك كان يطفش كل العرسان",
+    "rating": null,
+    "vote_count": null,
+    "age_rating": null,
+    "year": "1981",
+    "release_date": "1981-04-13",
+    "genres": [
+      "دراما",
+      "كوميديا",
+      "رومنسية"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "أحمد فؤاد",
+    "cast": [
+      {
+        "name": "محمود ياسين",
+        "character": "أحمد الليثي",
+        "profile_image": "https://image.tmdb.org/t/p/w185/pGYBLZoB2F0jokdFY1Gob7uJmA5.jpg"
+      },
+      {
+        "name": "هالة فؤاد",
+        "character": "نورا",
+        "profile_image": "https://image.tmdb.org/t/p/w185/7ufDK6iUjJdJuNDO1rMcxUMKuA5.jpg"
+      },
+      {
+        "name": "حسين فهمي",
+        "character": "يونس / شريف",
+        "profile_image": "https://image.tmdb.org/t/p/w185/6u4eciBbQGsq5fmTFXj7eznUQxv.jpg"
+      },
+      {
+        "name": "هالة فاخر",
+        "character": "شفيقة - أخت نورا",
+        "profile_image": "https://image.tmdb.org/t/p/w185/omSAstcoVGK4Cldav56rIa9v15m.jpg"
+      },
+      {
+        "name": "إسعاد يونس",
+        "character": "عزيزة - أخت أدهم",
+        "profile_image": "https://image.tmdb.org/t/p/w185/jP7Sc5tSneEBTmni0npq87obq1g.jpg"
+      },
+      {
+        "name": "أسامة عباس",
+        "character": "أدهم",
+        "profile_image": "https://image.tmdb.org/t/p/w185/ow1gKSNAsMefRVJqVcG2kNdpBVT.jpg"
+      },
+      {
+        "name": "أحمد ماهر",
+        "character": "فريد",
+        "profile_image": "https://image.tmdb.org/t/p/w185/tpQq9hoXKlZR6oP1GI7CzMl5SOB.jpg"
+      },
+      {
+        "name": "منيرفا",
+        "character": "صفاء",
+        "profile_image": "https://image.tmdb.org/t/p/w185/4iwhKsRy4Pf1mbD9JdSjL7kIDnV.jpg"
+      },
+      {
+        "name": "عماد محرم",
+        "character": "هشام أبو الدهب",
+        "profile_image": "https://image.tmdb.org/t/p/w185/d6EyDLRg9b7ATqxZE1FJiXyl77b.jpg"
+      },
+      {
+        "name": "أمل إبراهيم",
+        "character": "ميمي",
+        "profile_image": "https://image.tmdb.org/t/p/w185/uCVmfo6ZRfQhU7OMckTg3fvFm54.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "نقطه رجوع_": {
+    "fv": 10,
+    "tmdb_id": 513992,
+    "tmdb_media": "movie",
+    "tmdb_title": "نقطة رجوع",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Point of Return",
+        "overview": "A man wakes up from a surgical operation after a car accident to find out that he lost his entire memory; soon he starts noticing strange things happening in his life and that his wife is not as she pretending to be.",
+        "tagline": "Return Point"
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 110,
+    "original_title": "نقطة رجوع",
+    "poster": "https://image.tmdb.org/t/p/w500/rXmvqkRREIBcf2LoImNjtxEAoUc.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/2x8FeBlJ0XJSTqnawYWrm5RzZtO.jpg",
+    "description": "حادث سيارة كبير نجت منة الزوجة ليلى بأعجوبة و لكن هاشم الجوهري زوجها تعرّض لإصابات بالغة في جسده مما إضطره لجراحات عديدة و لكن لم تسلم ذاكرته التي فقدها و فقد كل علاقته بالماضي و لم يكن لديه علم عن ماضيه سوى ما روى له من زوجته و بعض الأصدقاء المقربين, و مع عودته إلى ممارسة حياته الطبيعية بدأت تتكشف له بعض الحقائق التي لم تروى له بل وأنها غريبة بعض الشيء, شك في خيانة زوجته له و إكتشف بالصدفة أنه كان قد إستعان في الماضي بأحد الأشخاص لمراقبتها و لكن تبين له أنه من كان يخونها...أحداث متلاحقة تجعله يعيد البحث في الماضي المجهول بالنسبة له و تبدأ الحقائق غير المتوقعة في الظهور تباعا.",
+    "rating": 4.3,
+    "vote_count": 3,
+    "age_rating": null,
+    "year": "2008",
+    "release_date": "2008-03-19",
+    "genres": [
+      "حركة",
+      "إثارة",
+      "دراما"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "Hatem Farid",
+    "cast": [
+      {
+        "name": "شريف منير",
+        "character": "هاشم الجوهرى - سليم طه",
+        "profile_image": "https://image.tmdb.org/t/p/w185/69ttY5VkABXQeTcFZBkxcxvaXjf.jpg"
+      },
+      {
+        "name": "نور اللبنانية",
+        "character": "ليلى شاكر",
+        "profile_image": "https://image.tmdb.org/t/p/w185/3WrMP0CHwi3fPdxtOkbQtMdMHpW.jpg"
+      },
+      {
+        "name": "هيدي كرم",
+        "character": "سهام",
+        "profile_image": "https://image.tmdb.org/t/p/w185/oAKSE5MRo0SwWmgoHbn0t3UnSzE.jpg"
+      },
+      {
+        "name": "Mohamed Shoman",
+        "character": "همام السيد رجب",
+        "profile_image": "https://image.tmdb.org/t/p/w185/uDpqKXRREmCQ0zFW6jj4IMWtYjl.jpg"
+      },
+      {
+        "name": "جلال عبدالقادر",
+        "character": "شاكر والد ليلي",
+        "profile_image": "https://image.tmdb.org/t/p/w185/2F2y254bX93gwQdyeFaSiQPRmhk.jpg"
+      },
+      {
+        "name": "Maged Abdel Azim",
+        "character": "الدكتور حلمى مرجان",
+        "profile_image": "https://image.tmdb.org/t/p/w185/mZIuOmHYt2gGB5CqCzErT9RB5gw.jpg"
+      },
+      {
+        "name": "محمد سليمان",
+        "character": "عادل",
+        "profile_image": "https://image.tmdb.org/t/p/w185/xYfpITAPfpoEcBCz5cw6FVLeCwC.jpg"
+      },
+      {
+        "name": "سمية الجويني",
+        "character": "نانسي السكرتيرة",
+        "profile_image": "https://image.tmdb.org/t/p/w185/ieBzp370ZiIyEMNKJYBWNsEoCB1.jpg"
+      },
+      {
+        "name": "بهجت عدلي",
+        "character": "الدكتور",
+        "profile_image": "https://image.tmdb.org/t/p/w185/4owX308mUTKgzVeWol7Fv9S93gJ.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=tReGidj2aoM",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "الفول صديقي_": {
+    "fv": 10,
+    "tmdb_id": 631115,
+    "tmdb_media": "movie",
+    "tmdb_title": "الفول صديقي",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "My Friend's Beans",
+        "overview": "Abu Zeit al-Hilali works in the sale of beans and falafel, and decides to move to Zamalek, and marries Mervat without the knowledge of her father in his building, but her feelings are still attached to her lover Alaa.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 95,
+    "original_title": "الفول صديقي",
+    "poster": "https://image.tmdb.org/t/p/w500/vFzxNRVAvmBys7adh8KLJJgJnIf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/8mIgQYZZ6wKNIsJTJMI4EUkEJSx.jpg",
+    "description": "يعمل أبو زيت الهلالي في بيع الفول والفلافل، ويقرر الانتقال إلى الزمالك، ويتزوج من ميرفت دون علم والدها في عمارته، ولكن مشاعرها لا زالت معلقة بحبيبها علاء.",
+    "rating": null,
+    "vote_count": null,
+    "age_rating": null,
+    "year": "1985",
+    "release_date": "1985-03-18",
+    "genres": [
+      "كوميديا",
+      "دراما"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "حسين الوكيل",
+    "cast": [
+      {
+        "name": "سمير غانم",
+        "character": "أبو زيت الهلالي",
+        "profile_image": "https://image.tmdb.org/t/p/w185/vSqmd98zrxOAnDFnBGnt4Wihn7B.jpg"
+      },
+      {
+        "name": "مديحة كامل",
+        "character": "ميرفت",
+        "profile_image": "https://image.tmdb.org/t/p/w185/l5HaBDR9knXllZRIAiX1oga8jjy.jpg"
+      },
+      {
+        "name": "سعاد نصر",
+        "character": "نبوية",
+        "profile_image": "https://image.tmdb.org/t/p/w185/nT6VHDAuqFDE5WWEzQ5807kDuW0.jpg"
+      },
+      {
+        "name": "حاتم ذو الفقار",
+        "character": "علاء",
+        "profile_image": "https://image.tmdb.org/t/p/w185/esbeTATCtBCZ2UiQVU27v8I3CjD.jpg"
+      },
+      {
+        "name": "صلاح نظمي",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/n0jY20G7CvG7nS7aoKGa8Awfxpi.jpg"
+      },
+      {
+        "name": "علي الشريف",
+        "character": "المعلم علي",
+        "profile_image": "https://image.tmdb.org/t/p/w185/yqbj6gAt8clSeV3P0ymXqx5QN8g.jpg"
+      },
+      {
+        "name": "نجاح الموجي",
+        "character": "حنفي",
+        "profile_image": "https://image.tmdb.org/t/p/w185/1f0fbgqiLpoevn58YkP5K8BrwpN.jpg"
+      },
+      {
+        "name": "محمد الأدنداني",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/tBTgL1nfYW68gKTgVK8ypaHAzpY.jpg"
+      },
+      {
+        "name": "رجاء أمين",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/AmiZifWlqIKA85y9LrL4syZtehX.jpg"
+      },
+      {
+        "name": "أحمد عقل",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/qmiZB7kUiocqGOh0IlczQUWnv43.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=kYtSxUTaKyQ",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "صمت الخرفان_": {
+    "fv": 10,
+    "tmdb_id": 619878,
+    "tmdb_media": "movie",
+    "tmdb_title": "صمت الخرفان",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Silence of Sheep",
+        "overview": "Dr. Gomaa devises a special invention for the manufacture of medicines from medicinal herbs. His son, Dr. Hossam, is preparing to marry his colleague Huda, but Hossam is surprised by his father's death and stealing his invention. He decides to take revenge on the murderers after a journey of searching and investigation.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 95,
+    "original_title": "صمت الخرفان",
+    "poster": "https://image.tmdb.org/t/p/w500/arddtIx3vEQJDfaJ6MQanZxJOCx.jpg",
+    "backdrop": null,
+    "description": "",
+    "rating": null,
+    "vote_count": null,
+    "age_rating": null,
+    "year": "1995",
+    "release_date": "1995-05-10",
+    "genres": [
+      "كوميديا"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "Saeed Mohammad Marzouq",
+    "cast": [
+      {
+        "name": "أحمد آدم",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/lTA1mYQBPF42peiKKD8ArSI1sko.jpg"
+      },
+      {
+        "name": "حنان شوقي",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/wh012HByEPAXUNQnB65oFQfyovJ.jpg"
+      },
+      {
+        "name": "صلاح عبدالله",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/dlpv6csuikKoRAhOQQEdkvmZwUX.jpg"
+      },
+      {
+        "name": "حسين الشربيني",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/1GnDu7kInqO3nftZGUrUpC7cZy1.jpg"
+      },
+      {
+        "name": "وفاء عامر",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/dpUrp4IJlujffHZaeIsOIVTIqKd.jpg"
+      },
+      {
+        "name": "يوسف عيد",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/no3W8JMDXcQufoLrQYs2bPGNdyh.jpg"
+      },
+      {
+        "name": "محمد شرف",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/w8QXglT2mEiT51GTuMOZND3H5M.jpg"
+      },
+      {
+        "name": "حسين الإمام",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/wxzEgNYhCKHA0lYleMgo0FeC671.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "انذار بالطاعه_": {
+    "fv": 10,
+    "tmdb_id": 514385,
+    "tmdb_media": "movie",
+    "tmdb_title": "إنذار بالطاعة",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Obedience Warning",
+        "overview": "College student Amina (Leila Alawi) and lawyer Ibrahim (Mahmoud Hamida) are in love but many social and economic reasons prevent them from getting married. They decide to marry customarily in the presence of friends as witnesses on the contract paper.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 105,
+    "original_title": "إنذار بالطاعة",
+    "poster": "https://image.tmdb.org/t/p/w500/9ScMSFBiP8JSkNBBqZQe0AJOFD0.jpg",
+    "backdrop": null,
+    "description": "يتناول فيلم إنذار بالطاعة قصة حب رومانسية بين شاب وفتاة لا يستطيعان الزواج بسبب الظروف المادية . إضافة الى تيمات إجتماعية ثانوية أخرى . حيث يربط الحب بين الطالبة في الجامع أمينة (ليلى علوي) والمحام",
+    "rating": null,
+    "vote_count": null,
+    "age_rating": null,
+    "year": "1993",
+    "release_date": "1993-05-14",
+    "genres": [
+      "دراما"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "عاطف الطيب",
+    "cast": [
+      {
+        "name": "ليلى علوي",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/vX4NzKS2l0SR9z40hfXylXUxRoN.jpg"
+      },
+      {
+        "name": "محمود حميدة",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/8uSJfakEstaPOBqCtn1oIzJm7VZ.jpg"
+      },
+      {
+        "name": "ممدوح وافي",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/ssUaY8usUfllAqNLgZKu5zSivmJ.jpg"
+      },
+      {
+        "name": "أشرف عبدالباقي",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/5Kazsywa6e7bftoQcJEGXCLJHRZ.jpg"
+      },
+      {
+        "name": "أحمد آدم",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/lTA1mYQBPF42peiKKD8ArSI1sko.jpg"
+      },
+      {
+        "name": "مجدي كامل",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/y149S0WfKcbYrIqekzw6qo3JWTH.jpg"
+      },
+      {
+        "name": "أحمد سامي عبدالله",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/2BTgVRSyvl7a988YurnpoYg6X26.jpg"
+      },
+      {
+        "name": "محمد الصاوي",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/yIDRi8UuEnVqUXj1HQ46AV7LQN8.jpg"
+      },
+      {
+        "name": "أشرف طلبة",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/pnpvza2ZZx4WVqATs8Ti8CfuOUn.jpg"
+      },
+      {
+        "name": "لطفي لبيب",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/guGZ0Xv4csBj10ipPlQAgf0yq6o.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "اطلعولي بره_": {
+    "fv": 10,
+    "tmdb_id": 89461,
+    "tmdb_media": "tv",
+    "tmdb_title": "Step Outside With Paul Burt",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Step Outside With Paul Burt",
+        "overview": "Paul Burt reels in the best fishing spots, angling tips and the latest product reviews.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": null,
+    "original_title": "Step Outside With Paul Burt",
+    "poster": "https://image.tmdb.org/t/p/w500/5gz23XaAscftxlT2mWJ1SIU9muO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/m11vonpKZSDsNvInd12fWkk8WlX.jpg",
+    "description": "",
+    "rating": null,
+    "vote_count": null,
+    "age_rating": null,
+    "year": "2019",
+    "release_date": "2019-03-10",
+    "genres": [
+      "Sports"
+    ],
+    "country": "مصر",
+    "language": "الإنجليزية",
+    "director": null,
+    "cast": [
+      {
+        "name": "Paul Burt",
+        "character": "Paul Burt",
+        "profile_image": null
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": 1,
+    "episodes_count": 1,
+    "status": "Returning Series",
+    "content_type": "series"
+  },
+  "queen of katwe_": {
+    "fv": 10,
+    "tmdb_id": 317557,
+    "tmdb_media": "movie",
+    "tmdb_title": "Queen of Katwe",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Queen of Katwe",
+        "overview": "A young girl overcomes her disadvantaged upbringing in the slums of Uganda to become a Chess master.",
+        "tagline": "In chess, the small one can become the big one."
+      },
+      "fr": {
+        "title": "La Dame de Katwe",
+        "overview": "Le parcours extraordinaire de Phiona Mutesi, une jeune prodige des échecs d'origine ougandaise.",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 124,
+    "original_title": "Queen of Katwe",
+    "poster": "https://image.tmdb.org/t/p/w500/m8V2ud6uhV7qH6wEDoQ4Ujw99ji.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/awZwLXuPAGZEARF3y18S3qWt5LH.jpg",
+    "description": "",
+    "rating": 7.2,
+    "vote_count": 491,
+    "age_rating": "PG",
+    "year": "2016",
+    "release_date": "2016-09-23",
+    "genres": [
+      "دراما"
+    ],
+    "country": "الولايات المتحدة",
+    "language": "الإنجليزية",
+    "director": "ميرا ناير",
+    "cast": [
+      {
+        "name": "مادينا نالوانغا",
+        "character": "Phiona Mutesi",
+        "profile_image": null
+      },
+      {
+        "name": "ديفيد أويلو",
+        "character": "Robert Katende",
+        "profile_image": "https://image.tmdb.org/t/p/w185/7UZHRwOKe2cYxj8SeNUklyPYkns.jpg"
+      },
+      {
+        "name": "لوبيتا نيونقو",
+        "character": "Nakku Harriet",
+        "profile_image": "https://image.tmdb.org/t/p/w185/y40Wu1T742kynOqtwXASc5Qgm49.jpg"
+      },
+      {
+        "name": "Martin Kabanza",
+        "character": "Mugabi Brian",
+        "profile_image": null
+      },
+      {
+        "name": "Taryn \"Kay\" Kyaze",
+        "character": "Margaret Night Nantongo",
+        "profile_image": null
+      },
+      {
+        "name": "Esther Tebandeke",
+        "character": "Sarah Katende",
+        "profile_image": null
+      },
+      {
+        "name": "Ntare Guma Mbaho Mwine",
+        "character": "Tendo",
+        "profile_image": "https://image.tmdb.org/t/p/w185/woNUJoFwwiX67Ge20Sr4KWXuJvb.jpg"
+      },
+      {
+        "name": "Ethan Nazario Lubega",
+        "character": "Mukumbya Benjamin",
+        "profile_image": null
+      },
+      {
+        "name": "Nikita Waligwa",
+        "character": "Gloria Nansubuga",
+        "profile_image": null
+      },
+      {
+        "name": "Ronald Ssemaganda",
+        "character": "Ivan",
+        "profile_image": null
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=LTOhvSwIrS0",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "كره اليد تونس انغولا_": null,
+  "الكتبيه_": {
+    "fv": 10,
+    "tmdb_id": 259934,
+    "tmdb_media": "movie",
+    "tmdb_title": "El kotbia",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "The Bookstore",
+        "overview": "After a few years spent in France and in the West Indies, Jamil comes home as a broken man. He arrives in a bookshop in the center of colonial Tunis for a temporary job as a clerk. He is attracted to Aicha, 15 years older woman and the mother of the book shop owner Tarak.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 102,
+    "original_title": "El kotbia",
+    "poster": "https://image.tmdb.org/t/p/w500/jDDbYU366TuqWwdChjmSNZlw0tI.jpg",
+    "backdrop": null,
+    "description": "",
+    "rating": 9,
+    "vote_count": 1,
+    "age_rating": null,
+    "year": "2002",
+    "release_date": "2002-01-01",
+    "genres": [
+      "دراما"
+    ],
+    "country": "فرنسا",
+    "language": "العربية",
+    "director": "Nawfel Saheb-Ettaba",
+    "cast": [
+      {
+        "name": "Yadh Beji",
+        "character": null,
+        "profile_image": null
+      },
+      {
+        "name": "Martine Gafsi",
+        "character": null,
+        "profile_image": null
+      },
+      {
+        "name": "Ahmed Hafiane",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/nSCBrWwbNMYwwSQ5LuUMT0UALQh.jpg"
+      },
+      {
+        "name": "هند صبري",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/o8Cn0nzoUpsA6d8dORsZJWGVTCB.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "احكيلي عليها_": null,
+  "فرصه اخيره_": {
+    "fv": 10,
+    "tmdb_id": 101121,
+    "tmdb_media": "tv",
+    "tmdb_title": "فرصة أخيرة",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": "الفرصة الأخيرة",
+    "runtime": null,
+    "original_title": "فرصة أخيرة",
+    "poster": "https://image.tmdb.org/t/p/w500/mLAyksPDbYCLx3c80d0aH6W6kDb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/apoh9NO0kAmgDFlxh1ebqYPNF0b.jpg",
+    "description": "قصة حب هادئة تجمع بين امرأة توفى عنها زوجها، تضطر إلى العيش في منزل عائلته هي وابنها بعد وفاته؛ إلا أنها تقع في قصة حب تتسبب في حدوث عدد من النزاعات العائلية.",
+    "rating": null,
+    "vote_count": null,
+    "age_rating": null,
+    "year": "2018",
+    "release_date": "2018-10-11",
+    "genres": [],
+    "country": null,
+    "language": "العربية",
+    "director": null,
+    "cast": [],
+    "trailer_url": null,
+    "seasons_count": 1,
+    "episodes_count": 1,
     "status": "Ended",
     "content_type": "series"
   }
