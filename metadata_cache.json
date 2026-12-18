@@ -83381,9 +83381,9 @@
     "horoya": {
       "tv": 3,
       "name_en": "Horoya",
-      "badge": null,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xlpyzk1732933791.png",
       "jersey": null,
-      "stadium": null,
+      "stadium": "Centre Sportif de Yorokoguia",
       "stadium_city": null,
       "stadium_image": null,
       "color": null
@@ -83537,6 +83537,66 @@
       "stadium_city": null,
       "stadium_image": null,
       "color": null
+    },
+    "24 12 26": {
+      "tv": 3,
+      "name_en": null,
+      "badge": null,
+      "jersey": null,
+      "stadium": null,
+      "stadium_city": null,
+      "stadium_image": null,
+      "color": null
+    },
+    "ohod": {
+      "tv": 3,
+      "name_en": "Ohod",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/lg23871737690774.png",
+      "jersey": null,
+      "stadium": null,
+      "stadium_city": null,
+      "stadium_image": null,
+      "color": null
+    },
+    "al qadsia sc": {
+      "tv": 3,
+      "name_en": "Qadsia",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/i490ss1589987229.png",
+      "jersey": null,
+      "stadium": "Mohammed Al-Hamad Stadium",
+      "stadium_city": null,
+      "stadium_image": null,
+      "color": null
+    },
+    "lazio": {
+      "tv": 3,
+      "name_en": "Lazio",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rwqyvs1448806608.png",
+      "jersey": null,
+      "stadium": "Stadio Olimpico",
+      "stadium_city": null,
+      "stadium_image": null,
+      "color": "#87d8f7"
+    },
+    "alien": {
+      "tv": 3,
+      "name_en": "Alien",
+      "badge": null,
+      "jersey": null,
+      "stadium": null,
+      "stadium_city": null,
+      "stadium_image": null,
+      "color": null
+    },
+    "predator": {
+      "tv": 3,
+      "name_en": "Orlando Predators",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/h7kpqv1714485568.png",
+      "jersey": null,
+      "stadium": null,
+      "stadium_city": null,
+      "stadium_image": null,
+      "color": null
     }
   },
   "_leagues": {
@@ -83545,7 +83605,8 @@
     "afcon": "https://r2.thesportsdb.com/images/media/league/badge/n78hen1718080720.png",
     "champions_league": "https://r2.thesportsdb.com/images/media/league/badge/facv1u1742998896.png",
     "europa_league": "https://r2.thesportsdb.com/images/media/league/badge/mlsr7d1718774547.png",
-    "premier_league": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png"
+    "premier_league": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+    "saudi_pro_league": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png"
   },
   "ريغولار شوو_": null,
   "بنت النعمان_2026": {
@@ -211900,6 +211961,2850 @@
       }
     ],
     "trailer_url": "https://www.youtube.com/watch?v=j9Hjrs6WQ8M",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "hululu dreamland flying moco_": null,
+  "the strange chores_": {
+    "fv": 10,
+    "tmdb_id": 95393,
+    "tmdb_media": "tv",
+    "tmdb_title": "The Strange Chores",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "The Strange Chores",
+        "overview": "Charlie and Pierce are two teenage wannabe warrior-heroes who, together with the spirited ghost girl Que, master the skills they need to replace an ageing monster slayer by doing his strange, supernatural chores.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "Charlie et Pierce sont deux ados se prenant pour des héros. Avec le fantôme de Que, une jeune fille, ils se lancent dans l'apprentissage et la maîtrise des talents nécessaires pour remplacer un chasseur de monstres âgé, en remplissant ses étranges tâches surnaturelles.",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 11,
+    "original_title": "The Strange Chores",
+    "poster": "https://image.tmdb.org/t/p/w500/vFKcQxsMlQRm3nSMWRGoRDCRYww.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/uldrjJb1YorMTDAEiXypux5emku.jpg",
+    "description": "",
+    "rating": 4.2,
+    "vote_count": 5,
+    "age_rating": "TV-Y7",
+    "year": "2019",
+    "release_date": "2019-10-31",
+    "genres": [
+      "كوميديا",
+      "رسوم متحركة"
+    ],
+    "country": "أستراليا",
+    "language": "الإنجليزية",
+    "director": "Daley Pearson, Charlie Aspinwall",
+    "cast": [
+      {
+        "name": "مايكل فيليبو",
+        "character": "Charlie (voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/zpkBlS9F4FGbNxaOQY2AuvL18Q8.jpg"
+      },
+      {
+        "name": "Charlotte Nicdao",
+        "character": "Que (voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/rCqf3HcEr4GmSYAMqmdEpo6cZwr.jpg"
+      },
+      {
+        "name": "Nick Tate",
+        "character": "Helsing (voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/N3wyGlm8JPSaiqdWyO78wAA8GJ.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=Ced_xDxY9Jw",
+    "seasons_count": 3,
+    "episodes_count": 78,
+    "status": "Returning Series",
+    "content_type": "animation"
+  },
+  "dino mates_": {
+    "fv": 10,
+    "tmdb_id": 332572,
+    "tmdb_media": "tv",
+    "tmdb_title": "DINO MATES - Ferien bei Madame Freudenreich",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Dino Mates",
+        "overview": "Sophie and Leo spend summer with Grandma Clara, a retired biologist with a motorcycle sidecar. After finding living dinosaur eggs in a cave, they protect the hatched, gifted creatures from those who'd exploit them.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": null,
+    "original_title": "DINO MATES - Ferien bei Madame Freudenreich",
+    "poster": "https://image.tmdb.org/t/p/w500/slKuA5RtqZby9dzaXxEeXpA2xVH.jpg",
+    "backdrop": null,
+    "description": "",
+    "rating": 7,
+    "vote_count": 1,
+    "age_rating": null,
+    "year": "2026",
+    "release_date": "2026-01-27",
+    "genres": [
+      "عائلي"
+    ],
+    "country": "ألمانيا",
+    "language": "الألمانية",
+    "director": null,
+    "cast": [],
+    "trailer_url": null,
+    "seasons_count": 1,
+    "episodes_count": 26,
+    "status": "Returning Series",
+    "content_type": "series"
+  },
+  "ايانو_": null,
+  "ذا ستراينج تشورز_": null,
+  "هيكسفيتس اند ماجيك بيتس_": null,
+  "2 بروك غيرلز_2012": null,
+  "دي تي اف سانت لويس_2026": {
+    "fv": 10,
+    "tmdb_id": 206828,
+    "tmdb_media": "tv",
+    "tmdb_title": "DTF St. Louis",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "DTF St. Louis",
+        "overview": "A love triangle among three adults experiencing middle-age malaise leads to one of them ending up dead.",
+        "tagline": "You never know which way a friendship will swing."
+      },
+      "fr": {
+        "title": null,
+        "overview": "Dans cette série à l'humour noir, un triangle amoureux entre trois adultes en proie au mal-être de la quarantaine conduit à la mort de l'un d'eux.",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": null,
+    "original_title": "DTF St. Louis",
+    "poster": "https://image.tmdb.org/t/p/w500/n6V2sqIrfuntsp6C6RAdhAINrvF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/7aWCYXHvnc9m71iTDmLF4DW4cr4.jpg",
+    "description": "",
+    "rating": 7,
+    "vote_count": 166,
+    "age_rating": "TV-MA",
+    "year": "2026",
+    "release_date": "2026-03-01",
+    "genres": [
+      "دراما",
+      "كوميديا",
+      "غموض"
+    ],
+    "country": "الولايات المتحدة",
+    "language": "الإنجليزية",
+    "director": "Steven Conrad",
+    "cast": [
+      {
+        "name": "ديفيد هاربر",
+        "character": "Floyd Smernitch",
+        "profile_image": "https://image.tmdb.org/t/p/w185/qMFtMWlYVtFVyBoBhX5IoA5sN5a.jpg"
+      },
+      {
+        "name": "جيسون بيتمان",
+        "character": "Clark Forrest",
+        "profile_image": "https://image.tmdb.org/t/p/w185/8e6mt0vGjPo6eW52gqRuXy5YnfN.jpg"
+      },
+      {
+        "name": "ليندا إدنا كاردليني",
+        "character": "Carol Love-Smernitch",
+        "profile_image": "https://image.tmdb.org/t/p/w185/bcycvynDprC1rrhBNrnBjn5uOUd.jpg"
+      },
+      {
+        "name": "ريتشارد جينكينز",
+        "character": "Donoghue Homer",
+        "profile_image": "https://image.tmdb.org/t/p/w185/muT3RZG9hiKaKojD751RcQ5tGEy.jpg"
+      },
+      {
+        "name": "جوي صنداي",
+        "character": "Jodie Plumb",
+        "profile_image": "https://image.tmdb.org/t/p/w185/phPn3BRW1vZzxkl3hgEy8umzXn.jpg"
+      },
+      {
+        "name": "Arlan Ruf",
+        "character": "Richard Smernitch",
+        "profile_image": "https://image.tmdb.org/t/p/w185/bfLIC3qDeV5Jyzm9n2c02BjUiel.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=u1XHd5rIvmY",
+    "seasons_count": 1,
+    "episodes_count": 7,
+    "status": "Ended",
+    "content_type": "series"
+  },
+  "al hassila 24 12 26_": null,
+  "special interview 24 12 26_": null,
+  "special report 24 12 26_": null,
+  "the summary 1 24 12 26_": null,
+  "بطاطس واحده، واثنتان_": null,
+  "مشاعر متشابكه_": null,
+  "غيمه_": {
+    "fv": 10,
+    "tmdb_id": null,
+    "tmdb_media": null,
+    "tmdb_title": null,
+    "verified": false,
+    "i18n": null,
+    "tagline": null,
+    "runtime": null,
+    "original_title": "The Marshmallow Times",
+    "poster": null,
+    "backdrop": null,
+    "description": "",
+    "rating": null,
+    "vote_count": null,
+    "age_rating": null,
+    "year": "2004",
+    "release_date": null,
+    "genres": [],
+    "country": "اليابان",
+    "language": null,
+    "director": null,
+    "cast": [],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": null,
+    "content_type": "series"
+  },
+  "نحل وعسل_": null,
+  "صندوق الموسيقي_": {
+    "fv": 10,
+    "tmdb_id": 44892,
+    "tmdb_media": "movie",
+    "tmdb_title": "The Music Box",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "The Music Box",
+        "overview": "The Laurel & Hardy Moving Co. have a challenging job on their hands (and backs): hauling a player piano up a monumental flight of stairs to Prof. von Schwarzenhoffen's house. Their task is complicated by a sassy nursemaid and, unbeknownst to them, the impatient Prof. von Schwarzenhoffen himself. But the biggest problem is the force of gravity, which repeatedly pulls the piano back down to the bottom of the stairs.",
+        "tagline": "Mr. Laurel and Mr. Hardy decided to reorganize and resupervise their entire financial structure- so they took the $3.80 and went into business."
+      },
+      "fr": {
+        "title": "Laurel et Hardy - Livreurs sachant livrer",
+        "overview": "La villa dans laquelle Stan Laurel et Oliver Hardy, déménageurs, doivent installer un piano, se situe au sommet d'une côte. On ne peut y accéder que par un escalier vertigineux. Et le piano ne se laisse pas faire...",
+        "tagline": "M. Laurel et M. Hardy ont décidé de réorganiser et de superviser l'ensemble de leur structure financière. Ils ont donc pris les 3,80 dollars et se sont lancés dans les affaires."
+      }
+    },
+    "tagline": null,
+    "runtime": 29,
+    "original_title": "The Music Box",
+    "poster": "https://image.tmdb.org/t/p/w500/zwU0Y7VS3d326v1pYY7kif1y7xQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/2tojbEvHMSOX5AKa0eHfnB1rpqE.jpg",
+    "description": "",
+    "rating": 7.5,
+    "vote_count": 234,
+    "age_rating": "NR",
+    "year": "1932",
+    "release_date": "1932-04-16",
+    "genres": [
+      "كوميديا"
+    ],
+    "country": "الولايات المتحدة",
+    "language": "الإنجليزية",
+    "director": "James Parrott",
+    "cast": [
+      {
+        "name": "Oliver Hardy",
+        "character": "Ollie",
+        "profile_image": "https://image.tmdb.org/t/p/w185/byzeG5z2HRMajhI7ML2zbcSyuvv.jpg"
+      },
+      {
+        "name": "Stan Laurel",
+        "character": "Stan",
+        "profile_image": "https://image.tmdb.org/t/p/w185/xQBTne5JZnaDMblsFnsFFNzOut.jpg"
+      },
+      {
+        "name": "Billy Gilbert",
+        "character": "Professor von Schwarzenhoffen (uncredited)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/xEqQLDrbtY2TlANNbXwXPG3ZDyK.jpg"
+      },
+      {
+        "name": "William Gillespie",
+        "character": "Piano Salesman (uncredited)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/pzl1sf0FRwey3Xpj1bWKxrbrdOq.jpg"
+      },
+      {
+        "name": "Charlie Hall",
+        "character": "Postman (uncredited)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/huLPhEhh8pO9v0gSJb7HVB76GRZ.jpg"
+      },
+      {
+        "name": "Hazel Howell",
+        "character": "Mrs. von Schwarzenhoffen (uncredited)",
+        "profile_image": null
+      },
+      {
+        "name": "Lilyan Irene",
+        "character": "Nursemaid (uncredited)",
+        "profile_image": null
+      },
+      {
+        "name": "Sam Lufkin",
+        "character": "Policeman (uncredited)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/6rlIeNS8hDFKjNYN7HX3TS0AxOA.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=jw2U7c1alXE",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "سعاده العطاء_": null,
+  "حكايات العم مصلح الشاطر سليم_": null,
+  "اكوامان_": {
+    "fv": 10,
+    "tmdb_id": 572802,
+    "tmdb_media": "movie",
+    "tmdb_title": "أكوامان و المملكة المفقودة",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Aquaman and the Lost Kingdom",
+        "overview": "Black Manta seeks revenge on Aquaman for his father's death. Wielding the Black Trident's power, he becomes a formidable foe. To defend Atlantis, Arthur (Aquaman) forges an alliance with his imprisoned brother. They must protect the kingdom.",
+        "tagline": "The tide is turning."
+      },
+      "fr": {
+        "title": "Aquaman et le Royaume perdu",
+        "overview": "Alors qu'Arthur Curry affronte ses responsabilités de Roi des Sept Mers, un pouvoir antique enfoui depuis longtemps se déchaîne. Après avoir été témoin de l'effet de ces forces obscures, Aquaman doit forger une alliance difficile avec un vieil ennemi et se lancer dans un voyage périlleux pour protéger sa famille, son royaume et le monde d'une dévastation irréversible.",
+        "tagline": "Que les océans se déchaînent."
+      }
+    },
+    "tagline": null,
+    "runtime": 124,
+    "original_title": "Aquaman and the Lost Kingdom",
+    "poster": "https://image.tmdb.org/t/p/w500/bogXxyid9B3qukICCXkoQKN5lqE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/bckxSN9ueOgm0gJpVJmPQrecWul.jpg",
+    "description": "عندما يتم إطلاق العنان لقوة قديمة ، يجب على أكوامان إقامة تحالف غير مستقر مع حليف غير متوقع لحماية أتلانتس والعالم من الدمار الذي لا رجعة فيه.",
+    "rating": 6.5,
+    "vote_count": 3826,
+    "age_rating": "PG-13",
+    "year": "2023",
+    "release_date": "2023-12-20",
+    "genres": [
+      "حركة",
+      "مغامرة",
+      "فانتازيا"
+    ],
+    "country": "الولايات المتحدة",
+    "language": "الإنجليزية",
+    "director": "جيمس وان",
+    "cast": [
+      {
+        "name": "جايسون موموا",
+        "character": "Arthur",
+        "profile_image": "https://image.tmdb.org/t/p/w185/rsdpJXHtKDq4oAlWQyF01N4neBV.jpg"
+      },
+      {
+        "name": "باتريك ويلسون",
+        "character": "Orm",
+        "profile_image": "https://image.tmdb.org/t/p/w185/tc1ezEfIY8BhCy85svOUDtpBFPt.jpg"
+      },
+      {
+        "name": "Yahya Abdul-Mateen II",
+        "character": "Black Manta",
+        "profile_image": "https://image.tmdb.org/t/p/w185/38D1WYFVUlcuaVvMbyFvctrDlDR.jpg"
+      },
+      {
+        "name": "راندال بارك",
+        "character": "Dr. Shin",
+        "profile_image": "https://image.tmdb.org/t/p/w185/u1QpbjVIKegk79DJG9HFmg9Ljv4.jpg"
+      },
+      {
+        "name": "آمبر هيرد",
+        "character": "Mera",
+        "profile_image": "https://image.tmdb.org/t/p/w185/vnDolRlZWiOLBg1N0hsUTz4OH4C.jpg"
+      },
+      {
+        "name": "نيكول كيدمان",
+        "character": "Atlanna",
+        "profile_image": "https://image.tmdb.org/t/p/w185/4KSQDodyBtTDMaREYgMdWD1LbH1.jpg"
+      },
+      {
+        "name": "دولف لندجرين",
+        "character": "King Nereus",
+        "profile_image": "https://image.tmdb.org/t/p/w185/fB1tOws6Gav0xE8LYlELEb82hJt.jpg"
+      },
+      {
+        "name": "تيمويرا موريسون",
+        "character": "Tom",
+        "profile_image": "https://image.tmdb.org/t/p/w185/qGGYYjLMfuWmywgVixsu88PIbJn.jpg"
+      },
+      {
+        "name": "Lillah Indya Moore",
+        "character": "Karshon",
+        "profile_image": "https://image.tmdb.org/t/p/w185/uIRHpgbj9DfjMksigXmi497xRqU.jpg"
+      },
+      {
+        "name": "بيلو أسبيك",
+        "character": "Kordax",
+        "profile_image": "https://image.tmdb.org/t/p/w185/hUJAtjbYG7rqm54aoWtNWeeKjTY.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=4cSkHPW-MPE",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "pandora hearts_": {
+    "fv": 10,
+    "tmdb_id": 35971,
+    "tmdb_media": "tv",
+    "tmdb_title": "PandoraHearts",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Pandora Hearts",
+        "overview": "Oz Vessalius, heir to one of the duke houses, has just turned fifteen. His life is rich and carefree, darkened only by the constant absence of his father. At his coming-of-age ceremony, however, everything changes. For no reason that he can discern, he's cast into the prison known as the \"Abyss\", only to be saved by a \"chain\" known as Alice, the bloodstained black rabbit. It is unknown why was he cast into Abyss, how does Alice factor into it all, and what does the organization known as \"Pandora\" want with him.",
+        "tagline": null
+      },
+      "fr": {
+        "title": "Pandora Hearts",
+        "overview": "Oz Vessalius, héritier d'une maison de Duc, vient tout juste d'avoir quinze ans. Sa vie est riche et insouciante, mais assombrie par l'absence constante de son père...\n\nLors de son passage à l'âge de la cérémonie, tout change. Pour aucune raison apparente, il est jeté dans la prison connue sous le nom de \"Abyss\", pour être sauvé par une \"chain\" connue sous le nom d'Alice, le lapin de sang noir. Pourquoi a t-il été jeté dans Abyss ? Qui est réellement Alice dans tout cela ? Qu'est ce que l'organisation connue sous le nom de \"Pandora\" lui veut ?",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 24,
+    "original_title": "PandoraHearts",
+    "poster": "https://image.tmdb.org/t/p/w500/sTcIkpSNRBVEqVIpcujCnB1r6xO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/9KHdLVv592ECZPHAkQSLTMA7uYZ.jpg",
+    "description": "",
+    "rating": 6.7,
+    "vote_count": 27,
+    "age_rating": "TV-14",
+    "year": "2009",
+    "release_date": "2009-04-02",
+    "genres": [
+      "رسوم متحركة",
+      "حركة ومغامرة",
+      "دراما",
+      "غموض"
+    ],
+    "country": "اليابان",
+    "language": "اليابانية",
+    "director": "望月淳",
+    "cast": [
+      {
+        "name": "جونكو ميناغاوا",
+        "character": "Oz Vessalius (voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/vylNOlXVmYFW8TJgq3Dvgoq1dy5.jpg"
+      },
+      {
+        "name": "川澄綾子",
+        "character": "Alice (voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/vb4cgQUlZdaZT3P4RI27x2PGwpH.jpg"
+      },
+      {
+        "name": "أكيرا إيشيدا",
+        "character": "Xerxes Break (voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/jnW2Gn2NlR2uwOCeyOuzypnTmkH.jpg"
+      },
+      {
+        "name": "花澤香菜",
+        "character": "Sharon Rainsworth (voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/mXdG6dBVQPJE7c1bnN72DHigP6F.jpg"
+      },
+      {
+        "name": "دايسكي أونو",
+        "character": "Jack Vessalius (voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/5rjl28lx84JjRS0hzq3Ajvx2dhp.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=9Psc_hBkOoc",
+    "seasons_count": 1,
+    "episodes_count": 25,
+    "status": "Ended",
+    "content_type": "animation"
+  },
+  "هاردكور تي في_1993": null,
+  "مايك بروير بورن ديلر_": null,
+  "8 films stars_": null,
+  "puppy love_": {
+    "fv": 10,
+    "tmdb_id": 1143319,
+    "tmdb_media": "movie",
+    "tmdb_title": "Puppy Love",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Puppy Love",
+        "overview": "After a disastrous first date, wild-child Nicole and socially-anxious Max vow to lose each other’s numbers until they learn that their dogs found a love match, and now puppies are on the way! The hilariously mismatched Nicole and Max are forced to become responsible co-parents, but may end up finding love themselves.",
+        "tagline": "One bone can change everything."
+      },
+      "fr": {
+        "title": null,
+        "overview": "Après un premier rendez-vous catastrophique, Nicole, une rebelle dans l’âme, et Max, un introverti anxieux, jurent de perdre leurs numéros de téléphone respectifs. Ça, c’est jusqu’à ce qu’ils apprennent que leurs chiens attendent des chiots. Nicole et Max sont obligés de devenir des coparents responsables. Peut-être finiront-ils par trouver l’amour à leur tour.",
+        "tagline": "Un os peut tout changer."
+      }
+    },
+    "tagline": null,
+    "runtime": 106,
+    "original_title": "Puppy Love",
+    "poster": "https://image.tmdb.org/t/p/w500/zjpsW3sflsoxahFyFujvTnWUuqV.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/pzvnnpJmCtSZMw44WYVEqldhn17.jpg",
+    "description": "بعد موعد غرامي فاشل، يقرر ماكس ونيكول إنهاء علاقتهما للأبد، ولكن تجمع صدفة طريفة بين كلبيهما، وسرعان ما تتطور العلاقة بينهما.",
+    "rating": 7,
+    "vote_count": 373,
+    "age_rating": "R",
+    "year": "2023",
+    "release_date": "2023-08-22",
+    "genres": [
+      "كوميديا",
+      "رومنسية"
+    ],
+    "country": "كندا",
+    "language": "الإنجليزية",
+    "director": "Nicholas Fabiano, Richard Alan Reid",
+    "cast": [
+      {
+        "name": "Lucy Hale",
+        "character": "Nicole Matthews",
+        "profile_image": "https://image.tmdb.org/t/p/w185/9meaYbWrMOpyIn3sWGTQXKGLiea.jpg"
+      },
+      {
+        "name": "Grant Gustin",
+        "character": "Max Stevenson",
+        "profile_image": "https://image.tmdb.org/t/p/w185/kEGU1gGySIe63lyL7AnwXEw4rQn.jpg"
+      },
+      {
+        "name": "Jane Seymour",
+        "character": "Diane Matthews",
+        "profile_image": "https://image.tmdb.org/t/p/w185/4crZXhSXSeAiwZDZyjfQ9dMgbj0.jpg"
+      },
+      {
+        "name": "Michael Hitchcock",
+        "character": "Dr. Hert",
+        "profile_image": "https://image.tmdb.org/t/p/w185/sLKiaWJtExmjORZCVYHB0cTgmMn.jpg"
+      },
+      {
+        "name": "Nore Davis",
+        "character": "Sid",
+        "profile_image": "https://image.tmdb.org/t/p/w185/gkFu0ScZrDg6HsxdUc4Rih77MsV.jpg"
+      },
+      {
+        "name": "Alessandro Miro",
+        "character": "Hunter Fosterini",
+        "profile_image": "https://image.tmdb.org/t/p/w185/yw4UB5cvGygfus4JpSgPpPZFcPq.jpg"
+      },
+      {
+        "name": "Corey Woods",
+        "character": "Harper",
+        "profile_image": "https://image.tmdb.org/t/p/w185/4tzSmwFwei6bmTJjo6eOkZTMuoj.jpg"
+      },
+      {
+        "name": "Sarah Almonte Peguero",
+        "character": "Naomi",
+        "profile_image": "https://image.tmdb.org/t/p/w185/uwSPa6wHotwVXLLnaPzrwugJinM.jpg"
+      },
+      {
+        "name": "Rachel Risen",
+        "character": "Lorraine",
+        "profile_image": "https://image.tmdb.org/t/p/w185/qoSD7uM8wEZgKBoUYv7SsAUgl1Y.jpg"
+      },
+      {
+        "name": "Christine Lee",
+        "character": "Shay",
+        "profile_image": "https://image.tmdb.org/t/p/w185/jnLTbuWX7GtXeJrZzv7z2WEKxY8.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=04Qr0Yj0hAs",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "وانتد_": {
+    "fv": 10,
+    "tmdb_id": 8909,
+    "tmdb_media": "movie",
+    "tmdb_title": "مطلوب",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Wanted",
+        "overview": "Doormat Wesley Gibson is an office worker whose life is going nowhere. He meets an attractive woman named Fox and discovers that his recently murdered father - whom Wesley never knew - belonged to the Fraternity, a secret society of assassins which takes its orders from Fate itself. Fox and Sloan, the Fraternity's leader, teach Wesley, through intense training, to tap into dormant powers and hone his innate killing skills. Though he enjoys his newfound abilities, he begins to suspect that there is more to the Fraternity than meets the eye.",
+        "tagline": "Choose your destiny."
+      },
+      "fr": {
+        "title": "Wanted : Choisis ton destin",
+        "overview": "Wesley GIBSON, jeune employé angoissé et vulnérable, voit sa vie basculer lorsqu’une tueuse d’élite nommée Fox lui révèle qu’il est issu d’une lignée d’assassins dotés appartenant à une secte secrète. Sous l’impulsion de ses nouvelles capacités et du charismatique Sloan, Wesley s’entraîne à devenir un membre de cette confrérie afin de venger l'assassinat de son père. Cependant, tout n'est pas ce qui semble être...",
+        "tagline": "Choisis ton destin."
+      }
+    },
+    "tagline": null,
+    "runtime": 110,
+    "original_title": "Wanted",
+    "poster": "https://image.tmdb.org/t/p/w500/njy7Pz7ZHZceO7lNfGIHKphY8Hd.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/vjwuT8EzWY96W6nrJKZNI2WJU87.jpg",
+    "description": "اختر مصيرك.  ممسحة يكتشف ويسلي جيبسون أن والده الذي قتل مؤخرا - والذي لم يعرفه ويسلي أبدا - ينتمي إلى نقابة سرية من القتلة. بعد أن قام وعاء جنسي مكسو بالجلد بتجنيد ويسلي في المجتمع ، شحذ مهاراته الفطرية في القتل وتحول إلى منتقم.",
+    "rating": 6.5,
+    "vote_count": 7966,
+    "age_rating": "R",
+    "year": "2008",
+    "release_date": "2008-06-19",
+    "genres": [
+      "حركة",
+      "إثارة",
+      "جريمة"
+    ],
+    "country": "الولايات المتحدة",
+    "language": "الإنجليزية",
+    "director": "تيمور بيكمامبيتوف",
+    "cast": [
+      {
+        "name": "جيمس ماكافوي",
+        "character": "Wesley Gibson",
+        "profile_image": "https://image.tmdb.org/t/p/w185/u4REKbm3zhFI2J5tVyqRovGRYUJ.jpg"
+      },
+      {
+        "name": "أنجلينا جولي",
+        "character": "Fox",
+        "profile_image": "https://image.tmdb.org/t/p/w185/bXNxIKcJ5cNNW8QFrBPWcfTSu9x.jpg"
+      },
+      {
+        "name": "مورغان فريمان",
+        "character": "Sloan",
+        "profile_image": "https://image.tmdb.org/t/p/w185/jPsLqiYGSofU4s6BjrxnefMfabb.jpg"
+      },
+      {
+        "name": "Terence Stamp",
+        "character": "Pekwarsky",
+        "profile_image": "https://image.tmdb.org/t/p/w185/ept9urkuhPbGndVXkERw39R9oid.jpg"
+      },
+      {
+        "name": "توماس كريتشمان",
+        "character": "Cross",
+        "profile_image": "https://image.tmdb.org/t/p/w185/7M0P39a3CVA22dJyv5YQEkTThU7.jpg"
+      },
+      {
+        "name": "كومن",
+        "character": "The Gunsmith",
+        "profile_image": "https://image.tmdb.org/t/p/w185/eggJAnJxpn8wYraX7ea5svETB54.jpg"
+      },
+      {
+        "name": "Kristen Hager",
+        "character": "Cathy",
+        "profile_image": "https://image.tmdb.org/t/p/w185/2PviKeFR98erJ8KocpM3ZQRbVQL.jpg"
+      },
+      {
+        "name": "Marc Warren",
+        "character": "The Repairman",
+        "profile_image": "https://image.tmdb.org/t/p/w185/sIsnids6kyarj8QjMrlA1j9p08n.jpg"
+      },
+      {
+        "name": "David O'Hara",
+        "character": "Mr. X",
+        "profile_image": "https://image.tmdb.org/t/p/w185/8Mqq3CqPv0d7K1SwaNfFNzcRfxX.jpg"
+      },
+      {
+        "name": "დათო ბახტაძე",
+        "character": "The Butcher",
+        "profile_image": "https://image.tmdb.org/t/p/w185/o3TjoB0iVpWGYkmRAnx2yv0RZTU.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=b9YEdjEKme0",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "she s funny that way_": {
+    "fv": 10,
+    "tmdb_id": 245906,
+    "tmdb_media": "movie",
+    "tmdb_title": "She's Funny That Way",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "She's Funny That Way",
+        "overview": "On the set of a playwright's new project, a love triangle forms between his wife, her ex-lover, and the call girl-turned-actress cast in the production.",
+        "tagline": "Show biz has always been a little screwball."
+      },
+      "fr": {
+        "title": "Broadway therapy",
+        "overview": "Venue tenter sa chance à Hollywood, Isabella rencontre Arnold, un charmant metteur en scène de Broadway. C’est à cet instant que sa vie bascule. À travers les souvenirs – plus ou moins farfelus – qu’elle confie à une journaliste, l’ancienne escort girl de Brooklyn raconte comment ce «rendez-vous» lui a tout à coup apporté une fortune, et une chance qui ne se refuse pas... Tous ceux qui se trouvent mêlés de près ou de loin à cette délirante histoire vont voir leur vie changer à jamais dans un enchaînement de péripéties aussi réjouissantes qu’imprévisibles. Personne n’en sortira indemne, ni l’épouse d’Arnold, Delta, ni le comédien Seth Gilbert, ni le dramaturge Joshua Fleet, pas même Jane, la psy d’Isabella...",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 93,
+    "original_title": "She's Funny That Way",
+    "poster": "https://image.tmdb.org/t/p/w500/2FiZVfwz27bvMROkud3dlFyE8uA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/ocQbjedQkWNaUj8queTgPGlVRlx.jpg",
+    "description": "",
+    "rating": 6,
+    "vote_count": 741,
+    "age_rating": "R",
+    "year": "2015",
+    "release_date": "2015-04-22",
+    "genres": [
+      "كوميديا",
+      "رومنسية"
+    ],
+    "country": "الولايات المتحدة",
+    "language": "الإنجليزية",
+    "director": "Peter Bogdanovich",
+    "cast": [
+      {
+        "name": "Owen Wilson",
+        "character": "Arnold Albertson",
+        "profile_image": "https://image.tmdb.org/t/p/w185/5A46lNOwmpX77jAdhyKxU7e2Hub.jpg"
+      },
+      {
+        "name": "إيموجين بوتس",
+        "character": "Isabella Patterson",
+        "profile_image": "https://image.tmdb.org/t/p/w185/7uMFX0ecPZT2tc8L5DFFNbUckc9.jpg"
+      },
+      {
+        "name": "كاثرين هان",
+        "character": "Delta Simmons",
+        "profile_image": "https://image.tmdb.org/t/p/w185/9sVllAKfEls3SJD3GoPm2JEZoa5.jpg"
+      },
+      {
+        "name": "ويل فورتيه",
+        "character": "Joshua Fleet",
+        "profile_image": "https://image.tmdb.org/t/p/w185/4VEzbkL3HwHTUZAPA5PyypFG2U.jpg"
+      },
+      {
+        "name": "ريس ايفانز",
+        "character": "Seth Gilbert",
+        "profile_image": "https://image.tmdb.org/t/p/w185/5X8XcIqCDxsQYyHdx7mBwPVkSTs.jpg"
+      },
+      {
+        "name": "Lucy Punch",
+        "character": "Kandi",
+        "profile_image": "https://image.tmdb.org/t/p/w185/aCQb4lCw4LZV9e41CZch3QeiaXO.jpg"
+      },
+      {
+        "name": "جوانا لوملي",
+        "character": "Vivian Claremont",
+        "profile_image": "https://image.tmdb.org/t/p/w185/omQvLqkQf9yemMroaj6MJbf37sf.jpg"
+      },
+      {
+        "name": "Cybill Shepherd",
+        "character": "Nettie Finkelstein",
+        "profile_image": "https://image.tmdb.org/t/p/w185/ci20y6ilSmiw759cUwQVheOqNaD.jpg"
+      },
+      {
+        "name": "Illeana Douglas",
+        "character": "Judy",
+        "profile_image": "https://image.tmdb.org/t/p/w185/78apBb2tg9e3L60e0Z9Sssroq7z.jpg"
+      },
+      {
+        "name": "Richard Lewis",
+        "character": "Al Finkelstein",
+        "profile_image": "https://image.tmdb.org/t/p/w185/yyTBCwdS0A4rbii6dMPeY5TG0PF.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=tjQqJwpYwN8",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "فلشد اواي_": null,
+  "the black demon_": {
+    "fv": 10,
+    "tmdb_id": 890771,
+    "tmdb_media": "movie",
+    "tmdb_title": "The Black Demon",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "The Black Demon",
+        "overview": "Oilman Paul Sturges' idyllic family vacation turns into a nightmare when they encounter a ferocious megalodon shark that will stop at nothing to protect its territory. Stranded and under constant attack, Paul and his family must somehow find a way to get his family back to shore alive before it strikes again in this epic battle between humans and nature.",
+        "tagline": "Nature bites back."
+      },
+      "fr": {
+        "title": null,
+        "overview": "Paul Sturges et sa famille partent en vacances dans une ville côtière mexicaine que sa femme et lui avaient l’habitude de visiter. Une fois rendus à destination, ils découvrent que la ville en question a mystérieusement disparu. C’est alors qu’un mythique mégalodon connu selon la légende sous le nom du démon noir surgit des profondeurs de l’océan, forçant l’homme à sauver sa famille des dents de ce requin assoiffé de sang.",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 101,
+    "original_title": "The Black Demon",
+    "poster": "https://image.tmdb.org/t/p/w500/6ecSjKSjgIULyHfrfyyg9vgAI33.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/cvpgZt6bxHLWUqdQTAxn0ZJri8o.jpg",
+    "description": "تتحول عطلة عائلة (بول ستورجس) إلى الجحيم بعد ما يحاصروا من قبل قرش ضخم، ومع هجمات القرش المتلاحقة يبحث (بول) عن طريقة لحماية عائلته وإعادتهم إلى البر آمنين.",
+    "rating": 5.9,
+    "vote_count": 746,
+    "age_rating": "R",
+    "year": "2023",
+    "release_date": "2023-04-26",
+    "genres": [
+      "إثارة",
+      "رعب"
+    ],
+    "country": "الولايات المتحدة",
+    "language": "الإنجليزية",
+    "director": "Adrian Grünberg",
+    "cast": [
+      {
+        "name": "جوش لوكاس",
+        "character": "Paul Sturges",
+        "profile_image": "https://image.tmdb.org/t/p/w185/ueR4CH32f22DGjFxuhnW1o3YKB3.jpg"
+      },
+      {
+        "name": "Fernanda Urrejola",
+        "character": "Ines Sturges",
+        "profile_image": "https://image.tmdb.org/t/p/w185/afkhSEav2fAf0t1MSqozgl06kZr.jpg"
+      },
+      {
+        "name": "Julio Cesar Cedillo",
+        "character": "Chato",
+        "profile_image": "https://image.tmdb.org/t/p/w185/aKyBRL6rbRJiKOyltw7IMwBBXQq.jpg"
+      },
+      {
+        "name": "Venus Ariel",
+        "character": "Audrey Sturges",
+        "profile_image": "https://image.tmdb.org/t/p/w185/j9wWDRdD2uA8ocNJWBBaeIjAvvr.jpg"
+      },
+      {
+        "name": "Carlos Solórzano",
+        "character": "Tommy",
+        "profile_image": "https://image.tmdb.org/t/p/w185/wTxcMaIkgLnRMjpfmIj2dwKVkWe.jpg"
+      },
+      {
+        "name": "Jorge A. Jimenez",
+        "character": "Junior",
+        "profile_image": "https://image.tmdb.org/t/p/w185/jWAzvFOMCfoWrE404gwpM0PxJfx.jpg"
+      },
+      {
+        "name": "Raúl Méndez",
+        "character": "El Rey",
+        "profile_image": "https://image.tmdb.org/t/p/w185/8bzja1ttlGNQ3DrkjDlJShid23O.jpg"
+      },
+      {
+        "name": "Héctor Jiménez",
+        "character": "Chocolatito",
+        "profile_image": "https://image.tmdb.org/t/p/w185/i6Q6G8HWLof7zXNbTgvpI6MuC3P.jpg"
+      },
+      {
+        "name": "Edgar Flores",
+        "character": "Crazy Eyes",
+        "profile_image": "https://image.tmdb.org/t/p/w185/seVz2HiLeQHvVwWrnxhhzosWAnl.jpg"
+      },
+      {
+        "name": "Omar Chaparro",
+        "character": "Sidekick",
+        "profile_image": "https://image.tmdb.org/t/p/w185/fAIDrbtyHBcDDbRdRZ3bvNesKU7.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=1FRtbDz6U1Y",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "تيرا ميرا سات راهين_": null,
+  "ماترو كي بيجلي كا ماندولا_": null,
+  "فور كريسماسيز_": null,
+  "ايه فيري هارولد كومر 3 d كريسماس_": null,
+  "بلو_": {
+    "fv": 10,
+    "tmdb_id": 207347,
+    "tmdb_media": "tv",
+    "tmdb_title": "بلو بوكس",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Blue Box",
+        "overview": "Taiki Inomata loves badminton, but he has a long way to go before he can reach nationals. When Taiki sees upperclassman Chinatsu Kano practicing her heart out on the girls’ basketball team, he falls for her hard. After an unexpected turn of events brings the two closer together, sports might not be the first thing on their minds anymore!",
+        "tagline": "Do these sports-crossed lovers have a chance?"
+      },
+      "fr": {
+        "title": "Blue Box",
+        "overview": "Le joueur de badminton Taiki a toujours admiré de loin la star du basket Chinatsu. Jusqu'à un beau jour de printemps, où la vie les rapproche de façon inattendue.",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 25,
+    "original_title": "アオのハコ",
+    "poster": "https://image.tmdb.org/t/p/w500/f9AQ6awDZzjPqFpQvTCv2Cd4jYO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg",
+    "description": "لطالما كان لاعب الريشة الطائرة \"تايكي\" معجبًا بنجمة كرة السلة \"تشيناتسو\" من بعيد. ولكن في أحد أيام الربيع، ينشأ تحول مفاجئ يقربهما من بعضهما بصورة غير متوقعة",
+    "rating": 7.9,
+    "vote_count": 118,
+    "age_rating": "TV-PG",
+    "year": "2024",
+    "release_date": "2024-10-03",
+    "genres": [
+      "رسوم متحركة",
+      "دراما"
+    ],
+    "country": "اليابان",
+    "language": "اليابانية",
+    "director": null,
+    "cast": [
+      {
+        "name": "千葉翔也",
+        "character": "Taiki Inomata (voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/pF2urY77wuCYd9Fxh7dTirFYKSF.jpg"
+      },
+      {
+        "name": "رينا أويدا",
+        "character": "Chinatsu Kano (voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/2WV61uVU7y6XGYqNHLMpP0sApdu.jpg"
+      },
+      {
+        "name": "أكاري كيتو",
+        "character": "Hina Chono (voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/AoRQOZRC0yINB0WeKnM569rV1wF.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=tcK9Eghsfq8",
+    "seasons_count": 1,
+    "episodes_count": 37,
+    "status": "Returning Series",
+    "content_type": "animation"
+  },
+  "انيمول كابس فينكس_": null,
+  "برامج_": {
+    "fv": 10,
+    "tmdb_id": null,
+    "tmdb_media": null,
+    "tmdb_title": null,
+    "verified": false,
+    "i18n": null,
+    "tagline": null,
+    "runtime": null,
+    "original_title": "television program",
+    "poster": null,
+    "backdrop": null,
+    "description": "",
+    "rating": null,
+    "vote_count": null,
+    "age_rating": null,
+    "year": null,
+    "release_date": null,
+    "genres": [],
+    "country": null,
+    "language": null,
+    "director": null,
+    "cast": [],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": null,
+    "content_type": "series"
+  },
+  "هجوم مرتد سترايك باك_2020": null,
+  "لايف فروم بغداد_2002": null,
+  "اسرار الصين البريه_": null,
+  "عشاء في الهواء الطلق_": null,
+  "انقاذ الممرات البريه_": null,
+  "عجلات علي الطرقات_": null,
+  "100 لحمه_2013": null,
+  "القصر المفقود_": null,
+  "حرب الرقائق الالكترونيه_": null,
+  "نفاد المخزون_": null,
+  "غلين كلوز فن التحول_": null,
+  "كو كلوكس كلان اخويه الارهاب_": null,
+  "الروح والريه_": {
+    "fv": 10,
+    "tmdb_id": 123005,
+    "tmdb_media": "tv",
+    "tmdb_title": "الروح والرية",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Spirit and Vision",
+        "overview": "",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 45,
+    "original_title": "الروح والرية",
+    "poster": "https://image.tmdb.org/t/p/w500/wLgTZerWb3rMBs0WkvdwPRJR43v.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/9Fc8IBXAllK7gVldxtXo95J0n8S.jpg",
+    "description": "تدور احداثه في تسعينات القرن الماضي تأخذ (آمنة) الشخصية الرئيسية في العمل، المشاهد إلى العديد من الأحداث الفاصلة في حياة أفراد أسرتها منهم من تحمل المسؤولية مبكراً في سبيل الآخرين، ومنهم من يتصرف بكل أنانية ويستمر في ارتكاب الأخطاء",
+    "rating": null,
+    "vote_count": null,
+    "age_rating": null,
+    "year": "2021",
+    "release_date": "2021-04-13",
+    "genres": [
+      "دراما"
+    ],
+    "country": "الكويت",
+    "language": "العربية",
+    "director": "أنفال الدويسان",
+    "cast": [
+      {
+        "name": "هبة الدري",
+        "character": "آمنة",
+        "profile_image": "https://image.tmdb.org/t/p/w185/wQ9UtCHH0cyCNewEms1Fk2ahaN0.jpg"
+      },
+      {
+        "name": "شيماء علي",
+        "character": "خلود",
+        "profile_image": "https://image.tmdb.org/t/p/w185/cKHSbdoV1aSgot1Opz2MH5e4prr.jpg"
+      },
+      {
+        "name": "يعقوب عبدالله",
+        "character": "مشعل",
+        "profile_image": "https://image.tmdb.org/t/p/w185/dh3cdvPmxU8l9hZX8N8VztUKEDs.jpg"
+      },
+      {
+        "name": "عبدالله التركماني",
+        "character": "عبدالله",
+        "profile_image": "https://image.tmdb.org/t/p/w185/hQXXR94A5etiq3dAVqbvZ3mKNkO.jpg"
+      },
+      {
+        "name": "ريم أرحمه",
+        "character": "هنادي",
+        "profile_image": "https://image.tmdb.org/t/p/w185/cttLUm3Ptla39xRAnDgKvmuBrYA.jpg"
+      },
+      {
+        "name": "محمد الدوسري",
+        "character": "رياض",
+        "profile_image": "https://image.tmdb.org/t/p/w185/1bmYzS1UnSJhhLqfSCxxxXG2AEQ.jpg"
+      },
+      {
+        "name": "إيمان الحسيني",
+        "character": "نادية",
+        "profile_image": "https://image.tmdb.org/t/p/w185/zXOChMEu1UBkFEfOB9mV2iuD0hX.jpg"
+      },
+      {
+        "name": "ريان دشتي",
+        "character": "هنادي (في صغرها)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/7MiUu9Ox1CiL77AElTlYbbOjsBr.jpg"
+      },
+      {
+        "name": "صمود المؤمن",
+        "character": "سجى",
+        "profile_image": "https://image.tmdb.org/t/p/w185/zeQDPLHDNf1sQh19EJvaSOpBCBC.jpg"
+      },
+      {
+        "name": "فيصل فريد",
+        "character": "سند",
+        "profile_image": "https://image.tmdb.org/t/p/w185/vmZLZioKnKvPzeBJ7ch5gs3D5nY.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=jruW7GpbPzo",
+    "seasons_count": 1,
+    "episodes_count": 30,
+    "status": "Ended",
+    "content_type": "series"
+  },
+  "سوموان يو ثوت يو نيو_": null,
+  "هوم الون_": null,
+  "فايندينج فاني_": null,
+  "باجي 2_": null,
+  "حيدر_": {
+    "fv": 10,
+    "tmdb_id": null,
+    "tmdb_media": null,
+    "tmdb_title": null,
+    "verified": false,
+    "i18n": null,
+    "tagline": null,
+    "runtime": null,
+    "original_title": "Haider",
+    "poster": null,
+    "backdrop": null,
+    "description": "",
+    "rating": null,
+    "vote_count": null,
+    "age_rating": null,
+    "year": "2014",
+    "release_date": null,
+    "genres": [],
+    "country": "الهند",
+    "language": null,
+    "director": null,
+    "cast": [],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": null,
+    "content_type": "movie"
+  },
+  "تايجر زندا هاي_": null,
+  "نماستي لندن_": null,
+  "تيش_": {
+    "fv": 10,
+    "tmdb_id": 139221,
+    "tmdb_media": "tv",
+    "tmdb_title": "تيش وتاش",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Tish Tash",
+        "overview": "Follow the adventures of a young bear called Tish, her bear family and her larger-than-life imaginary friend Tash, as they learn about the world around them.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": null,
+    "original_title": "티시태시",
+    "poster": "https://image.tmdb.org/t/p/w500/HHGXZh6KBZYjuWA5K252G1E7uN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/lbhacqV9GZQU47RAhRTMx518xyA.jpg",
+    "description": "تخوض الدبة الصغيرة تيش مغامرات مع أسرتها وصديقها الخيالي الكبير تاش، وتتعلم من خلالها عن العالم المحيط بها.",
+    "rating": 6,
+    "vote_count": 2,
+    "age_rating": "NR",
+    "year": "2020",
+    "release_date": "2020-09-28",
+    "genres": [
+      "أطفال",
+      "رسوم متحركة"
+    ],
+    "country": "كوريا الجنوبية",
+    "language": "الكورية",
+    "director": null,
+    "cast": [
+      {
+        "name": "김시은",
+        "character": "티시 (Voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/5wzV5i9AMJjdXHWEwXzyl75Vrbi.jpg"
+      },
+      {
+        "name": "김은솔",
+        "character": "태시 (Voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/iAg1b48iLjUjnvY7sY3hytRv7oj.jpg"
+      },
+      {
+        "name": "홍준",
+        "character": "바비 (Voice)",
+        "profile_image": null
+      },
+      {
+        "name": "이소영",
+        "character": "로사 (Voice)",
+        "profile_image": null
+      },
+      {
+        "name": "최낙윤",
+        "character": "폴라 (Voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/iNF8g7Z1xIJk950J9qYnpA55GnZ.jpg"
+      },
+      {
+        "name": "이준서",
+        "character": "토비 (Voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/4Z6LH4CsqJJmW5uweMm2LvLXFi0.jpg"
+      },
+      {
+        "name": "최시안",
+        "character": "제피 (Voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/1bjv9V4BcVuDlGw8RJh6ykqjjIR.jpg"
+      },
+      {
+        "name": "이나경",
+        "character": "코리 (Voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/aMpEv1HL3VpQdbftlYcG43Iuu2R.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": 1,
+    "episodes_count": 52,
+    "status": "Returning Series",
+    "content_type": "animation"
+  },
+  "كونتراكت_": null,
+  "جراند مستي_": null,
+  "جادار 2_": null,
+  "بريمير_": null,
+  "ذا ميتريكس ريفوليوشينز_": null,
+  "ذا ماتريكس ريسوريكشنز_": null,
+  "انتيرستيلر_": null,
+  "كونتيجن_": null,
+  "فاينل دستينايشن 5_": null,
+  "اوستن باورز ذا سباي هو مي_": null,
+  "جايسون اكس_": null,
+  "اوستن باورز ان جولدميمبر_": null,
+  "فاست فايف_": null,
+  "فاست فيريوس 6_": null,
+  "the equalizer_": {
+    "fv": 10,
+    "tmdb_id": 4297,
+    "tmdb_media": "tv",
+    "tmdb_title": "The Equalizer",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "The Equalizer",
+        "overview": "Robert McCall is a former agent of a secret government agency who is now running his own private crime fighting operation where he fashions himself as \"The Equalizer.\" It is a service for victims of the system who have exhausted all possible means of seeking justice and have nowhere to go. McCall promises to even out the odds for them.",
+        "tagline": "If the rules are against you he'll change them. If the odds are against you he'll even them."
+      },
+      "fr": {
+        "title": "Equalizer",
+        "overview": "Robert McCall, agent des services secrets américains à la retraite, tente de racheter ses actions passées en offrant (presque) gratuitement ses services aux plus démunis face aux criminels de toutes sortes.",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 48,
+    "original_title": "The Equalizer",
+    "poster": "https://image.tmdb.org/t/p/w500/7nrKPxGJWYe5cacNN9AV9bVplNZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/iq7kBdJfpbyt9hMZUaF6B0osr3v.jpg",
+    "description": "",
+    "rating": 7.2,
+    "vote_count": 72,
+    "age_rating": "15",
+    "year": "1985",
+    "release_date": "1985-09-18",
+    "genres": [
+      "حركة ومغامرة",
+      "جريمة",
+      "دراما"
+    ],
+    "country": "كندا",
+    "language": "الإنجليزية",
+    "director": "Richard Lindheim, Michael Sloan",
+    "cast": [
+      {
+        "name": "Edward Woodward",
+        "character": "Robert McCall",
+        "profile_image": "https://image.tmdb.org/t/p/w185/rCaRJ1iQeKlxW316Cq3u50u0njf.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=eEQ8p25FN5U",
+    "seasons_count": 4,
+    "episodes_count": 88,
+    "status": "Ended",
+    "content_type": "series"
+  },
+  "ذا بترفلاي افكت_": null,
+  "monster family 2_": {
+    "fv": 10,
+    "tmdb_id": 823609,
+    "tmdb_media": "movie",
+    "tmdb_title": "Monster Family 2",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Monster Family 2",
+        "overview": "To free Baba Yaga and Renfield from the clutches of Monster Hunter Mila Starr, the Wishbone Family once more transforms into a Vampire, Frankenstein's Monster, a Mummy and a Werewolf but when aided by their three pet bats, the Monster Family zooms around the world again to save their friends, make new monstrous acquaintances.",
+        "tagline": "Nobody's perfect."
+      },
+      "fr": {
+        "title": "Monster Family : En route pour l'aventure !",
+        "overview": "La famille Wishbone est loin d’être une famille comme les autres car depuis qu’ils ont été frappés par un sortilège, ils peuvent se transformer en monstres aux super-pouvoirs : Emma, la mère, en vampire ; Frank, le père, en créature de Frankenstein, Fay, leur fille aînée, en momie et le petit Max, en loup-garou. Cela ne les empêche pas de mener une existence… presque normale, entourés d’autres créatures singulières ! Mais un jour, la chasseuse de monstres, Mila Starr, capture leurs amis Baba Yaga et Renfield. Les Wishbone se lancent alors dans une mission de sauvetage qui va les conduire à travers le monde et leur permettre de faire de nouvelles rencontres monstrueuses en cours de route.",
+        "tagline": "Personne n'est parfait !"
+      }
+    },
+    "tagline": null,
+    "runtime": 103,
+    "original_title": "Monster Family 2",
+    "poster": "https://image.tmdb.org/t/p/w500/fD3w59S1e3otqTMQDzxLq24khUf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/9OE62lhp5FPNJMfKXodegVLjHUA.jpg",
+    "description": "لتحرير بابا ياغا ورينفيلد من براثن الوحش هنتر ميلا ستار ، تتحول عائلة Wishbone مرة أخرى إلى مصاص دماء ، وحش فرانكشتاين ، مومياء ومستذئب ولكن عندما تساعدهم الخفافيش الأليفة الثلاثة ، تقوم عائلة Monster بتكبير جميع أنحاء العالم مرة أخرى لإنقاذ أصدقائهم ، وتكوين معارف وحشية جديدة.",
+    "rating": 6.7,
+    "vote_count": 110,
+    "age_rating": "PG",
+    "year": "2021",
+    "release_date": "2021-10-15",
+    "genres": [
+      "رسوم متحركة",
+      "عائلي",
+      "كوميديا"
+    ],
+    "country": "المملكة المتحدة",
+    "language": "الإنجليزية",
+    "director": "Holger Tappe",
+    "cast": [
+      {
+        "name": "إميلي واتسون",
+        "character": "Emma Wishbone (voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/bd0qiJXHoLNpkCqABsh67AKRtjC.jpg"
+      },
+      {
+        "name": "Nick Frost",
+        "character": "Frank Wishbone (voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/2CHS4t6miNGLgMQAjhFqb4fFuKS.jpg"
+      },
+      {
+        "name": "Jessica Brown Findlay",
+        "character": "Fay Wishbone (voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/5wNnhFn9hixduXa60Nqygl0Sgev.jpg"
+      },
+      {
+        "name": "Ethan Rouse",
+        "character": "Max Wishbone (voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/z5xeA6TlcWHQYgTYKSZ9pZJSyOd.jpg"
+      },
+      {
+        "name": "جايسون إسحاق",
+        "character": "Dracula (voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/s6XRFjqUsrDJfDQuXPOoExAYPmb.jpg"
+      },
+      {
+        "name": "Catherine Tate",
+        "character": "Baba Yaga (voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/xqaqetDBODzlm4Yky99NOOzLstL.jpg"
+      },
+      {
+        "name": "Emily Carey",
+        "character": "Mila Starr (voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/tWUHikgtPCAPgYVrReXAPjMYNAW.jpg"
+      },
+      {
+        "name": "Daniel Ben Zenou",
+        "character": "Maddox Starr (voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/1Segh9FOgvFyqHuHMpjJV3BYp0f.jpg"
+      },
+      {
+        "name": "Emma Tate",
+        "character": "Marlene Starr / Girl #2 / Newscaster (voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/in8SZAA5dG6wW1LBCU10j1J7W8V.jpg"
+      },
+      {
+        "name": "Ewan Bailey",
+        "character": "Reinfield / Reverend / Fisherman / Newscaster / Farmer (voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/mlAKswdVYiWhKg71C8YOUmdz10N.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=46stXhjVF8Y",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "animation"
+  },
+  "jumanji welcome to the jungle_": {
+    "fv": 10,
+    "tmdb_id": 353486,
+    "tmdb_media": "movie",
+    "tmdb_title": "جومانجي: مرحبًا بكم في الأدغال",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Jumanji: Welcome to the Jungle",
+        "overview": "Four teenagers in detention discover an old video game console with a game they’ve never heard of. When they decide to play, they are immediately sucked into the jungle world of Jumanji in the bodies of their avatars. They’ll have to complete the adventure of their lives filled with fun, thrills and danger or be stuck in the game forever!",
+        "tagline": "The game has evolved."
+      },
+      "fr": {
+        "title": "Jumanji : Bienvenue dans la jungle",
+        "overview": "Quatre lycéens découvrent une vieille console contenant un jeu vidéo dont ils n’avaient jamais entendu parler : Jumanji. En voulant jouer, ils se retrouvent mystérieusement propulsés dans la jungle de Jumanji, où ils deviennent leurs avatars. Spencer est désormais un aventurier musclé, Fridge, le footeux, devient un véritable Einstein, Bethany, la fille si populaire au lycée, se transforme en professeur d’âge mûr et la timide Martha est maintenant une redoutable combattante. Ils vont rapidement découvrir qu’il ne suffit pas de jouer à Jumanji, il faut y survivre… Pour vaincre le jeu et revenir dans le monde réel, ils vont devoir affronter les pires dangers, découvrir ce qu’Alan Parrish a laissé vingt ans auparavant, et changer leur façon de voir la vie et eux‐mêmes. Sinon, ils resteront prisonniers de Jumanji pour toujours…",
+        "tagline": "Le jeu a changé."
+      }
+    },
+    "tagline": null,
+    "runtime": 119,
+    "original_title": "Jumanji: Welcome to the Jungle",
+    "poster": "https://image.tmdb.org/t/p/w500/11naWURQg8RhrDcgQqzHZvQujVX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/cpz070zEKbPGXzCWuQsNt42PqXY.jpg",
+    "description": "أربعة طلاب بالمدرسة الثانوية يكتشفون لعبة قديمة تقحمهم داخل الغابة المرتبطة بإعدادات اللعبة ووحدة تحكمها، حرفيًا اللعبة تتجسد في اختياراتهم التي تقف عليها أنشطتهم، ليدركوا مع الوقت أن (جومانجي) ليست مجرد لعبة، بل تحدي للبقاء على قيد الحياة.",
+    "rating": 6.8,
+    "vote_count": 15053,
+    "age_rating": "PG-13",
+    "year": "2017",
+    "release_date": "2017-12-20",
+    "genres": [
+      "مغامرة",
+      "كوميديا",
+      "فانتازيا"
+    ],
+    "country": "الولايات المتحدة",
+    "language": "الإنجليزية",
+    "director": "Jake Kasdan",
+    "cast": [
+      {
+        "name": "دوين جونسون",
+        "character": "Spencer",
+        "profile_image": "https://image.tmdb.org/t/p/w185/5QApZVV8FUFlVxQpIK3Ew6cqotq.jpg"
+      },
+      {
+        "name": "كيفن هارت",
+        "character": "Fridge",
+        "profile_image": "https://image.tmdb.org/t/p/w185/byiNydUlM6oP8diA7WMvYbNM7a1.jpg"
+      },
+      {
+        "name": "جاك بلاك",
+        "character": "Bethany",
+        "profile_image": "https://image.tmdb.org/t/p/w185/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
+      },
+      {
+        "name": "Karen Gillan",
+        "character": "Martha",
+        "profile_image": "https://image.tmdb.org/t/p/w185/qYx8CflXVq48nGKX1IJsDrAj0sT.jpg"
+      },
+      {
+        "name": "ريس داربي",
+        "character": "Nigel",
+        "profile_image": "https://image.tmdb.org/t/p/w185/65Zy72IsUjopCkRt0s55Tk68GIm.jpg"
+      },
+      {
+        "name": "بوبي كانفال",
+        "character": "Van Pelt",
+        "profile_image": "https://image.tmdb.org/t/p/w185/wlp20ggyNI7x0xGUtTjC2Xl2XmD.jpg"
+      },
+      {
+        "name": "Nick Jonas",
+        "character": "Alex",
+        "profile_image": "https://image.tmdb.org/t/p/w185/y79k7wrDeyRbrGFs2Z3XHU5mq0o.jpg"
+      },
+      {
+        "name": "ألكس وولف",
+        "character": "Young Spencer",
+        "profile_image": "https://image.tmdb.org/t/p/w185/7PMu5zFOEH7PqFDzrKThgKD4Ndf.jpg"
+      },
+      {
+        "name": "Ser'Darius Blain",
+        "character": "Young Fridge",
+        "profile_image": "https://image.tmdb.org/t/p/w185/4INvD4RYdjGCznboNgdyfWA6dpG.jpg"
+      },
+      {
+        "name": "ماديسون إسمان",
+        "character": "Young Bethany",
+        "profile_image": "https://image.tmdb.org/t/p/w185/AfFSYlXXbcXnRj6k8Mheffw7HiF.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=10VphsyJhbU",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "جريتل اند هانسيل_": null,
+  "انلايز ذات_": null,
+  "جيت هارد_": null,
+  "planet action_": null,
+  "جاست ميرسي_": null,
+  "رش اور 3_": null,
+  "اوشينز ثرتين_": null,
+  "اوشين ايت_": null,
+  "v فور فينديتا_": null,
+  "جودزيلا_": {
+    "fv": 10,
+    "tmdb_id": 823464,
+    "tmdb_media": "movie",
+    "tmdb_title": "جودزيلا × كونج: الإمبراطورية الجديدة",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Godzilla x Kong: The New Empire",
+        "overview": "Following their explosive showdown, Godzilla and Kong must reunite against a colossal undiscovered threat hidden within our world, challenging their very existence – and our own.",
+        "tagline": "Rise together or fall alone."
+      },
+      "fr": {
+        "title": "Godzilla x Kong : Le Nouvel Empire",
+        "overview": "Le surpuissant Kong et le redoutable Godzilla sont opposés à une force colossale terrée dans notre monde, qui menace leur existence et la nôtre. « Godzilla x Kong : Le Nouvel Empire » approfondit l'histoire de ces titans et leurs origines, ainsi que les mystères de Skull Island et au-delà, tout en levant le voile sur la bataille mythique qui a forgé ces êtres extraordinaires et les a liés à l'humanité à jamais.",
+        "tagline": "Vaincre ensemble ou mourir seuls."
+      }
+    },
+    "tagline": null,
+    "runtime": 115,
+    "original_title": "Godzilla x Kong: The New Empire",
+    "poster": "https://image.tmdb.org/t/p/w500/gkk9gahw3ptVLCzfcHpRhVpILFQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/gvLG3Fnznkxl4SmYfcK8gUuqxM8.jpg",
+    "description": "في إطار من الحركة والخيال العلمي، يجتمع مجددًا كونج وجودزيلا، خلال فصل جديد من فصول أقوى وحوش الأرض.",
+    "rating": 7,
+    "vote_count": 5056,
+    "age_rating": "PG-13",
+    "year": "2024",
+    "release_date": "2024-03-27",
+    "genres": [
+      "حركة",
+      "مغامرة",
+      "خيال علمي"
+    ],
+    "country": "الولايات المتحدة",
+    "language": "الإنجليزية",
+    "director": "آدم وينغارد",
+    "cast": [
+      {
+        "name": "Rebecca Hall",
+        "character": "Ilene Andrews",
+        "profile_image": "https://image.tmdb.org/t/p/w185/coC58ANiDbqRIyle5zEl9QDektf.jpg"
+      },
+      {
+        "name": "بريان تيري هنري",
+        "character": "Bernie Hayes",
+        "profile_image": "https://image.tmdb.org/t/p/w185/2MsJh0bpyzwvOUnXOltHp3j85Pb.jpg"
+      },
+      {
+        "name": "دان ستيفنز",
+        "character": "Trapper",
+        "profile_image": "https://image.tmdb.org/t/p/w185/fFsgginZKH527o38ZfdDxuzx7Ew.jpg"
+      },
+      {
+        "name": "كايلي هوتل",
+        "character": "Jia",
+        "profile_image": "https://image.tmdb.org/t/p/w185/2JPJ8GJf5hPGdXjOwZcj8o79DXB.jpg"
+      },
+      {
+        "name": "Alex Ferns",
+        "character": "Mikael",
+        "profile_image": "https://image.tmdb.org/t/p/w185/3V3L7MJGURXU6lVaqai80zFT4Wa.jpg"
+      },
+      {
+        "name": "فالا تشين",
+        "character": "Iwi Queen",
+        "profile_image": "https://image.tmdb.org/t/p/w185/nsucfzPlPHeYVXhIS2b8ZtKr4wJ.jpg"
+      },
+      {
+        "name": "ريتشيل هاوس",
+        "character": "Hampton",
+        "profile_image": "https://image.tmdb.org/t/p/w185/2LCQF7Bn0I91o17GGkox0ZhhbE7.jpg"
+      },
+      {
+        "name": "Ron Smyck",
+        "character": "Harris",
+        "profile_image": "https://image.tmdb.org/t/p/w185/a1KEvCRpoeWbmDM13C9qCGtopkD.jpg"
+      },
+      {
+        "name": "Chantelle Jamieson",
+        "character": "Jayne",
+        "profile_image": "https://image.tmdb.org/t/p/w185/dQMkUVkCcKFKVPjZRuSHPwuTK8N.jpg"
+      },
+      {
+        "name": "Greg Hatton",
+        "character": "Lewis",
+        "profile_image": "https://image.tmdb.org/t/p/w185/j0jioHCWjJJEr41Vr2vHgRRtEMx.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=m2u6RfmTXt0",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "مست لف دوجز_": null,
+  "رومر هاز ات_": null,
+  "ذا لاكي وان_": null,
+  "جوستس اوف جيرلفريندز باست_": null,
+  "رحله الخط المغربي الاولي_": null,
+  "ذا ريفينانت_2016": null,
+  "برننامج ابطال حتا_": null,
+  "cancled against the clock with a jump off week 2_": null,
+  "qualifying moto 2 the amercias round 2026_": null,
+  "main race moto 2 the amercias round 2026_": null,
+  "brest vstoulouse french ligue 1 2026 2027 week 2_": null,
+  "ماكلارين_": {
+    "fv": 10,
+    "tmdb_id": 419192,
+    "tmdb_media": "movie",
+    "tmdb_title": "ماكلارين",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "McLaren",
+        "overview": "The story of New Zealander Bruce McLaren, who founded the McLaren Motor Racing team, showing the world that a man of humble beginnings could take on the elite of motor racing and win.",
+        "tagline": "Pioneer. Leader. Father. Champion."
+      },
+      "fr": {
+        "title": null,
+        "overview": "L'histoire de Bruce McLaren, le New-Zélandais qui a fondé l'équipe McLaren Motor Racing. Un homme qui a montré au monde qu'un homme d'humbles débuts pouvait prendre l'élite de la course automobile et gagner.",
+        "tagline": "Pionnier. Chef. Père. Champion."
+      }
+    },
+    "tagline": "ماكلارين",
+    "runtime": 94,
+    "original_title": "McLaren",
+    "poster": "https://image.tmdb.org/t/p/w500/zvGipOPJ03Vfqte6jhC6qRppNiM.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/mQ5pHTMTBBxZv52xl1iORdK7Pqt.jpg",
+    "description": "قصة بروس ماكلارين، النيوزيلندي الذي أسس فريق ماكلارين موتور راسينغ. الرجل الذي أظهر للعالم أن رجلا من البدايات المتواضعة يمكن أن يأخذ على نخبة سباقات السيارات والفوز",
+    "rating": 7.4,
+    "vote_count": 116,
+    "age_rating": null,
+    "year": "2016",
+    "release_date": "2016-02-14",
+    "genres": [
+      "وثائقي"
+    ],
+    "country": "NZ",
+    "language": "الإنجليزية",
+    "director": "Roger Donaldson",
+    "cast": [
+      {
+        "name": "Dwayne Cameron",
+        "character": "Bruce McLaren",
+        "profile_image": "https://image.tmdb.org/t/p/w185/jUXYK8H91rpwa0yziq9KH6DUOeS.jpg"
+      },
+      {
+        "name": "Bruce McLaren",
+        "character": "Self (archive footage)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/6LfjzLKlk3qzsUwTOI0OJnxnyhc.jpg"
+      },
+      {
+        "name": "Mario Andretti",
+        "character": "Self",
+        "profile_image": "https://image.tmdb.org/t/p/w185/d73LeLNJT02qEJ8ay0gY5GDcW4t.jpg"
+      },
+      {
+        "name": "Alastair Caldwell",
+        "character": "Self",
+        "profile_image": "https://image.tmdb.org/t/p/w185/5ri5genVeDkVhCD9cAVfdRg8jxV.jpg"
+      },
+      {
+        "name": "Jackie Stewart",
+        "character": "Self",
+        "profile_image": "https://image.tmdb.org/t/p/w185/fhtd10e0xnLYN527vemKwyt1xYF.jpg"
+      },
+      {
+        "name": "Dan Gurney",
+        "character": "Self",
+        "profile_image": "https://image.tmdb.org/t/p/w185/4kYAx7Z9XwquFQhqOMHaM34tcnZ.jpg"
+      },
+      {
+        "name": "Emerson Fittipaldi",
+        "character": "Self",
+        "profile_image": "https://image.tmdb.org/t/p/w185/ojxDE7IZ0XBR4iYXTL0WMz6AeUk.jpg"
+      },
+      {
+        "name": "Howden Ganley",
+        "character": "Self",
+        "profile_image": "https://image.tmdb.org/t/p/w185/eHZrEahvo2V9rKAByXB5Rf2Cm3B.jpg"
+      },
+      {
+        "name": "Chris Amon",
+        "character": "Self",
+        "profile_image": "https://image.tmdb.org/t/p/w185/yUFiR4qyDxJohOUHlFUj7LUYoXq.jpg"
+      },
+      {
+        "name": "Jack Brabham",
+        "character": "Self",
+        "profile_image": "https://image.tmdb.org/t/p/w185/tO7JOrAaI40twPAnhko7a5sq83b.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=yyMfzi6WRnY",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "المخيم_": null,
+  "donal s family kitchen_": {
+    "fv": 10,
+    "tmdb_id": null,
+    "tmdb_media": null,
+    "tmdb_title": null,
+    "verified": false,
+    "i18n": null,
+    "tagline": null,
+    "runtime": null,
+    "original_title": "Donal's Family Kitchen",
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/632/1581521.jpg",
+    "backdrop": null,
+    "description": "",
+    "rating": null,
+    "vote_count": null,
+    "age_rating": null,
+    "year": "2021",
+    "release_date": null,
+    "genres": [
+      "Food"
+    ],
+    "country": "Ireland",
+    "language": null,
+    "director": null,
+    "cast": [
+      {
+        "name": "Donal Skehan",
+        "character": "Donal Skehan",
+        "profile_image": "https://static.tvmaze.com/uploads/images/medium_portrait/499/1249961.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": null,
+    "content_type": "series"
+  },
+  "نقار الخشب_": {
+    "fv": 10,
+    "tmdb_id": 9980,
+    "tmdb_media": "tv",
+    "tmdb_title": "وودي نقار الخشب",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "The New Woody Woodpecker Show",
+        "overview": "The funny bird drives people crazy with his antics.",
+        "tagline": null
+      },
+      "fr": {
+        "title": "Le nouveau Woody Woodpecker",
+        "overview": "Dessin animé de Walter Lantz racontant les aventures d'un pic plein d'humour.",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 7,
+    "original_title": "The New Woody Woodpecker Show",
+    "poster": "https://image.tmdb.org/t/p/w500/oizXc3SnlSWDqPMmfe4koUj4RRo.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/vdcuZ7YHLemlTZ5NPfbctumWIg2.jpg",
+    "description": "وودي نقار الخشب أو وودي وود بيكر هو شخصية رسوم متحركة ويتمثل في طائر نقار الخشب يتميز بذكاءه وبضحكته الرنانة، تم إنتاجه في عام 1940، وقام بابتكار الشخصية والتر لانتز وبين هارداواي وأليكس لوفي وتم توزيعها من قبل إستوديوهات يونيفيرسال.",
+    "rating": 6.8,
+    "vote_count": 85,
+    "age_rating": "TV-Y",
+    "year": "1999",
+    "release_date": "1999-05-08",
+    "genres": [
+      "رسوم متحركة",
+      "كوميديا",
+      "أطفال"
+    ],
+    "country": "الولايات المتحدة",
+    "language": "الإنجليزية",
+    "director": "Bob Jaques, Alan Zaslove",
+    "cast": [
+      {
+        "name": "Billy West",
+        "character": "Woody Woodpecker (voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/iNQtBsgV4wr3z5CEEFhR5U4Yedk.jpg"
+      },
+      {
+        "name": "مارك هاميل",
+        "character": "Buzz Buzzard (voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/zMQ93JTLW8KxusKhOlHFZhih3YQ.jpg"
+      },
+      {
+        "name": "Andrea Martin",
+        "character": "Ms. Meany (voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/lOP6nvTOvqpdHtEMfLCvNqUaRnp.jpg"
+      },
+      {
+        "name": "B.J. Ward",
+        "character": "Winnie Woodpecker (voice)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/kD8iaIEmdsqURAbebzsox40EJAQ.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=7n1hNg8X17Y",
+    "seasons_count": 3,
+    "episodes_count": 163,
+    "status": "Ended",
+    "content_type": "animation"
+  },
+  "الراقصه والطبال_": {
+    "fv": 10,
+    "tmdb_id": 418432,
+    "tmdb_media": "movie",
+    "tmdb_title": "الراقصة والطبال",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "The Dancer & the Drummer",
+        "overview": "After having trouble with the dancer who worked with him for several months, the drummer Abdo discovers a young dancer Mabahig who lives with her sister and her brother-in-law. He trains her till she becomes a famous dancer.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 100,
+    "original_title": "الراقصة والطبال",
+    "poster": "https://image.tmdb.org/t/p/w500/7zq1WRnPy8R8iq5UZo26s6Ev3E7.jpg",
+    "backdrop": null,
+    "description": "يكتشف الطبال عبده بعد متاعب مع الراقصة التي عملت معة من عدة شهور مباهج الراقصة الشابة في أحد الموالد والتي تعيش مع أختها زوجة صابر ويتفق أن يدربها ويحولها إلى راقصة مشهورة كي ترقص على إيقاعه البالغ المهارة، توافق مباهج على شروط الطبال ومنها أن تدفع له مبلغ عشرة الآف جنيه في حالة انفصالها عنه فنيًا تسير مباهج في طريق الشهرة حتى تصبح من أشهر الراقصات.",
+    "rating": 6.7,
+    "vote_count": 5,
+    "age_rating": null,
+    "year": "1984",
+    "release_date": "1984-02-27",
+    "genres": [
+      "دراما"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "أشرف فهمي",
+    "cast": [
+      {
+        "name": "نبيلة عبيد",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/fMsJsA4g7X4XPv8ysUM4qqxES2f.jpg"
+      },
+      {
+        "name": "أحمد زكي",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/nEJQTsgWDh1aXQLFsWkXOAv7hD4.jpg"
+      },
+      {
+        "name": "عادل أدهم",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/5XE9bxswt8oQjrTr9ehJ9urZ8W6.jpg"
+      },
+      {
+        "name": "محمد رضا",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/c45atsICuA4BShxcd8qIGOHp2QU.jpg"
+      },
+      {
+        "name": "نبيلة السيد",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/4XFBOfYNvr630s6YRaWmEB1RmlI.jpg"
+      },
+      {
+        "name": "زيزي مصطفى",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/pg17ZdCBNhEKrwXYS8OlZpheSG5.jpg"
+      },
+      {
+        "name": "Farouq Fath-Allah",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/k9MC7RuaPKPuB6Z0OjfQQQF8lV8.jpg"
+      },
+      {
+        "name": "سيف الله مختار",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/6z6PXpWIAnwpEwNCViBKuVySxd4.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "اعز الحبايب_": {
+    "fv": 10,
+    "tmdb_id": 724223,
+    "tmdb_media": "movie",
+    "tmdb_title": "أعز الحبايب",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Dearest Beloved",
+        "overview": "The story of a family torn apart; the son goes to prison instead of his father for drug trafficking. While the other son marries a bad- tempered woman who abuses her mother-in-law forcing her to flee to work as a maid at a hospital.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 120,
+    "original_title": "أعز الحبايب",
+    "poster": "https://image.tmdb.org/t/p/w500/v8jVgja1QAyXTRHGIeRe3J0Qe0r.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/82QzNQMt1qxcbhFbImINUDI3dnL.jpg",
+    "description": "تدور أحداث الفيلم حول عائلة تتفرق مسارات حياة أفرادها؛ حيث يدخل الابن، الذي يعمل مهندسًا (شكري سرحان)، السجن بدلا من أبيه (زكي رستم) بتهمة اﻹتجار في المخدرات، وبعد خروجه يسافر إلى احدى الدول العربية سعيًا وراء العمل، أما الابن الآخر (نور الدمرداش)فيتزوج من امرأة سيئة الطباع تتفنن في إذلال والدة زوجها (أمينة رزق) التي تعيش معهم، مما يدفعها للهرب من أجل أن تعمل خادمة في إحدى المستشفيات.",
+    "rating": 8,
+    "vote_count": 1,
+    "age_rating": null,
+    "year": "1961",
+    "release_date": "1961-04-03",
+    "genres": [
+      "دراما"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "يوسف معلوف",
+    "cast": [
+      {
+        "name": "شكري سرحان",
+        "character": "مختار",
+        "profile_image": "https://image.tmdb.org/t/p/w185/aDtuqqgvwAMkmbjVK4jFhKDaLPr.jpg"
+      },
+      {
+        "name": "سعاد حسني",
+        "character": "كوثر",
+        "profile_image": "https://image.tmdb.org/t/p/w185/ulWhmq32VFr98H5SoOqbEHa9T34.jpg"
+      },
+      {
+        "name": "أمينة رزق",
+        "character": "امينة ، الأم",
+        "profile_image": "https://image.tmdb.org/t/p/w185/o9O2H8OGVwj96IABWqutZsAHPj7.jpg"
+      },
+      {
+        "name": "زكي رستم",
+        "character": "إبراهيم أفندي ، الأب",
+        "profile_image": "https://image.tmdb.org/t/p/w185/6E4bPZW5yLDBcJ3BzSP4jSnniYU.jpg"
+      },
+      {
+        "name": "شريفة ماهر",
+        "character": "لواحظ",
+        "profile_image": "https://image.tmdb.org/t/p/w185/rQx17u3qvgn9de6aEkppeuvjYjh.jpg"
+      },
+      {
+        "name": "سهير الباروني",
+        "character": "سعاد",
+        "profile_image": "https://image.tmdb.org/t/p/w185/v6lYYCO8ZowzxoQTOs2r2ubzEpL.jpg"
+      },
+      {
+        "name": "ثريا فخري",
+        "character": "الخاطبه",
+        "profile_image": "https://image.tmdb.org/t/p/w185/pseBRgxQirXtWPuHKao71909f7I.jpg"
+      },
+      {
+        "name": "ماري عز الدين",
+        "character": "أم لواحظ",
+        "profile_image": "https://image.tmdb.org/t/p/w185/i5gX1Oa34xCg0kONAQr8JK5doOX.jpg"
+      },
+      {
+        "name": "حسن البارودي",
+        "character": "المعلم خليفة",
+        "profile_image": "https://image.tmdb.org/t/p/w185/bBkGYNL16RkG0rGEIk1yt2F6UlK.jpg"
+      },
+      {
+        "name": "إسكندر منسي",
+        "character": "مصطفى - زوج سعاد",
+        "profile_image": "https://image.tmdb.org/t/p/w185/gzlYbcmBrZ6Otpy169vl5nPSliz.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=e5vGGv5egTE",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "divergent_": {
+    "fv": 10,
+    "tmdb_id": 157350,
+    "tmdb_media": "movie",
+    "tmdb_title": "المختلفة",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Divergent",
+        "overview": "In a world divided into factions based on personality types, Tris learns that she's been classified as Divergent and won't fit in. When she discovers a plot to destroy Divergents, Tris and the mysterious Four must find out what makes Divergents dangerous before it's too late.",
+        "tagline": "What makes you different makes you dangerous."
+      },
+      "fr": {
+        "title": "Divergente",
+        "overview": "L’aventure palpitante de Tris Prior (Woodley) qui, plongée dans un futur où chaque individu appartient à un groupe choisi selon sa personnalité, se retrouve parmi les inclassables, incapable d’appartenir à un seul groupe, en un mot, Divergente. Lorsqu’elle découvre qu’une conspiration se trame afin de détruire tous les Divergents, elle doit à tout prix découvrir ce qui rend la Divergence si dangereuse, avant qu’il ne soit trop tard.",
+        "tagline": "Cinq destins, un seul choix."
+      }
+    },
+    "tagline": "ما يجعلك مختلفا يجعلك خطيرا.",
+    "runtime": 140,
+    "original_title": "Divergent",
+    "poster": "https://image.tmdb.org/t/p/w500/1yXiftSQhHMHjxzMMdiYrcytGoT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/bgkFOoXEQMRjKkCvgoj7smdGbuh.jpg",
+    "description": "تدور احداث فيلم حول في المستقبل حيث يعيش المجتمع في وضعٍ قاسٍ ومريرٍ. ينقسم هذا المجتمع إلي خمس جماعات، كلٍ منها تتميز بخصيلةٍ معينةٍ وعلي المراهقين أن يقرروا إذا كانوا سيبقون داخل جماعتهم أم سينضمون لجماعةٍ أخري لبقية حياتهم. تجد (تريس بريور) نفسها وأفراد جماعتها في خضم عمليةٍ تنافسيةٍ قاسيةٍ، حيث سيمرون بتدريباتٍ بدنيةٍ ونفسيةٍ مضنيةٍ. ولكن لديها سرٌ أخفته عن الجميع وهو أنها مختلفه تمامًا عن بقية أفراد الخمس جماعات ،وأنه لا يناسبها أي من الخمس جماعات ولا تستطيع التكيف فيها. ولكن تأتي الكارثة بأنها إذا علم أحد هذا السر فهذا يعني الموت الحتمي لها وعليها الآن إنقاذ حياتها المهددة وحياة من تحبهم.",
+    "rating": 6.9,
+    "vote_count": 13960,
+    "age_rating": "PG-13",
+    "year": "2014",
+    "release_date": "2014-03-14",
+    "genres": [
+      "حركة",
+      "مغامرة",
+      "خيال علمي"
+    ],
+    "country": "الولايات المتحدة",
+    "language": "الإنجليزية",
+    "director": "Neil Burger",
+    "cast": [
+      {
+        "name": "شايلين وودلي",
+        "character": "Tris",
+        "profile_image": "https://image.tmdb.org/t/p/w185/y283nMcCx0BTcZ8rNZKLNpeq3UY.jpg"
+      },
+      {
+        "name": "ثيو جيمس",
+        "character": "Four",
+        "profile_image": "https://image.tmdb.org/t/p/w185/g4yeW1EgIpyht0fy1stv7EXUmPC.jpg"
+      },
+      {
+        "name": "Ashley Judd",
+        "character": "Natalie",
+        "profile_image": "https://image.tmdb.org/t/p/w185/5771ZxVIs5rQbI1SV8TOlAFcF15.jpg"
+      },
+      {
+        "name": "جاي كورتني",
+        "character": "Eric",
+        "profile_image": "https://image.tmdb.org/t/p/w185/6vEaNwbOKov6yzQx15CdtrqfK3L.jpg"
+      },
+      {
+        "name": "Ray Stevenson",
+        "character": "Marcus",
+        "profile_image": "https://image.tmdb.org/t/p/w185/msafbswGI6uisRuNvQ8a1wMF5Ca.jpg"
+      },
+      {
+        "name": "زوي كرافيتز",
+        "character": "Christina",
+        "profile_image": "https://image.tmdb.org/t/p/w185/n0mhAgmY6eJQmA7kaugsTZEJgHo.jpg"
+      },
+      {
+        "name": "مايلز تيلر",
+        "character": "Peter",
+        "profile_image": "https://image.tmdb.org/t/p/w185/kDf3sW3USjEBDQ3Ua7lbwOfwty6.jpg"
+      },
+      {
+        "name": "طوني غولدوين",
+        "character": "Andrew",
+        "profile_image": "https://image.tmdb.org/t/p/w185/A3hXimbzDtFxQ1PXNo8gG7RZeN4.jpg"
+      },
+      {
+        "name": "آنسل إلغورت",
+        "character": "Caleb",
+        "profile_image": "https://image.tmdb.org/t/p/w185/pbU6qz8eudly20UE6u9T7jUXTgT.jpg"
+      },
+      {
+        "name": "ماغي كيو",
+        "character": "Tori",
+        "profile_image": "https://image.tmdb.org/t/p/w185/1Z0A8axunWqZrskGkfANv6W5qCl.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=WI1Jqx47Uw8",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "predators_": {
+    "fv": 10,
+    "tmdb_id": 34851,
+    "tmdb_media": "movie",
+    "tmdb_title": "المفترسون",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Predators",
+        "overview": "A group of cold-blooded killers find themselves trapped on an alien planet to be hunted by extraterrestrial Predators.",
+        "tagline": "They are the most dangerous killers on the planet. But this is not our planet."
+      },
+      "fr": {
+        "title": null,
+        "overview": "Royce, un mercenaire, se retrouve obligé de mener un groupe de combattants d’élite sur une planète étrangère. Ils vont vite comprendre qu’ils ont été rassemblés pour servir de gibier. À une exception près, tous sont des tueurs implacables – des mercenaires, des yakuzas, des condamnés, des membres d’escadrons de la mort ; des « prédateurs » humains qui sont à présent systématiquement traqués et éliminés par une nouvelle génération de Predators extraterrestres. Voici l’affrontement sans pitié de tueurs absolus…",
+        "tagline": "La peur est de retour"
+      }
+    },
+    "tagline": null,
+    "runtime": 107,
+    "original_title": "Predators",
+    "poster": "https://image.tmdb.org/t/p/w500/wdniP8NDaJIydi1hMxhpbJMUfr6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/yVSgw4UyXWg0Edl7KMehdhhgIwL.jpg",
+    "description": "(رويسي) جندي من المرتزقة، يقود جماعة من المحاربين الأشداء، الذين يجدون أنفسهم في كوكب غريب، ويكتشفون أنه تم إحضارهم إلى هذا الكوكب كي يشاركوا في عملية صيد هائلة بين المجرات، سيلعبون فيها دور الفريسة!",
+    "rating": 6.3,
+    "vote_count": 4902,
+    "age_rating": "R",
+    "year": "2010",
+    "release_date": "2010-07-07",
+    "genres": [
+      "خيال علمي",
+      "حركة",
+      "إثارة"
+    ],
+    "country": "الولايات المتحدة",
+    "language": "الإنجليزية",
+    "director": "Nimród Antal",
+    "cast": [
+      {
+        "name": "أدريان برودي",
+        "character": "Royce",
+        "profile_image": "https://image.tmdb.org/t/p/w185/1dBItgLFBNGEXnI48VvnnN2vFaX.jpg"
+      },
+      {
+        "name": "توفر غريس",
+        "character": "Edwin",
+        "profile_image": "https://image.tmdb.org/t/p/w185/89sF57Br5lq8nrepS7HLzJ41QD1.jpg"
+      },
+      {
+        "name": "أليس براغا",
+        "character": "Isabelle",
+        "profile_image": "https://image.tmdb.org/t/p/w185/d9JdgvUiqyWuGQLmozNfGZOpIBz.jpg"
+      },
+      {
+        "name": "Walton Goggins",
+        "character": "Stans",
+        "profile_image": "https://image.tmdb.org/t/p/w185/5lcVMJbWrNDFiWa1WxK4oR8zwev.jpg"
+      },
+      {
+        "name": "Олег Тактаров",
+        "character": "Nikolai",
+        "profile_image": "https://image.tmdb.org/t/p/w185/zYcB7R9K9xvh30n3gb1Gi4c2McY.jpg"
+      },
+      {
+        "name": "لورنس فيشبورن",
+        "character": "Noland",
+        "profile_image": "https://image.tmdb.org/t/p/w185/2GbXERENPpl5MmlqOLlPVaVtifD.jpg"
+      },
+      {
+        "name": "داني تريخو",
+        "character": "Cuchillo",
+        "profile_image": "https://image.tmdb.org/t/p/w185/7JrUkRGBscZ1Hy5JinaaXjjzSCF.jpg"
+      },
+      {
+        "name": "Louis Ozawa",
+        "character": "Hanzo",
+        "profile_image": "https://image.tmdb.org/t/p/w185/6Vyyw66FFslmfrgKauzUUoetC8F.jpg"
+      },
+      {
+        "name": "ماهرشالا علي",
+        "character": "Mombasa",
+        "profile_image": "https://image.tmdb.org/t/p/w185/j0c8X3ieYolm9UgOMDV4Ty5kf5M.jpg"
+      },
+      {
+        "name": "Carey Jones",
+        "character": "Tracker Predator",
+        "profile_image": "https://image.tmdb.org/t/p/w185/yZ3Fidqk7sU5TmdaubCMssJZxAR.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=N2jJOy8rzog",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "ruby sparks_": {
+    "fv": 10,
+    "tmdb_id": 103332,
+    "tmdb_media": "movie",
+    "tmdb_title": "Ruby Sparks",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Ruby Sparks",
+        "overview": "Calvin is a young novelist who achieved phenomenal success early in his career but is now struggling with his writing – as well as his romantic life. Finally, he makes a breakthrough and creates a character named Ruby who inspires him. When Calvin finds Ruby, in the flesh, sitting on his couch about a week later, he is completely flabbergasted that his words have turned into a living, breathing person.",
+        "tagline": "She's Out Of His Mind."
+      },
+      "fr": {
+        "title": "Elle s'appelle Ruby",
+        "overview": "Un jeune écrivain dépasse son syndrome de la page blanche en créant une jeune femme hors du commun. Peu à peu, il tombe amoureux de cette fille de papier et n'en croit pas ses yeux quand sa création prend vie. Mieux encore, il se rend compte que tout ce qu'il écrit à son propos devient réalité dans l'instant.",
+        "tagline": "Elle est hors de lui."
+      }
+    },
+    "tagline": null,
+    "runtime": 104,
+    "original_title": "Ruby Sparks",
+    "poster": "https://image.tmdb.org/t/p/w500/zELurt0GVRkR5X5ymuk7KXUxhC8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/4EqTcyWfO807ihMzGHequR7x1Co.jpg",
+    "description": "",
+    "rating": 7.1,
+    "vote_count": 1889,
+    "age_rating": "R",
+    "year": "2012",
+    "release_date": "2012-07-25",
+    "genres": [
+      "كوميديا",
+      "رومنسية",
+      "فانتازيا",
+      "دراما"
+    ],
+    "country": "الولايات المتحدة",
+    "language": "الإنجليزية",
+    "director": "Jonathan Dayton, Valerie Faris",
+    "cast": [
+      {
+        "name": "Paul Dano",
+        "character": "Calvin",
+        "profile_image": "https://image.tmdb.org/t/p/w185/hGWZBC5dNrQJkcJ0JuhGp07eG6n.jpg"
+      },
+      {
+        "name": "زوي كازان",
+        "character": "Ruby",
+        "profile_image": "https://image.tmdb.org/t/p/w185/rCJxFVtkyNUVTVCWYd6chx2Q19g.jpg"
+      },
+      {
+        "name": "كريس ميسينا",
+        "character": "Harry",
+        "profile_image": "https://image.tmdb.org/t/p/w185/l9DbQTK5pI6SOGpmfbADGLhdOYS.jpg"
+      },
+      {
+        "name": "آنيت بنينغ",
+        "character": "Gertrude",
+        "profile_image": "https://image.tmdb.org/t/p/w185/kGslMAWcpv8MKzODhDRDkFE0uX7.jpg"
+      },
+      {
+        "name": "أنتونيو بانديراس",
+        "character": "Mort",
+        "profile_image": "https://image.tmdb.org/t/p/w185/lpzfDt22374NPhOXZpUq74e9mfw.jpg"
+      },
+      {
+        "name": "عليا شوكت",
+        "character": "Mabel",
+        "profile_image": "https://image.tmdb.org/t/p/w185/kcTFBrPSQkenbPK76Iwj49c3Dku.jpg"
+      },
+      {
+        "name": "ديبوره آن وول",
+        "character": "Lila",
+        "profile_image": "https://image.tmdb.org/t/p/w185/btTnyvRLXOH0pz2SLBwyKbmnFhX.jpg"
+      },
+      {
+        "name": "ستيف كوجان",
+        "character": "Langdon Tharp",
+        "profile_image": "https://image.tmdb.org/t/p/w185/tT7OXc2qA6hlREHXdwGLp0XihzA.jpg"
+      },
+      {
+        "name": "Elliott Gould",
+        "character": "Dr. Rosenthal",
+        "profile_image": "https://image.tmdb.org/t/p/w185/vqjRBbuqXOvalAx5JZEaWx6kQOw.jpg"
+      },
+      {
+        "name": "Aasif Mandvi",
+        "character": "Cyrus Modi",
+        "profile_image": "https://image.tmdb.org/t/p/w185/hoBCqgxK2JqV3MOQYncHRMfwu8V.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=xb3_AE-UinY",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "diary of a wimpy kid dog days_": {
+    "fv": 10,
+    "tmdb_id": 82650,
+    "tmdb_media": "movie",
+    "tmdb_title": "مذكرات طفل جبان: أيام الكلاب",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Diary of a Wimpy Kid: Dog Days",
+        "overview": "It's summertime, and Greg Heffley is looking forward to playing video games and spending time with his friends. However, Greg's dad has other plans: He's decided that some father-son bonding time is in order. Desperate to prevent his dad from ruining summer vacation, Greg pretends he has a job at a ritzy country club. But Greg's plan backfires, leaving him in the middle of embarrassing mishaps and a camping trip gone wrong.",
+        "tagline": "School's out for summer."
+      },
+      "fr": {
+        "title": "Journal d'un dégonflé : Ça fait suer !",
+        "overview": "L'école est finie pour Greg, et il se prépare à passer un été de folie ! Mais tous ses plans tombent finalement à l'eau. Que va t-il pouvoir faire pendant deux mois ?",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 94,
+    "original_title": "Diary of a Wimpy Kid: Dog Days",
+    "poster": "https://image.tmdb.org/t/p/w500/7pTvjELxw0f0E6sUPGtPEl4WD0S.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/aHgB7hNyw84TdjVF2ek66VSGG3e.jpg",
+    "description": "انتهى الفصل الدراسي الثاني وبدأ جريج في الاستعداد للتمتع بعطلة الصيف، لكن جميع مخططاته تنتهي بالفشل. ترى ماذا سيفعل لقضاء تلك العطلة الصيفية والاستمتاع بها؟",
+    "rating": 6.4,
+    "vote_count": 1128,
+    "age_rating": "PG",
+    "year": "2012",
+    "release_date": "2012-08-02",
+    "genres": [
+      "كوميديا",
+      "عائلي"
+    ],
+    "country": "الولايات المتحدة",
+    "language": "الإنجليزية",
+    "director": "David Bowers",
+    "cast": [
+      {
+        "name": "Zachary Gordon",
+        "character": "Greg Heffley",
+        "profile_image": "https://image.tmdb.org/t/p/w185/zcuaw53EdouvrHtLlTPNzeE1JKe.jpg"
+      },
+      {
+        "name": "Robert Capron",
+        "character": "Rowley Jefferson",
+        "profile_image": "https://image.tmdb.org/t/p/w185/aLXrKBU3pqHCg42G5DkHx2uk0SO.jpg"
+      },
+      {
+        "name": "Peyton List",
+        "character": "Holly Hills",
+        "profile_image": "https://image.tmdb.org/t/p/w185/yj7ANtdAQFg7iwmkXPSgKFKr9QM.jpg"
+      },
+      {
+        "name": "Steve Zahn",
+        "character": "Frank Heffley",
+        "profile_image": "https://image.tmdb.org/t/p/w185/rwrPdKGwXnByxUVMxMf8Y7oswi3.jpg"
+      },
+      {
+        "name": "ديفون بوستيك",
+        "character": "Rodrick Heffley",
+        "profile_image": "https://image.tmdb.org/t/p/w185/fO1LaBwXX0AIy5JOCdvA1DAJfnK.jpg"
+      },
+      {
+        "name": "راشيل هاريس",
+        "character": "Susan Heffley",
+        "profile_image": "https://image.tmdb.org/t/p/w185/1O0zLB0gMcNIuttpG3omWb4ZAvF.jpg"
+      },
+      {
+        "name": "Grayson Russell",
+        "character": "Fregley",
+        "profile_image": "https://image.tmdb.org/t/p/w185/j0CYCvlIA73rrgYbY2dvyMSFsgZ.jpg"
+      },
+      {
+        "name": "Karan Brar",
+        "character": "Chirag Gupta",
+        "profile_image": "https://image.tmdb.org/t/p/w185/iaFqMqxRvT36cr8gSd3ivLBIo2S.jpg"
+      },
+      {
+        "name": "ميليسا روكسبور",
+        "character": "Heather Hills",
+        "profile_image": "https://image.tmdb.org/t/p/w185/8RE7Wtgi8tiNU7oJLlLadKmMkwq.jpg"
+      },
+      {
+        "name": "Laine MacNeil",
+        "character": "Patty Farrell",
+        "profile_image": "https://image.tmdb.org/t/p/w185/sGOn7vLF5WwuqBPieml5sJtu1mU.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=1-ixtBsoq2M",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "the supremes at earl s all you can eat_": {
+    "fv": 10,
+    "tmdb_id": 1002626,
+    "tmdb_media": "movie",
+    "tmdb_title": "The Supremes at Earl's All-You-Can-Eat",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "The Supremes at Earl's All-You-Can-Eat",
+        "overview": "Three lifelong best friends known as “The Supremes” share the unbreakable bonds of sisterhood from decades of weathering life’s storms. Through the joys and sorrows of life, marriage and children, happiness and blues, love and loss, new shades of heartbreak and illness threaten to stir up the past when the trio sees their bond put to the test as they face their most challenging times yet.",
+        "tagline": "Sisterhood reigns supreme."
+      },
+      "fr": {
+        "title": "Les Suprêmes",
+        "overview": "Odette, Clarice et Barbara Jean, \"The Supremes\", meilleures amies depuis toujours ? Elles partagent effectivement un lien indéfectible après des décennies passées à affronter les aléas de la vie. Aujourd'hui, l'amitié du trio est mise à l'épreuve par de nouveaux chagrins d'amour, alors que les trois femmes doivent faire face aux moments les plus difficiles de leur vie.",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 124,
+    "original_title": "The Supremes at Earl's All-You-Can-Eat",
+    "poster": "https://image.tmdb.org/t/p/w500/b6gnKDl7iMbW0LqrruhrzVArgVB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/b18Vz2Y1lDyxoHK8EzY3InZQ04p.jpg",
+    "description": "",
+    "rating": 6.7,
+    "vote_count": 38,
+    "age_rating": "PG-13",
+    "year": "2024",
+    "release_date": "2024-08-07",
+    "genres": [
+      "كوميديا",
+      "دراما"
+    ],
+    "country": "الولايات المتحدة",
+    "language": "الإنجليزية",
+    "director": "Tina Mabry",
+    "cast": [
+      {
+        "name": "Aunjanue Ellis-Taylor",
+        "character": "Odette Henry",
+        "profile_image": "https://image.tmdb.org/t/p/w185/e54DfgDyS67xdtomYODFule6Ofa.jpg"
+      },
+      {
+        "name": "سانا لاثان",
+        "character": "Barbara Jean Maxberry",
+        "profile_image": "https://image.tmdb.org/t/p/w185/t08niOXSbsqPUoUn8NwbjPtycFs.jpg"
+      },
+      {
+        "name": "Uzo Aduba",
+        "character": "Clarice Baker",
+        "profile_image": "https://image.tmdb.org/t/p/w185/VXzHXOKBTAcNmhAHHYPiNmhxwF.jpg"
+      },
+      {
+        "name": "ميكي فايفر",
+        "character": "James Henry",
+        "profile_image": "https://image.tmdb.org/t/p/w185/jCvF0bpi9emIWBnu20MCMU0bwrf.jpg"
+      },
+      {
+        "name": "جوليان مكمان",
+        "character": "Chick Carlson",
+        "profile_image": "https://image.tmdb.org/t/p/w185/PirhJFimrT5iK0qru4SzlwLW4G.jpg"
+      },
+      {
+        "name": "فوندي كورتيس هول",
+        "character": "Lester Maxberry",
+        "profile_image": "https://image.tmdb.org/t/p/w185/eJbwjnUB3VGGioAtQTmiYI4k7lH.jpg"
+      },
+      {
+        "name": "Russell Hornsby",
+        "character": "Richmond Baker",
+        "profile_image": "https://image.tmdb.org/t/p/w185/lA2XCK2GgwVoboX3NskkKp5rxOF.jpg"
+      },
+      {
+        "name": "Kyanna Simone Simpson",
+        "character": "Odette (Young)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/lFNbS3Y7S6kjo0YDPiVcmwzfSYq.jpg"
+      },
+      {
+        "name": "تاتي غبريال",
+        "character": "Barbara Jean (Young)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/txZTL1HkPVxliTilbjlwR51VIt6.jpg"
+      },
+      {
+        "name": "Abigail Achiri",
+        "character": "Clarice (Young)",
+        "profile_image": "https://image.tmdb.org/t/p/w185/natjTAds9WZQn4plPEuHiFkZtrO.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=cnQhulR2doU",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "becoming jane_": {
+    "fv": 10,
+    "tmdb_id": 2977,
+    "tmdb_media": "movie",
+    "tmdb_title": "Becoming Jane",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Becoming Jane",
+        "overview": "Though young Jane Austen's financially strapped parents expect her to marry the nephew of wealthy Lady Gresham, Jane herself knows that such a union will destroy her creativity and sense of self-worth. Instead, she becomes involved with Tom Lefroy, a charming but penniless apprentice lawyer who gives her the knowledge of the heart she needs for her future career as a novelist.",
+        "tagline": "Her own life is her greatest inspiration."
+      },
+      "fr": {
+        "title": "Jane",
+        "overview": "Un portrait de la célèbre écrivain britannique Jane Austen, à travers son histoire d'amour vécue, à l'aube de ses vingt ans, avec Tom Lefroy...",
+        "tagline": "Sa propre vie est sa plus grande source d'inspiration."
+      }
+    },
+    "tagline": null,
+    "runtime": 120,
+    "original_title": "Becoming Jane",
+    "poster": "https://image.tmdb.org/t/p/w500/yHA6JEn57MBGp2yGFgYyopJvk2O.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/r95IP56O3j8fz9a09x55lymr9uJ.jpg",
+    "description": "",
+    "rating": 7.3,
+    "vote_count": 1302,
+    "age_rating": "PG",
+    "year": "2007",
+    "release_date": "2007-03-02",
+    "genres": [
+      "رومنسية",
+      "دراما"
+    ],
+    "country": "الولايات المتحدة",
+    "language": "الإنجليزية",
+    "director": "Julian Jarrold",
+    "cast": [
+      {
+        "name": "آن هاثاواي",
+        "character": "Jane Austen",
+        "profile_image": "https://image.tmdb.org/t/p/w185/s6tflSD20MGz04ZR2R1lZvhmC4Y.jpg"
+      },
+      {
+        "name": "جيمس ماكافوي",
+        "character": "Tom Lefroy",
+        "profile_image": "https://image.tmdb.org/t/p/w185/u4REKbm3zhFI2J5tVyqRovGRYUJ.jpg"
+      },
+      {
+        "name": "جولي والترز",
+        "character": "Mrs. Austen",
+        "profile_image": "https://image.tmdb.org/t/p/w185/bCTkV2OUgzbJdQEoCk3GesE4DXq.jpg"
+      },
+      {
+        "name": "جيمس كرومويل",
+        "character": "Mr. Austen",
+        "profile_image": "https://image.tmdb.org/t/p/w185/vpNQQbM5PtxsYmVm4oh79SGFyUK.jpg"
+      },
+      {
+        "name": "ماغي سميث",
+        "character": "Lady Gresham",
+        "profile_image": "https://image.tmdb.org/t/p/w185/i7vcF4KzJTgH6kO0TqURuEEfoU3.jpg"
+      },
+      {
+        "name": "Joe Anderson",
+        "character": "Henry Austen",
+        "profile_image": "https://image.tmdb.org/t/p/w185/x0Fz2mIMU4Prk7I43pn87Fyno40.jpg"
+      },
+      {
+        "name": "Lucy Cohu",
+        "character": "Eliza de Feuillide",
+        "profile_image": "https://image.tmdb.org/t/p/w185/9tsv4C9IkyirnEefFQuU4I0XTAW.jpg"
+      },
+      {
+        "name": "Laurence Fox",
+        "character": "Mr. Wisley",
+        "profile_image": "https://image.tmdb.org/t/p/w185/4x273XNUg23P8OkGx6O3f6PuTjw.jpg"
+      },
+      {
+        "name": "Ian Richardson",
+        "character": "Richter Langlois",
+        "profile_image": "https://image.tmdb.org/t/p/w185/e90jCJwnzjnxXstcdPrVZOtLUpp.jpg"
+      },
+      {
+        "name": "آنا ماكسويل مارتن",
+        "character": "Cassandra Austen",
+        "profile_image": "https://image.tmdb.org/t/p/w185/vBAsZPe1tHPvVLViiDWYkb5k1Cu.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=4w54MfAxj14",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "life upside down_": {
+    "fv": 10,
+    "tmdb_id": 1008651,
+    "tmdb_media": "movie",
+    "tmdb_title": "Life Upside Down",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Life Upside Down",
+        "overview": "Three couples, connected by friendship, love and work, are each stuck in their respective homes in Los Angeles during the beginning of lockdown. Finally forced to face their spouses, friends, lovers, and eventually themselves head on, their lives turn slowly but surely upside-down.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 88,
+    "original_title": "Life Upside Down",
+    "poster": "https://image.tmdb.org/t/p/w500/iE1YH8oXqUAIJkJVNrXGb2uTvZt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/mLyFIk9D9XxmSkiw1DT5UgQIzaI.jpg",
+    "description": "",
+    "rating": 2.8,
+    "vote_count": 13,
+    "age_rating": null,
+    "year": "2023",
+    "release_date": "2023-01-27",
+    "genres": [
+      "كوميديا",
+      "دراما",
+      "رومنسية"
+    ],
+    "country": "الولايات المتحدة",
+    "language": "الإنجليزية",
+    "director": "Cecilia Miniucchi",
+    "cast": [
+      {
+        "name": "بوب أودينكيرك",
+        "character": "Jonathan Wigglesworth",
+        "profile_image": "https://image.tmdb.org/t/p/w185/rF0Lb6SBhGSTvjRffmlKRSeI3jE.jpg"
+      },
+      {
+        "name": "رادها ميتشيل",
+        "character": "Clarissa Cranes",
+        "profile_image": "https://image.tmdb.org/t/p/w185/8EVKyEkwPfIA6GxlIo0PJv0A5mm.jpg"
+      },
+      {
+        "name": "داني هيوستن",
+        "character": "Paul Hasselberg",
+        "profile_image": "https://image.tmdb.org/t/p/w185/mNz9t7MNANopavbLgcsZMMQBJ0u.jpg"
+      },
+      {
+        "name": "Rosie Fellner",
+        "character": "Rita Hasselberg",
+        "profile_image": "https://image.tmdb.org/t/p/w185/bqrtweToc04YuNr0nsXxKgamSlX.jpg"
+      },
+      {
+        "name": "Cyrus Palhavi",
+        "character": "Darius",
+        "profile_image": null
+      },
+      {
+        "name": "Terence Bernie Hines",
+        "character": "George",
+        "profile_image": "https://image.tmdb.org/t/p/w185/wkv2uX6AcA3b3ZnzCuUq1R5fksg.jpg"
+      },
+      {
+        "name": "Jeanie Lim",
+        "character": "Mrs Wigglesworth",
+        "profile_image": null
+      },
+      {
+        "name": "Crispian Belfrage",
+        "character": "Tony",
+        "profile_image": "https://image.tmdb.org/t/p/w185/a7TALOuiI7QZZOUeIFPYOWUaDQC.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=vrbAXTWcwQ8",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "الوساده الخاليه_": {
+    "fv": 10,
+    "tmdb_id": 334417,
+    "tmdb_media": "movie",
+    "tmdb_title": "الوسادة الخالية",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "The Empty Pillow",
+        "overview": "Salah, a young college student, falls in love for the first time with Samiha. He spends his nights thinking about her and looking to her face in the “empty pillow” next to him. When she marries someone else, he is devastated and her memory haunts him no matter where he goes.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 127,
+    "original_title": "الوسادة الخالية",
+    "poster": "https://image.tmdb.org/t/p/w500/4RVw275HIzGHyyWhGNavQlEmJDx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/qOBMUC3SlEBMoyHBNXaAxZxk9ic.jpg",
+    "description": "",
+    "rating": 7,
+    "vote_count": 5,
+    "age_rating": null,
+    "year": "1957",
+    "release_date": "1957-01-02",
+    "genres": [
+      "دراما",
+      "موسيقى",
+      "رومنسية"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "صلاح أبو سيف",
+    "cast": [
+      {
+        "name": "عبدالحليم حافظ",
+        "character": "Salah",
+        "profile_image": "https://image.tmdb.org/t/p/w185/teQrk75WZMLN6DikCHwnTy5FX2t.jpg"
+      },
+      {
+        "name": "لبنى عبدالعزيز",
+        "character": "Samiha",
+        "profile_image": "https://image.tmdb.org/t/p/w185/tVhd8DJbpaUhy68kfq60phc0Ulz.jpg"
+      },
+      {
+        "name": "عمر الحريري",
+        "character": "Fouad",
+        "profile_image": "https://image.tmdb.org/t/p/w185/2UjTbJxOgc96wpO8zTzCgSu1Puf.jpg"
+      },
+      {
+        "name": "زهرة العلا",
+        "character": "Durraya",
+        "profile_image": "https://image.tmdb.org/t/p/w185/mb3nrkoYuKVfQsrkkoCe4nYhjxa.jpg"
+      },
+      {
+        "name": "أحمد رمزي",
+        "character": "Fayez",
+        "profile_image": "https://image.tmdb.org/t/p/w185/qeuyXQVUdJsuWwsSEUYDWW22nVz.jpg"
+      },
+      {
+        "name": "عبدالوارث عسر",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/8TH7Oe9MyFSY1Mqq84OQ0uXdZvk.jpg"
+      },
+      {
+        "name": "سراج منير",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/aMBKeRxBOItWY9qaiZzJbKbCbjq.jpg"
+      },
+      {
+        "name": "عبدالمنعم إبراهيم",
+        "character": "Hassan",
+        "profile_image": "https://image.tmdb.org/t/p/w185/Ae0DVAvlWuyT02B9yflrC7R34MM.jpg"
+      },
+      {
+        "name": "عزيزة حلمي",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/cAEgxKb7BrJ7P6OIyZtM7Hdie9E.jpg"
+      },
+      {
+        "name": "كوثر شفيق",
+        "character": "Saniya",
+        "profile_image": "https://image.tmdb.org/t/p/w185/nZ2xIWAjSPxGE5HQM6PICP9Q1uB.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=luHgOsIfu1k",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "قلب الاسد_": {
+    "fv": 10,
+    "tmdb_id": 264245,
+    "tmdb_media": "movie",
+    "tmdb_title": "قلب الأسد",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Lion Heart",
+        "overview": "Kidnapped as a child and raised in the circus, a young lion tamer's tough side emerges when he gets entangled in an underworld murder mystery.",
+        "tagline": null
+      },
+      "fr": {
+        "title": "Le cœur du lion",
+        "overview": "Un jeune dompteur, qui a été kidnappé enfant, révèle toute sa force de caractère lorsqu'il se retrouve impliqué dans la résolution d'un meurtre.",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 116,
+    "original_title": "قلب الأسد",
+    "poster": "https://image.tmdb.org/t/p/w500/unRoKxJcViw2xQPdSoxQxFZ62vs.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/rQneX8qfyBhHCcxw8fGmrDWZGPy.jpg",
+    "description": "يناقش الفيلم عالم الجريمة بعيدا عن الصراعات التقليدية حيث تدور الأحداث حول طفل يتعرض للاختطاف، ويترعرع في الكواليس الخلفية للسيرك حيث يعيش وسط الأسود والنمور الأمر الذي يؤدى إلى تكوين شخصية صلبة من الخارج ينيرها الخير من الداخل، إلا أن نشأته دائما ما ترغمه على الظهور للمجتمع بشكل مختلف حتى يتسنى له العيش والبقاء.",
+    "rating": 5.2,
+    "vote_count": 13,
+    "age_rating": null,
+    "year": "2013",
+    "release_date": "2013-08-07",
+    "genres": [
+      "دراما",
+      "إثارة"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "كريم السبكي",
+    "cast": [
+      {
+        "name": "محمد رمضان",
+        "character": "Fares",
+        "profile_image": "https://image.tmdb.org/t/p/w185/2UlMUlVJqW59dvXQ0NOQPPnlPWc.jpg"
+      },
+      {
+        "name": "حسن حسني",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/vMG9Carh5bi18v5unk06aYvvKZw.jpg"
+      },
+      {
+        "name": "حورية فرغلي",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/uvPEfK58pZiy9SO3IjM1R9T9Qkn.jpg"
+      },
+      {
+        "name": "سيد رجب",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/r6zPbQX4Rj4Y1ynk5Ym4kfdYBpq.jpg"
+      },
+      {
+        "name": "عفاف رشاد",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/4bZa5zg6syszXOMbW4W2wcaixNw.jpg"
+      },
+      {
+        "name": "أحمد جمال سعيد",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/2ozlmPOkClZI1F2PdbPbCdViPD5.jpg"
+      },
+      {
+        "name": "ماهر عصام",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/5zts0grlviDN5GElx66cELNrB3X.jpg"
+      },
+      {
+        "name": "صبري فواز",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/6YYhKaE8MlMnFCySd9zmCS9RMQM.jpg"
+      },
+      {
+        "name": "محمد السبكي",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/9KG5fi6jXlb0J5CmOY1lIISqEzu.jpg"
+      },
+      {
+        "name": "Reham Ayman",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/4zZjjyPVnvffZ2nVnTzw2Jv6YET.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=59KkFVcjymA",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "ابو كرتونه_": {
+    "fv": 10,
+    "tmdb_id": 625157,
+    "tmdb_media": "movie",
+    "tmdb_title": "أبو كرتونة",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Abu-Kartona",
+        "overview": "Corruption is rampant in the company, which Mehran chairs, which uses his position to embezzle and loot with Zaki, the company's director. Mehran and Zaki bribe the factory officials to declare that the dairy is corrupt.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 120,
+    "original_title": "ابو كرتونة",
+    "poster": "https://image.tmdb.org/t/p/w500/bBfcLiUsSoh39CuEvZQy6mGrQ94.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/eL9x2OaGtJgpmkfdP8hV9jgcvY4.jpg",
+    "description": "يتفشى الفساد في الشركة التي يرأس مهران مجلس إدارتها والذي يستغل مركزه ليقوم بعمليات اختلاس ونهب مع زكي مدير الشركة. يكتشف العمال هذا الفساد ويتصدون له ويقوم مهران وزكى برشوة المسئولين عن المعمل ليعلنوا أن الألبان فاسدة، يتملق مهران العمال فيدخل أحدهم ويدعو أبو كرتونة عضو مجلس الإدارة ليدرك حقيقة الموقف.",
+    "rating": 7,
+    "vote_count": 1,
+    "age_rating": null,
+    "year": "1991",
+    "release_date": "1991-04-16",
+    "genres": [
+      "كوميديا",
+      "دراما"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "محمد حسيب",
+    "cast": [
+      {
+        "name": "محمود عبدالعزيز",
+        "character": "عايش سعيد أبو كرتونة",
+        "profile_image": "https://image.tmdb.org/t/p/w185/2tTG533lGmSsybIVOR6lYkFQ3t5.jpg"
+      },
+      {
+        "name": "سماح أنور",
+        "character": "خيرات",
+        "profile_image": "https://image.tmdb.org/t/p/w185/l8qoHeDrHdqYZz1wUDCfurbHMzF.jpg"
+      },
+      {
+        "name": "سعاد نصر",
+        "character": "بهية",
+        "profile_image": "https://image.tmdb.org/t/p/w185/nT6VHDAuqFDE5WWEzQ5807kDuW0.jpg"
+      },
+      {
+        "name": "حسين الشربيني",
+        "character": "زكي",
+        "profile_image": "https://image.tmdb.org/t/p/w185/1GnDu7kInqO3nftZGUrUpC7cZy1.jpg"
+      },
+      {
+        "name": "حسن حسني",
+        "character": "مهران بيه",
+        "profile_image": "https://image.tmdb.org/t/p/w185/vMG9Carh5bi18v5unk06aYvvKZw.jpg"
+      },
+      {
+        "name": "ميمي جمال",
+        "character": "شاديه زوجة مهران",
+        "profile_image": "https://image.tmdb.org/t/p/w185/rNq9dKyqhojF0K4xPRzBjihRmSU.jpg"
+      },
+      {
+        "name": "أحمد عبدالوارث",
+        "character": "ناجي",
+        "profile_image": "https://image.tmdb.org/t/p/w185/xzwscopTJi327jhR6hvbYTDY0C5.jpg"
+      },
+      {
+        "name": "عثمان عبدالمنعم",
+        "character": "بدوي",
+        "profile_image": "https://image.tmdb.org/t/p/w185/gxdNJyLLiLEGcGX2U2dXO7JczSz.jpg"
+      },
+      {
+        "name": "فيفيان صلاح الدين",
+        "character": "سناء السكرتيره",
+        "profile_image": "https://image.tmdb.org/t/p/w185/enJC2NIF2LflDZUkwxQIHqE7yK6.jpg"
+      },
+      {
+        "name": "محمد ناجي",
+        "character": "رشدي",
+        "profile_image": "https://image.tmdb.org/t/p/w185/fYwOUZ0uEeif681SR2MKFhz3ZMo.jpg"
+      }
+    ],
+    "trailer_url": null,
     "seasons_count": null,
     "episodes_count": null,
     "status": "Released",
