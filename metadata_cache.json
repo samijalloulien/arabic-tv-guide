@@ -83637,6 +83637,56 @@
       "stadium_city": null,
       "stadium_image": null,
       "color": null
+    },
+    "26 12 26": {
+      "tv": 3,
+      "name_en": null,
+      "badge": null,
+      "jersey": null,
+      "stadium": null,
+      "stadium_city": null,
+      "stadium_image": null,
+      "color": null
+    },
+    "hull city": {
+      "tv": 3,
+      "name_en": "Hull City",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/fbqqda1601726113.png",
+      "jersey": null,
+      "stadium": "The MKM Stadium",
+      "stadium_city": null,
+      "stadium_image": null,
+      "color": "#f5971d"
+    },
+    "motogp spain 2026": {
+      "tv": 3,
+      "name_en": "MotoGP Spain 2026",
+      "badge": null,
+      "jersey": null,
+      "stadium": null,
+      "stadium_city": null,
+      "stadium_image": null,
+      "color": null
+    },
+    "moto 2 spain 2026": {
+      "tv": 3,
+      "name_en": "Moto 2 Spain 2026",
+      "badge": null,
+      "jersey": null,
+      "stadium": null,
+      "stadium_city": null,
+      "stadium_image": null,
+      "color": null
+    },
+    "moto 3 spain 2026": {
+      "tv": 3,
+      "name_en": "Moto 3 Spain 2026",
+      "badge": null,
+      "jersey": null,
+      "stadium": null,
+      "stadium_city": null,
+      "stadium_image": null,
+      "color": null
     }
   },
   "_leagues": {
@@ -217372,6 +217422,667 @@
       }
     ],
     "trailer_url": "https://www.youtube.com/watch?v=SBsOzaI0NSM",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "سكوبي دو ليجيند اوف ذا فانتوسور_2011": null,
+  "ذا سمورفس 2021_": null,
+  "ذا سميرفس_2024": null,
+  "ذا سمرفز_": null,
+  "al hassila 26 12 26_": null,
+  "special interview 26 12 26_": null,
+  "special report 26 12 26_": null,
+  "the summary 1 26 12 26_": null,
+  "فانتاسماس_2024": null,
+  "ذا فاميلي شانتال_2023": null,
+  "ساي يس تو ذا دريس_": {
+    "fv": 10,
+    "tmdb_id": 31306,
+    "tmdb_media": "tv",
+    "tmdb_title": "Say Yes to the Dress",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Say Yes to the Dress",
+        "overview": "Welcome to the world’s premier bridal salon, Kleinfeld Bridal. Part fashion show, part bridal story, part family therapy…Randy Fenoli &amp; a team of specialists guide brides through the process of selecting, altering &amp; delivering each dress in time for their perfect day.",
+        "tagline": null
+      },
+      "fr": {
+        "title": "J'ai dit oui à la robe",
+        "overview": "De futures mariées sont à la recherche de la robe parfaite.",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 22,
+    "original_title": "Say Yes to the Dress",
+    "poster": "https://image.tmdb.org/t/p/w500/8mP8C5czmUnTdVQDokmSUNj95tP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/4TtoziZ70223yyb0FSIkVJoiGv8.jpg",
+    "description": "",
+    "rating": 7.1,
+    "vote_count": 35,
+    "age_rating": "TV-PG",
+    "year": "2007",
+    "release_date": "2007-10-12",
+    "genres": [
+      "واقع"
+    ],
+    "country": "الولايات المتحدة",
+    "language": "الإنجليزية",
+    "director": null,
+    "cast": [
+      {
+        "name": "Randy Fenoli",
+        "character": "Randy Fenoli",
+        "profile_image": "https://static.tvmaze.com/uploads/images/medium_portrait/194/485772.jpg"
+      },
+      {
+        "name": "Roger Craig Smith",
+        "character": "Narrator",
+        "profile_image": "https://static.tvmaze.com/uploads/images/medium_portrait/507/1267688.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": 23,
+    "episodes_count": 346,
+    "status": "Returning Series",
+    "content_type": "series"
+  },
+  "ذا ارت اوف سبيس تيرن اولد انتو نيو اي كريتيف تويس_": null,
+  "افتر يانغ_2021": null,
+  "انتو ذا جنغل وذ ايد ستافورد_2025": null,
+  "ريكاونت_2008": null,
+  "روبن هود تطبيق التداول_": null,
+  "الحمايه من الضياع_": null,
+  "el premiere_": null,
+  "سوبرمان ريتيرنز_2006": null,
+  "practice 1 f 1 miami grand prix 2026_": null,
+  "sprint race qualifying f 1 miami grand prix 2026_": null,
+  "sprint race f 1 miami grand prix 2026_": null,
+  "main race qualifying f 1 miami grand prix 2026_": null,
+  "main race f 1 miami grand prix 2026_": null,
+  "qualifying motogp spain 2026_": null,
+  "sprint race motogp spain 2026_": null,
+  "main race motogp spain 2026_": null,
+  "qualifying moto 2 spain 2026_": null,
+  "main race moto 2 spain 2026_": null,
+  "qualifying moto 3 spain 2026_": null,
+  "main race moto 3 spain 2026_": null,
+  "highlights f 1 miami grand prix 2026_": null,
+  "الهادم_": null,
+  "فاطمه_": {
+    "fv": 10,
+    "tmdb_id": 361982,
+    "tmdb_media": "movie",
+    "tmdb_title": "فاطمة",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Fatmah",
+        "overview": "Om Koultoum stars in this musical-drama as Fatmah, Nurse to a Pasha who falls in love with his younger brother and marries him in secret. But soon their relationship deteriorates and her husband refuses to recognize the child she expects from him.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 130,
+    "original_title": "فاطمة",
+    "poster": "https://image.tmdb.org/t/p/w500/hUWNQnG0IS9Wjxr4C5owPgL1LL2.jpg",
+    "backdrop": null,
+    "description": "",
+    "rating": 9,
+    "vote_count": 1,
+    "age_rating": null,
+    "year": "1947",
+    "release_date": "1947-12-15",
+    "genres": [
+      "موسيقى",
+      "دراما"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "أحمد بدرخان",
+    "cast": [
+      {
+        "name": "أم كلثوم",
+        "character": "Fatmah",
+        "profile_image": "https://image.tmdb.org/t/p/w185/nekHNNb7Wi0ZTrTG87yQ0nBcZzT.jpg"
+      },
+      {
+        "name": "أنور وجدي",
+        "character": "Fat-hi",
+        "profile_image": "https://image.tmdb.org/t/p/w185/aVbL8O1vZqEnphiuVEsCEd1px3I.jpg"
+      },
+      {
+        "name": "زوزو شكيب",
+        "character": "Mirvat",
+        "profile_image": "https://image.tmdb.org/t/p/w185/bPoUv99H2ytzrhW2Gc9Wr02DX5V.jpg"
+      },
+      {
+        "name": "سليمان نجيب",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/9IMr3lwYp0aywne10APW79knkSK.jpg"
+      },
+      {
+        "name": "سنية شوقي",
+        "character": "Belly Dancer",
+        "profile_image": null
+      },
+      {
+        "name": "حسن فايق",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/9tUSkaTQHN695k6jOL30Vpbczbn.jpg"
+      },
+      {
+        "name": "محمد الديب",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/tnBTbqiyqiOsl3iwEsEx09aJFvu.jpg"
+      },
+      {
+        "name": "عبدالفتاح القصري",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/yS18wQrZZxfhB5UjMtzi9cwcpxZ.jpg"
+      },
+      {
+        "name": "إدمون تويما",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/mXqf93c6zxnEb0bf7mRA7XfcfGh.jpg"
+      },
+      {
+        "name": "حسين عسر",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/a2M0gz3BDdH3fLxza30xJEnTXl7.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "اخر كدبه_": {
+    "fv": 10,
+    "tmdb_id": 376408,
+    "tmdb_media": "movie",
+    "tmdb_title": "آخر كدبة",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "The Last Lie",
+        "overview": "Samir is a singer living happily with his jealous wife Samira. However, His ex-girlfriend Kiki wants to relive their relationship again, but he refuses because he is afraid of Samira's violent reaction. Kiki seeks the help of an Indian Maharaja and asks him to force Samir to attend her birthday party, he then sends his men to do the job. Samir feels intimidated during the celebration and accidently breaks Kiki's pearl necklace which she borrowed from the Maharaja. He promises her to fix it and puts it in his pocket, but becomes drunk and loses consciousness.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 115,
+    "original_title": "آخر كدبة",
+    "poster": "https://image.tmdb.org/t/p/w500/447dqIzZInRhw3I2htaAJM4GlNL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/tHnGryZDPnQU77hnDxxxEuuj0Jy.jpg",
+    "description": "يتزوج المطرب (سمير) من الراقصة (سميرة)، سميرة تغير على سمير غيرة شديدة، تتخيل أشياء حول علاقته في الماضي بالراقصة (كيكي)، يتقابل سمير مع كيكى فتعطيه عقدًا كانت قد أخذته من مهراجا هندي لإصلاحه، وبالطبع تفتش سميرة ملابسه فتعثر على العقد فتعتبره هدية من زوجها سمير، وتتعقد الأمورمن أجل استرداد العقد.",
+    "rating": 6,
+    "vote_count": 4,
+    "age_rating": null,
+    "year": "1950",
+    "release_date": "1950-11-12",
+    "genres": [
+      "رومنسية",
+      "موسيقى",
+      "كوميديا"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "أحمد بدرخان",
+    "cast": [
+      {
+        "name": "سامية جمال",
+        "character": "Samira",
+        "profile_image": "https://image.tmdb.org/t/p/w185/7oEqOHkig8YMOZUQQ041rNapJZ5.jpg"
+      },
+      {
+        "name": "فريد الأطرش",
+        "character": "Samir",
+        "profile_image": "https://image.tmdb.org/t/p/w185/3M2dhjmPucvJyLwwT2GEct5Ukr1.jpg"
+      },
+      {
+        "name": "كاميليا",
+        "character": "Kiki",
+        "profile_image": "https://image.tmdb.org/t/p/w185/gDjsjrqjhkuk9HLI6id9dh9bkn6.jpg"
+      },
+      {
+        "name": "عبدالسلام النابلسي",
+        "character": "Amin",
+        "profile_image": "https://image.tmdb.org/t/p/w185/4K4UJ5dUgIykYAu4uYCfSJZavVP.jpg"
+      },
+      {
+        "name": "إسماعيل يس",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/rMq2iI5br3Qy1zrNYc0XsTzNQKa.jpg"
+      },
+      {
+        "name": "علي الكسار",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/cLIawnUjeSiwfbn5xRdTBaGnUKU.jpg"
+      },
+      {
+        "name": "عزيز عثمان",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/fNv3RmInkY0APdX193zDiDcYZBs.jpg"
+      },
+      {
+        "name": "سعيد أبو بكر",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/xK642jtJQBI9Q18VgwwYEfMSQJ8.jpg"
+      },
+      {
+        "name": "زكي إبراهيم",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/iGGtIwk0j5n1vw02QgylmGnuJIt.jpg"
+      },
+      {
+        "name": "إستيفان روستي",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/2OE0sb1qtpMBvGoOOYvYjpW9ddu.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "اللعب مع الكبار_": {
+    "fv": 10,
+    "tmdb_id": 372048,
+    "tmdb_media": "movie",
+    "tmdb_title": "اللعب مع الكبار",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Playing with Giants",
+        "overview": "When Hassan Bahlal, a young unemployed man, calls the National Security Agency to report a fire that is to break out in a factory the next day, a new chapter in Hassan's life begins as he tells the officer he has foreseen the incident in a dream.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 100,
+    "original_title": "اللعب مع الكبار",
+    "poster": "https://image.tmdb.org/t/p/w500/o7kE84fpuPDFDXCcZd3TJToIsby.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/mrI2cu1o4uEg1nvwTej99ogCt8M.jpg",
+    "description": "يجري حسن بهنسي بهلول اتصالًا بجهاز أمن الدولة، ويتحدث إلى الضابط ليبلغه عن توقيت حريق سيحدث في أحد المصانع في اليوم التالي. وعندما يسأله الضابط عن كيفية معرفته بذلك، يبلغه حسن بأنه شاهد الحادث في الحلم. وبالفعل يقع الحادث، لتبدأ علاقة من نوع خاص بين حسن والضابط.",
+    "rating": 6.8,
+    "vote_count": 17,
+    "age_rating": null,
+    "year": "1991",
+    "release_date": "1991-06-22",
+    "genres": [
+      "دراما",
+      "كوميديا"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "شريف عرفة",
+    "cast": [
+      {
+        "name": "عادل إمام",
+        "character": "Hassan Bahloul",
+        "profile_image": "https://image.tmdb.org/t/p/w185/vPEubkxYDRfkSUDoAfJUWQgg4cD.jpg"
+      },
+      {
+        "name": "حسين فهمي",
+        "character": "Moatasem",
+        "profile_image": "https://image.tmdb.org/t/p/w185/6u4eciBbQGsq5fmTFXj7eznUQxv.jpg"
+      },
+      {
+        "name": "عايدة رياض",
+        "character": "Hanaa",
+        "profile_image": "https://image.tmdb.org/t/p/w185/68kUd6yuCLUaIGy1PbBwYsPYPji.jpg"
+      },
+      {
+        "name": "محمود الجندي",
+        "character": "Ali",
+        "profile_image": "https://image.tmdb.org/t/p/w185/8MejawbHRmanTm06Ww4fA9qjtCh.jpg"
+      },
+      {
+        "name": "جمال إسماعيل",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/wNvs1uFFum4cVnVvJzRNBheSZ9G.jpg"
+      },
+      {
+        "name": "محمد الصاوي",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/yIDRi8UuEnVqUXj1HQ46AV7LQN8.jpg"
+      },
+      {
+        "name": "مصطفى متولي",
+        "character": "Al Asyouty",
+        "profile_image": "https://image.tmdb.org/t/p/w185/7iQYlR5QUonQv57WTnNlTlya9cw.jpg"
+      },
+      {
+        "name": "هانم محمد",
+        "character": "Hanaa's Mother",
+        "profile_image": "https://image.tmdb.org/t/p/w185/3XHMHUQ5UsL6fhgsXFUOp8xKrL.jpg"
+      },
+      {
+        "name": "أحمد لوكسر",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/t7QVzFkAhQXp063dbOhyUZTiaus.jpg"
+      },
+      {
+        "name": "كريم الحسيني",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/kgpzqUa9r4PFzqJqfoSsDcs4qLq.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "واحد صعيدي_": {
+    "fv": 10,
+    "tmdb_id": 334552,
+    "tmdb_media": "movie",
+    "tmdb_title": "واحد صعيدي",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Wahed Sa'idy",
+        "overview": "A man from Upper Egypt (Mohamed Ramadan) leaves his hometown and goes to Cairo in search for a living. He manages to get a job at a hotel, where he faces lots of trouble and complications, and eventually he gets accused of murder.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": "wahed sa3idi"
+      }
+    },
+    "tagline": null,
+    "runtime": 85,
+    "original_title": "واحد صعيدي",
+    "poster": "https://image.tmdb.org/t/p/w500/mqowIBdMdvxtff0WpUPL2jeTcK7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/g2DA2ne1yWcsGyV1u47v9IGQoRs.jpg",
+    "description": "(فالح) شاب صعيدي تخرج من كلية الحقوق ، توسط والده من أجل مساعدته في البحث عن عمل ، ليتم تعيينه في أحد المنتجعات السياحية كفرد أمن ، أثناء إحدى جولاته في المكان يسمع بالصدفة أحد الوافدين وهو يخطط لقتل نزيلة تدعى (سماح) ، ليجد ثلاث نزيلات في المنتجع يدعين (سماح)، فمن منهن هي المقصودة ؟",
+    "rating": 2.8,
+    "vote_count": 10,
+    "age_rating": null,
+    "year": "2014",
+    "release_date": "2014-02-10",
+    "genres": [
+      "حركة",
+      "كوميديا",
+      "دراما"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "إسماعيل فاروق",
+    "cast": [
+      {
+        "name": "محمد رمضان",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/2UlMUlVJqW59dvXQ0NOQPPnlPWc.jpg"
+      },
+      {
+        "name": "نرمين ماهر",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/uEs67igsrz7oZFITAvhBrcVLpWH.jpg"
+      },
+      {
+        "name": "Mayar El Ghity",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/25zujPIYkb83lKFdLB3iG3SVF8p.jpg"
+      },
+      {
+        "name": "ريهام حجاج",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/u6AZlKahgCROJo18G5hWgp7jBdg.jpg"
+      },
+      {
+        "name": "إيناس النجار",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/3e7ENmr3GzDb0xIIkCjxa4NceTa.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "شله المراهقين_": {
+    "fv": 10,
+    "tmdb_id": 531847,
+    "tmdb_media": "movie",
+    "tmdb_title": "شلة المراهقين",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Group of Teeneagers",
+        "overview": "Safwat, Mohammed, Zaghloul and Adel, who are surrounded by terrible social conditions, where the collapse of the family and the lack of emotional communication, they are trying to steal the apartment of an old lady who lives alone and turned down the stairs. During the robbery, the old man appears suddenly and ridicules them and insults them from their point of view. Zaghloul, a young man who tends to be fun despite his father's cruel treatment, is arrested. Adel, who wants money to arrest his girlfriend Zizi, is arrested from the cabaret shop, as well as from the cabaret. Mohammed decides the son of the lawyer Famous for Shawkat to surrender himself after he died during childbirth sweetheart Sameera, while Safwat commits suicide after his brother Shukri found his beloved Nana had speeches. The rest are arrested.",
+        "tagline": "Shellet al-moraheqin"
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 105,
+    "original_title": "شلة المراهقين",
+    "poster": "https://image.tmdb.org/t/p/w500/bNMcZhxDgeFCxn6mIk8NEWPhaRj.jpg",
+    "backdrop": null,
+    "description": "",
+    "rating": 6,
+    "vote_count": 1,
+    "age_rating": null,
+    "year": "1973",
+    "release_date": "1973-11-14",
+    "genres": [
+      "دراما"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "نيازي مصطفى",
+    "cast": [
+      {
+        "name": "ميرفت أمين",
+        "character": "Nany",
+        "profile_image": "https://image.tmdb.org/t/p/w185/wJnpt9qKrUL3ac0zCpUaYm0t7Zq.jpg"
+      },
+      {
+        "name": "أحمد رمزي",
+        "character": "Shukry",
+        "profile_image": "https://image.tmdb.org/t/p/w185/qeuyXQVUdJsuWwsSEUYDWW22nVz.jpg"
+      },
+      {
+        "name": "مريم فخر الدين",
+        "character": "Elham",
+        "profile_image": "https://image.tmdb.org/t/p/w185/xrJVs2VO7HjOkYWpuKBtEI2mpuU.jpg"
+      },
+      {
+        "name": "عماد حمدي",
+        "character": "Shawkat",
+        "profile_image": "https://image.tmdb.org/t/p/w185/9s5AtkshCQReedy7EXg11C8xdyF.jpg"
+      },
+      {
+        "name": "محمد رضا",
+        "character": "Abou Zaghloul",
+        "profile_image": "https://image.tmdb.org/t/p/w185/c45atsICuA4BShxcd8qIGOHp2QU.jpg"
+      },
+      {
+        "name": "شفيق نور الدين",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/A1THyvr3VgSdlyH82v7maRbxSid.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "ولكن شيئا ما يبقي_": {
+    "fv": 10,
+    "tmdb_id": 657676,
+    "tmdb_media": "movie",
+    "tmdb_title": "ولكن شيئا ما يبقى",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "But Something Remains",
+        "overview": "Aziz and his mistress Zinat are able to con an orphan, disabled and wealthy girl called Mona to seize her property. They think of a plan and pretend that Zinat is Aziz's sister and he succeeds in marrying Mona and gets a power of attorney to manage her property and then falls in love with her.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 110,
+    "original_title": "ولكن شيئا ما يبقى",
+    "poster": "https://image.tmdb.org/t/p/w500/1AFUDBnJQ81gXdkej9xaQ8Pw8vy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/KCbGAi2PPcYTmHItArbPJduUoI.jpg",
+    "description": "يتمكن عزيز وعشيقته زينات من النصب على فتاة يتيمة ومعاقة وثرية تدعى منى للاستيلاء على ممتلكاتها، ويفكران في خطة يتصنعان فيها أن زينات هى أخت عزيز، وينجح في الزواج من منى ويحصل على توكيل رسمي عام لإدارة ممتلكاتها ثم يقع فى حبها، وتعيش زينات معهما في نفس المنزل وتكشف له أنها حامل منه.",
+    "rating": 6,
+    "vote_count": 1,
+    "age_rating": "أفلام صوت الفن - soutelfan (EG)",
+    "year": "1984",
+    "release_date": "1984-08-27",
+    "genres": [
+      "دراما",
+      "إثارة"
+    ],
+    "country": "مصر",
+    "language": "الإنجليزية",
+    "director": "محمد عبدالعزيز",
+    "cast": [
+      {
+        "name": "مديحة كامل",
+        "character": "زينات",
+        "profile_image": "https://image.tmdb.org/t/p/w185/l5HaBDR9knXllZRIAiX1oga8jjy.jpg"
+      },
+      {
+        "name": "محمود عبدالعزيز",
+        "character": "عزيز محمد مطر",
+        "profile_image": "https://image.tmdb.org/t/p/w185/2tTG533lGmSsybIVOR6lYkFQ3t5.jpg"
+      },
+      {
+        "name": "نورا",
+        "character": "منى محمد عبد الرحيم",
+        "profile_image": "https://image.tmdb.org/t/p/w185/qQKaFfhCXx8zk2BJeA6CCkD6rxR.jpg"
+      },
+      {
+        "name": "سعيد صالح",
+        "character": "شفيق - إبن زوجة والد منى",
+        "profile_image": "https://image.tmdb.org/t/p/w185/hy1PMd0qXiNRGRxlbXtU45LHxlK.jpg"
+      },
+      {
+        "name": "علي الشريف",
+        "character": "الفكهاني",
+        "profile_image": "https://image.tmdb.org/t/p/w185/yqbj6gAt8clSeV3P0ymXqx5QN8g.jpg"
+      },
+      {
+        "name": "سامي العدل",
+        "character": "منصور علوان - مستأجر الشقة المفروشة",
+        "profile_image": "https://image.tmdb.org/t/p/w185/3a866qPfEYhTa4ragVkg1lYnA5e.jpg"
+      },
+      {
+        "name": "إبراهيم قدري",
+        "character": "عم منصور - بواب المدرسة",
+        "profile_image": "https://image.tmdb.org/t/p/w185/sXO9QqqH5Dz40mVlH3UwJM6fYba.jpg"
+      },
+      {
+        "name": "نادية عزت",
+        "character": "شفيقة - زوجة والد منى السابقة",
+        "profile_image": "https://image.tmdb.org/t/p/w185/zgd4Cd3PuHrm0DaQiVnDeVWZYIZ.jpg"
+      },
+      {
+        "name": "سامي عطايا",
+        "character": "عثمان رمزى المحامى",
+        "profile_image": "https://image.tmdb.org/t/p/w185/tjAEmxRO68RQ0LdQpY2SzsWmU4A.jpg"
+      },
+      {
+        "name": "قدرية كامل",
+        "character": "دادة أمينة التى ربت منى",
+        "profile_image": "https://image.tmdb.org/t/p/w185/lcOBBCGeDYM9pnnla63HaLEXFSp.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "الغشيم_": {
+    "fv": 10,
+    "tmdb_id": 1465584,
+    "tmdb_media": "movie",
+    "tmdb_title": "الغشيم",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "The Nerd",
+        "overview": "Khalaf doesn't want to get married and stays with his mother . When the car of a rich girl named Bibi breaks down ,she goes to the house of Khalaf to help her repair it. His mother admires her and Bibi tries to get closer to him and finds that he's a good person, and falls for him.",
+        "tagline": "The Nerd"
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 95,
+    "original_title": "الغشيم",
+    "poster": "https://image.tmdb.org/t/p/w500/ps7O9gonioNASZ79d63SQZMvqQ3.jpg",
+    "backdrop": null,
+    "description": "",
+    "rating": null,
+    "vote_count": null,
+    "age_rating": null,
+    "year": "1991",
+    "release_date": "1991-11-11",
+    "genres": [],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "ناصر حسين",
+    "cast": [
+      {
+        "name": "سمير غانم",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/vSqmd98zrxOAnDFnBGnt4Wihn7B.jpg"
+      },
+      {
+        "name": "دينا",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/o5PJosMXLhe7gfmxpWmcp6fZxYP.jpg"
+      },
+      {
+        "name": "أحمد حلاوة",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/h9QqZbvZP7ZgLMRkMpkr0XFEnJV.jpg"
+      }
+    ],
+    "trailer_url": null,
     "seasons_count": null,
     "episodes_count": null,
     "status": "Released",
