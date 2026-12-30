@@ -84634,6 +84634,36 @@
       "stadium_city": null,
       "stadium_image": null,
       "color": null
+    },
+    "5 01 27": {
+      "tv": 3,
+      "name_en": null,
+      "badge": null,
+      "jersey": null,
+      "stadium": null,
+      "stadium_city": null,
+      "stadium_image": null,
+      "color": null
+    },
+    "brentford": {
+      "tv": 3,
+      "name_en": "Brentford",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/grv1aw1546453779.png",
+      "jersey": null,
+      "stadium": "Brentford Community Stadium",
+      "stadium_city": null,
+      "stadium_image": null,
+      "color": "#e30613"
+    },
+    "burgos": {
+      "tv": 3,
+      "name_en": "Burgos",
+      "badge": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Burgos_city_view_facing_south_east.jpg/250px-Burgos_city_view_facing_south_east.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "jersey": null,
+      "stadium": null,
+      "stadium_city": null,
+      "stadium_image": null,
+      "color": null
     }
   },
   "_leagues": {
@@ -241378,6 +241408,670 @@
       }
     ],
     "trailer_url": "https://www.youtube.com/watch?v=3R7OzS54hbo",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "تين تايتنز، غو_2019": null,
+  "سويتبي_2024": {
+    "fv": 10,
+    "tmdb_id": 218347,
+    "tmdb_media": "tv",
+    "tmdb_title": "سويتبي",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Sweetpea",
+        "overview": "Rhiannon Lewis doesn't make much of an impression - people walk past her in the street without a second glance. That is until she is pushed over the edge and loses control. Rhiannon's life transforms, but can she keep her killer secret?",
+        "tagline": "A killer comeback."
+      },
+      "fr": {
+        "title": null,
+        "overview": "Sweetpea est l'histoire explosive de Rhiannon Lewis, une jeune femme timide et discrète qui devient violente lorsque son père meurt et que celle qui l'a harcelée à l'école revient en ville.",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": null,
+    "original_title": "Sweetpea",
+    "poster": "https://image.tmdb.org/t/p/w500/A4A0juWk4ofqP6Q0TFY6CRhcCAa.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/xE8SLBIwNQ1kkCz45XDaPYzv0wz.jpg",
+    "description": "شابة هادئة ومهمّشة طوال حياتها، تتحوّل فجأة من شخصية لا يلاحظها أحد إلى قاتلة متسلسلة تجد طعم القوة والحرية عندما تبدأ في الانتقام ممّن أساءوا إليها.",
+    "rating": 7.5,
+    "vote_count": 340,
+    "age_rating": "TV-MA",
+    "year": "2024",
+    "release_date": "2024-10-10",
+    "genres": [
+      "كوميديا",
+      "دراما"
+    ],
+    "country": "المملكة المتحدة",
+    "language": "الإنجليزية",
+    "director": "Kirstie Swain",
+    "cast": [
+      {
+        "name": "إيليا بورنيل",
+        "character": "Rhiannon",
+        "profile_image": "https://image.tmdb.org/t/p/w185/5PscK9HNXGFQMIxkpbR8ObB7vuR.jpg"
+      },
+      {
+        "name": "Jon Pointing",
+        "character": "Craig",
+        "profile_image": "https://image.tmdb.org/t/p/w185/44uiVF37L3jsIq90bBWVFUh8XAB.jpg"
+      },
+      {
+        "name": "كالام لينتش",
+        "character": "AJ",
+        "profile_image": "https://image.tmdb.org/t/p/w185/zWp0xW5dMHNvSVYapsRxroqg14Q.jpg"
+      },
+      {
+        "name": "جيريمي سويفت",
+        "character": "Norman",
+        "profile_image": "https://image.tmdb.org/t/p/w185/muRh4WbyEE4S2763bv777ywpKP3.jpg"
+      },
+      {
+        "name": "Leah Harvey",
+        "character": "Marina",
+        "profile_image": "https://image.tmdb.org/t/p/w185/j5bEw0gtE9RGTq2y4WoQ6HUa9di.jpg"
+      },
+      {
+        "name": "Tamsin Greig",
+        "character": "Liv",
+        "profile_image": "https://image.tmdb.org/t/p/w185/qU1ccKUdy9Qlc9OJ0y1spPMQWx7.jpg"
+      },
+      {
+        "name": "Rish Shah",
+        "character": "Gabriel",
+        "profile_image": "https://image.tmdb.org/t/p/w185/mxk7ArOC6QjtGitmLDqLvJn6Ra6.jpg"
+      },
+      {
+        "name": "Taj Atwal",
+        "character": "Freya",
+        "profile_image": "https://image.tmdb.org/t/p/w185/p0j2g5Gplb1VDDbpa6O3jRSs4OG.jpg"
+      },
+      {
+        "name": "Jenny Walser",
+        "character": "Daisy",
+        "profile_image": "https://image.tmdb.org/t/p/w185/hVK2VuYD0NSEGlrTKmwooo8g9zU.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=7-Zb6aYhAsk",
+    "seasons_count": 2,
+    "episodes_count": 12,
+    "status": "Returning Series",
+    "content_type": "series"
+  },
+  "al hassila 5 01 27_": null,
+  "the summary 1 5 01 27_": null,
+  "جيسيكاز بيغ ليتل وورلد_": null,
+  "مش مش اند ذا موشايبلز_": null,
+  "بارنيز وورلد_": null,
+  "ذا كامباك_2005": null,
+  "العصر الذهبي ذا غيلديد ايج_2022": null,
+  "مفاجاه ساره_": null,
+  "الصفحه الاولي_": {
+    "fv": 10,
+    "tmdb_id": 42814,
+    "tmdb_media": "movie",
+    "tmdb_title": "The Front Page",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "The Front Page",
+        "overview": "Hildy Johnson is an investigative reporter looking for a bigger paycheck. When an accused murderer escapes from custody, Hildy sees an opportunity for the story of a lifetime. But when he finds the criminal, he learns that the man may not be guilty. With the help of his editor, Hildy attempts to hide the convict, uncover the conspiracy and write the scoop of his career.",
+        "tagline": "A Picture That Has Cracked This Shock-Proof Town Wide Open!"
+      },
+      "fr": {
+        "title": null,
+        "overview": "Hildy Johnson est une journaliste d'investigation à la recherche d'un salaire plus important. Lorsqu'un meurtrier accusé s'échappe de la garde à vue, Hildy voit une opportunité pour l'histoire de sa vie. Mais quand il trouve le criminel, il apprend que l'homme n'est peut-être pas coupable. Avec l'aide de son éditeur, Hildy tente de cacher le condamné, de découvrir le complot et d'écrire le scoop de sa carrière.",
+        "tagline": "Une image qui a fissuré cette ville à l'épreuve des chocs !"
+      }
+    },
+    "tagline": null,
+    "runtime": 101,
+    "original_title": "The Front Page",
+    "poster": "https://image.tmdb.org/t/p/w500/1ZVA6L4a5HKIdvfpNcxDU38BHYd.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/oXKzUfG4HPl1e3b87eFWV8Lr07a.jpg",
+    "description": "",
+    "rating": 6.5,
+    "vote_count": 94,
+    "age_rating": "NR",
+    "year": "1931",
+    "release_date": "1931-04-04",
+    "genres": [
+      "كوميديا",
+      "جريمة",
+      "دراما",
+      "رومنسية"
+    ],
+    "country": "الولايات المتحدة",
+    "language": "الإنجليزية",
+    "director": "Lewis Milestone",
+    "cast": [
+      {
+        "name": "Adolphe Menjou",
+        "character": "Walter Burns",
+        "profile_image": "https://image.tmdb.org/t/p/w185/88FfjxT3cFDIbCIK0UmwyjEF6tU.jpg"
+      },
+      {
+        "name": "Pat O'Brien",
+        "character": "Hildy Johnson",
+        "profile_image": "https://image.tmdb.org/t/p/w185/a2io08DZPKgsaM8p9So2LAHOiPn.jpg"
+      },
+      {
+        "name": "Mary Brian",
+        "character": "Peggy Grant",
+        "profile_image": "https://image.tmdb.org/t/p/w185/tRYVBCNSl4e3RQyUwYWptNkqs5Z.jpg"
+      },
+      {
+        "name": "Edward Everett Horton",
+        "character": "Bensinger",
+        "profile_image": "https://image.tmdb.org/t/p/w185/wtoC3cXLStuYmiEUVQavdvbh5Js.jpg"
+      },
+      {
+        "name": "Walter Catlett",
+        "character": "Murphy",
+        "profile_image": "https://image.tmdb.org/t/p/w185/c5ldUlcqrUuxpQE9iXqj9GlRZwt.jpg"
+      },
+      {
+        "name": "George E. Stone",
+        "character": "Earl Williams",
+        "profile_image": "https://image.tmdb.org/t/p/w185/xuQahElsqcJ24XpEbQEnvHOJMwJ.jpg"
+      },
+      {
+        "name": "Mae Clarke",
+        "character": "Molly",
+        "profile_image": "https://image.tmdb.org/t/p/w185/9eKCjCHX920LGK0DhAmWExZ6mib.jpg"
+      },
+      {
+        "name": "Slim Summerville",
+        "character": "Pincus",
+        "profile_image": "https://image.tmdb.org/t/p/w185/940E4Wlj0XNUgwa1JtR2zRnZuNz.jpg"
+      },
+      {
+        "name": "Matt Moore",
+        "character": "Kruger",
+        "profile_image": "https://image.tmdb.org/t/p/w185/tSNQavSljSELNt3xNC6yF1CUlpC.jpg"
+      },
+      {
+        "name": "Frank McHugh",
+        "character": "McCue",
+        "profile_image": "https://image.tmdb.org/t/p/w185/yxr2eRkScZWPQOtm2vzz38hALHD.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "حلول الاعشاب البحريه_": null,
+  "حكايات العم مصلح_": null,
+  "ويلر ديلرز دريم كار_": null,
+  "ماي فيت ار كيلينغ مي_2022": null,
+  "ولكم تو بلاثفيل_2019": null,
+  "اديكتيد تو ماريج_2021": null,
+  "ولا احلي مع لولو_2020": null,
+  "اكسبيديشن بيغفوت_2021": null,
+  "ماي تايني تيرور_": null,
+  "بيست لاندس_": null,
+  "ال سوبرانوز ذا سوبرانوز_2004": null,
+  "جيم نورتون مونستر رين_2007": null,
+  "رجل فض المنازعات_": null,
+  "كيف اصبح التنوع كلمه قذره في شركات اميركا_": null,
+  "برانورمل ديكلاسيفايد_": null,
+  "ذا ميسينغ_": null,
+  "مارييد تو ايفل_2023": null,
+  "لوف ذا واي يو لاي_": null,
+  "غراند ديزاينز_": null,
+  "نايفز اوت_2019": null,
+  "اوتوجراف_": null,
+  "عالم تاني_": {
+    "fv": 10,
+    "tmdb_id": 195592,
+    "tmdb_media": "tv",
+    "tmdb_title": "عالم تاني",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Another World",
+        "overview": "After the pianist Nagham has an accident, she finds herself at a crossroads, as she reaches a stage of spiritual transparency that enables her to find the truth about those closest to her.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": null,
+    "original_title": "عالم تاني",
+    "poster": "https://image.tmdb.org/t/p/w500/lzuJvPwHGmdxoy90tjtuV4BUTEF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/nwzu6Y1pU28gY5V1y2k32Wn1Kop.jpg",
+    "description": "تدور احداث المسلسل حول فكرة لو علمتم الغيب لاخترتم الواقع حيث تتعرض «نغم» عازفة البيانو لحادث يغير حياتها رأسا على عقب لتصل لمرحلة من مراحل الشفافية الروحية، وتسقط الاقنعة عن اقرب الناس اليها سواء كان زوج او صديقة او اخ، فهي اشبه بعصفورة تحارب وحوش كاسرة فهل ستنجح في هزيمة الوحوش؟ هذا التساؤل ستجيب عنه الأحداث وتحدده قدرتها على الاحتمال",
+    "rating": null,
+    "vote_count": null,
+    "age_rating": null,
+    "year": "2022",
+    "release_date": "2022-04-02",
+    "genres": [
+      "دراما"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": null,
+    "cast": [
+      {
+        "name": "رانيا يوسف",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/9cDjVg6P4EsBsIJClPWgPc8Gck9.jpg"
+      },
+      {
+        "name": "نضال الشافعي",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/8p85jHxtltLqMrerHvP1nHxJfZS.jpg"
+      },
+      {
+        "name": "فريال يوسف",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/wiDxuLAhwjpY5osNxBp6wWfL0RH.jpg"
+      },
+      {
+        "name": "فراس سعيد",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/3u4vxTtzgRu6miJbqmNSr6zerPF.jpg"
+      },
+      {
+        "name": "سميرة صدقي",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/RHpT8UTDz5btxTlvU8q4ppZsBO.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": 1,
+    "episodes_count": 30,
+    "status": "Ended",
+    "content_type": "series"
+  },
+  "arsenal v brentford english premier league 2026 2027_": null,
+  "محامي خلع_": {
+    "fv": 10,
+    "tmdb_id": 62974,
+    "tmdb_media": "movie",
+    "tmdb_title": "محامي خُلع",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Her Divorce Lawyer",
+        "overview": "A wealthy woman who owns a designer cloth factory, goes to a lawyer asking to be divorced from her 3 months husband because he snores.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 113,
+    "original_title": "محامي خُلع",
+    "poster": "https://image.tmdb.org/t/p/w500/12CDm4HuHEG5s1BXUCsBUxcdKcb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/c15VpCDkRCJsk2CkTX3Ccb9N8gv.jpg",
+    "description": "سيدة ثرية، تملك شركة مصانع للأزياء الجاهزة، تطلب الخلع من زوجها بعد ثلاثة شهور من الزواج لأنه يشخر أثناء نومه، يتولى محامى تحت التمرين قضيتها مع زميلته المحامية، ولأن مبرر السيدة الثرية غير مقنع، تبدأ الأعيب المحامى للبحث عن سبب وجيه للحصول على حكم الطلاق لموكلته، ويختار أن يكون السبب أن الزوج لا يعرف التعامل مع زوجته جنسيا، وتمضى الأحداث ويقع المحامى فى حب موكلته. بينما الزميلة المحامية التى تحبه تحاول أن تسترده من هذه الموكلة المدللة، فتقنع الزوج بأن يتزوج وأن تشهد زوجته الجديدة فى المحكمة بقدراته.",
+    "rating": 5.8,
+    "vote_count": 24,
+    "age_rating": null,
+    "year": "2002",
+    "release_date": "2002-08-14",
+    "genres": [
+      "كوميديا",
+      "دراما"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "محمد ياسين",
+    "cast": [
+      {
+        "name": "هاني رمزي",
+        "character": "بدر النوساني",
+        "profile_image": "https://image.tmdb.org/t/p/w185/r0RMbUmnBuRbwLLFat60eBFq4B4.jpg"
+      },
+      {
+        "name": "خالد صالح",
+        "character": "القاضي",
+        "profile_image": "https://image.tmdb.org/t/p/w185/704KztEDhJn437IwVeJI0PNPQ9M.jpg"
+      },
+      {
+        "name": "داليا البحيري",
+        "character": "رشا الوردانى",
+        "profile_image": "https://image.tmdb.org/t/p/w185/asZcD9JJAhD5NZbayPKqXE19Qui.jpg"
+      },
+      {
+        "name": "علا غانم",
+        "character": "مها",
+        "profile_image": "https://image.tmdb.org/t/p/w185/u5crUAuOlylo0yFq0dCzZyZv9Om.jpg"
+      },
+      {
+        "name": "حسن حسني",
+        "character": "عبدالرحيم النوساني",
+        "profile_image": "https://image.tmdb.org/t/p/w185/vMG9Carh5bi18v5unk06aYvvKZw.jpg"
+      },
+      {
+        "name": "طلعت زكريا",
+        "character": "شيخ الغفر",
+        "profile_image": "https://image.tmdb.org/t/p/w185/9eC3kDLAzhlPI9MqqgXrIiaMEEQ.jpg"
+      },
+      {
+        "name": "إنعام سالوسة",
+        "character": "أم بدر",
+        "profile_image": "https://image.tmdb.org/t/p/w185/bbvYQgJBUXDOUkkoZ609kgFD9wD.jpg"
+      },
+      {
+        "name": "وحيد سيف",
+        "character": "عسكر المحامي",
+        "profile_image": "https://image.tmdb.org/t/p/w185/eDLRmet0ePsP3GPN05wy4f6uxrS.jpg"
+      },
+      {
+        "name": "حجاج عبدالعظيم",
+        "character": "سرنباظ",
+        "profile_image": "https://image.tmdb.org/t/p/w185/7jCaw613wGCWGvTSJp0YDeSwVmI.jpg"
+      },
+      {
+        "name": "Tarek Nassar",
+        "character": null,
+        "profile_image": null
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=sf4ytl9U4WA",
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "هيا يا ابني_": {
+    "fv": 10,
+    "tmdb_id": 499473,
+    "tmdb_media": "movie",
+    "tmdb_title": "Hadi Be Oğlum",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": null,
+        "overview": "Ali, who works as a fisherman, has dedicated his life to his young son, Efe. However, Efe struggles with communication; he is not a child who laughs, plays, or shows reactions to what he hears.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 106,
+    "original_title": "Hadi Be Oğlum",
+    "poster": "https://image.tmdb.org/t/p/w500/2LRp0QswUYtAFS6STMcSjxJMabn.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/5e5r74Ye9ad6kkpRDQjJaEoIaqg.jpg",
+    "description": "",
+    "rating": 7,
+    "vote_count": 46,
+    "age_rating": null,
+    "year": "2018",
+    "release_date": "2018-02-16",
+    "genres": [
+      "دراما"
+    ],
+    "country": "تركيا",
+    "language": "التركية",
+    "director": "Bora Egemen",
+    "cast": [
+      {
+        "name": "كيفانش تاتليتوغ",
+        "character": "Ali",
+        "profile_image": "https://image.tmdb.org/t/p/w185/rs7Z3PKa82UhKGQLrBNAy0JAWV5.jpg"
+      },
+      {
+        "name": "Büşra Develi",
+        "character": "Leyla",
+        "profile_image": "https://image.tmdb.org/t/p/w185/3LJrnviAJtlEkkoDa2p0IzAAtJ5.jpg"
+      },
+      {
+        "name": "Alihan Türkdemir",
+        "character": "Efe",
+        "profile_image": "https://image.tmdb.org/t/p/w185/a5BC9NzQpNuF6lwVmncm2NEfzw.jpg"
+      },
+      {
+        "name": "Yücel Erten",
+        "character": "Haşmet",
+        "profile_image": "https://image.tmdb.org/t/p/w185/jMV6QiH8fEtZ6VLM9np3zzlpW13.jpg"
+      },
+      {
+        "name": "Yıldız Kültür",
+        "character": "Güner",
+        "profile_image": "https://image.tmdb.org/t/p/w185/imeFxf5DNo7QQ9SVxjqIgY5GMp0.jpg"
+      },
+      {
+        "name": "Feridun Düzağaç",
+        "character": "Feridun",
+        "profile_image": "https://image.tmdb.org/t/p/w185/zaGC10W3rrm5SR5HkgH5AEBg10y.jpg"
+      },
+      {
+        "name": "Sezai Aydın",
+        "character": "Kamil",
+        "profile_image": "https://image.tmdb.org/t/p/w185/5bwTgGm4M8NBnIfxYarCGwEQAdk.jpg"
+      },
+      {
+        "name": "Cem Zeynel Kılıç",
+        "character": "Murat",
+        "profile_image": "https://image.tmdb.org/t/p/w185/yRlGl7ClCTx2L73leTRhwABOZvZ.jpg"
+      },
+      {
+        "name": "Cansın Özyosun",
+        "character": "Nergis",
+        "profile_image": "https://image.tmdb.org/t/p/w185/1KuUMZgIhimWIfY3I6LXyGFoK30.jpg"
+      },
+      {
+        "name": "Mert Aygün",
+        "character": "İsmail",
+        "profile_image": "https://image.tmdb.org/t/p/w185/q4DTUjCfEFYMeF49e4dlW33uSwD.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "انت الحب_": null,
+  "foreign souvenir_": null,
+  "ماريا_": null,
+  "سريع وغاضب 2_": null,
+  "قراءه الصحف_": null,
+  "انت وحظك_": null,
+  "ميشال حايك_": null,
+  "كل الاسي_": null,
+  "day 2 morning session united cup 2027_": null,
+  "day 2 night session united cup 2027_": null,
+  "بانوراما نبض البلد 2026_": null,
+  "راس السنه 2027_": null,
+  "خلي بالك من زوزو_": {
+    "fv": 10,
+    "tmdb_id": 331757,
+    "tmdb_media": "movie",
+    "tmdb_title": "خلي بالك من زوزو",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "Watch Out for Zuzu",
+        "overview": "A girl leaves behind her past life as a dancer working in Mohammed Ali Street and enters college. Her ambition is to acquire knowledge and to leave behind her former life. She finds herself in a relationship with a young man from an affluent background and thus becomes conflicted between her two lives.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 132,
+    "original_title": "خلي بالك من زوزو",
+    "poster": "https://image.tmdb.org/t/p/w500/6KYWsJP1dJTAkVoPPzM8Nb03XXS.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/r8MFvRrpUQBuvq0gxvAfWLaYURB.jpg",
+    "description": "زينب أو كما يلقبها الجميع زوزو، ابنة الراقصة نعيمة ألماظية، فتاة تنتقل بعالمها من شارع محمد على وراقصاته إلى الجامعة، تطمح إلى التعليم وترك هذه المهنة لكنها ترتبط بقصة حب مع شاب من الطبقة الغنية، وتعيش صراعًا نفسيًا بين زينب الطالبة الجامعية والحبيبة وبين زوزو ابنة شارع محمد علي.",
+    "rating": 4.7,
+    "vote_count": 18,
+    "age_rating": null,
+    "year": "1972",
+    "release_date": "1972-11-06",
+    "genres": [
+      "موسيقى"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "حسن الإمام",
+    "cast": [
+      {
+        "name": "سعاد حسني",
+        "character": "Zuzu/Zeinab",
+        "profile_image": "https://image.tmdb.org/t/p/w185/ulWhmq32VFr98H5SoOqbEHa9T34.jpg"
+      },
+      {
+        "name": "حسين فهمي",
+        "character": "Saeed Kamel",
+        "profile_image": "https://image.tmdb.org/t/p/w185/6u4eciBbQGsq5fmTFXj7eznUQxv.jpg"
+      },
+      {
+        "name": "تحية كاريوكا",
+        "character": "Naema Almaza",
+        "profile_image": "https://image.tmdb.org/t/p/w185/5dMBqXfNzEH2LHsKDb68jFbbAFS.jpg"
+      },
+      {
+        "name": "سمير غانم",
+        "character": "Suleiman Al-Ankash",
+        "profile_image": "https://image.tmdb.org/t/p/w185/vSqmd98zrxOAnDFnBGnt4Wihn7B.jpg"
+      },
+      {
+        "name": "نبيلة السيد",
+        "character": "Bissa",
+        "profile_image": "https://image.tmdb.org/t/p/w185/4XFBOfYNvr630s6YRaWmEB1RmlI.jpg"
+      },
+      {
+        "name": "محيي إسماعيل",
+        "character": "Omran",
+        "profile_image": "https://image.tmdb.org/t/p/w185/ksDFx6rj2p6SRvBgxJXTZ1UYAsy.jpg"
+      },
+      {
+        "name": "شفيق جلال",
+        "character": "Shalaby",
+        "profile_image": "https://image.tmdb.org/t/p/w185/xCdkF8geDC3VSgUDlnC8Y6d7YTV.jpg"
+      },
+      {
+        "name": "وحيد سيف",
+        "character": "Sharaby",
+        "profile_image": "https://image.tmdb.org/t/p/w185/eDLRmet0ePsP3GPN05wy4f6uxrS.jpg"
+      },
+      {
+        "name": "شاهيناز طه",
+        "character": "Nazek",
+        "profile_image": "https://image.tmdb.org/t/p/w185/zMKDCNwjJN2RVWEv56k6jmyHXHh.jpg"
+      },
+      {
+        "name": "عباس فارس",
+        "character": "Kamel Al-Shanwani",
+        "profile_image": "https://image.tmdb.org/t/p/w185/fDcUskgOYHbKMCslBDi5U6tkOkh.jpg"
+      }
+    ],
+    "trailer_url": null,
+    "seasons_count": null,
+    "episodes_count": null,
+    "status": "Released",
+    "content_type": "movie"
+  },
+  "الشقه من حق الزوجه_": {
+    "fv": 10,
+    "tmdb_id": 182299,
+    "tmdb_media": "movie",
+    "tmdb_title": "الشقة من حق الزوجة",
+    "verified": true,
+    "i18n": {
+      "en": {
+        "title": "The Wife Gets The Flat",
+        "overview": "Samir marries his colleague Karima, daughter of his boss, Abdul-Maqsood. When they have a baby, their financial problems begin. Samir buys a cab to cover the family's expenses but Karima is bored by her husband's preoccupation. Nazli, her mother encourages her to ask for a divorce and the dispute over ownership of the apartment begins.",
+        "tagline": null
+      },
+      "fr": {
+        "title": null,
+        "overview": "",
+        "tagline": null
+      }
+    },
+    "tagline": null,
+    "runtime": 110,
+    "original_title": "الشقة من حق الزوجة",
+    "poster": "https://image.tmdb.org/t/p/w500/3pdb9hVeK8i8mzFMMHMHTXVyOTV.jpg",
+    "backdrop": null,
+    "description": "(سمير) موظف جديد في إحدى المصالح الحكومية، بعد قصة حب، يقترن (سمير) بزميلته (كريمة) ابنة رئيسه في العمل (عبدالمقصود)، وتبدأ المشاكل المادية بمجرد ولادة كريمة لطفلتها، يشترى (سمير) تاكسي بالتقسيط، من أجل تلبية احتياجات أسرته المادية، تشعر (كريمة) بالملل بسبب انشغال زوجها عنها وتشجعها والدتها (نازلي) على التمرد وطلب الطلاق، ويتم الطلاق بشكل عفوي، ويبدأ النزاع حول ملكية الشقة.",
+    "rating": 5.6,
+    "vote_count": 7,
+    "age_rating": "PG-13",
+    "year": "1985",
+    "release_date": "1985-01-07",
+    "genres": [
+      "كوميديا"
+    ],
+    "country": "مصر",
+    "language": "العربية",
+    "director": "عمر عبدالعزيز",
+    "cast": [
+      {
+        "name": "محمود عبدالعزيز",
+        "character": "سمير",
+        "profile_image": "https://image.tmdb.org/t/p/w185/2tTG533lGmSsybIVOR6lYkFQ3t5.jpg"
+      },
+      {
+        "name": "معالي زايد",
+        "character": "Karima",
+        "profile_image": "https://image.tmdb.org/t/p/w185/oAALG7p4ReXhOgtZQehCtYcfkR1.jpg"
+      },
+      {
+        "name": "فريدة سيف النصر",
+        "character": "نجفه",
+        "profile_image": "https://image.tmdb.org/t/p/w185/if6OaEDGIf1bX8Uau8v3ocLuqtC.jpg"
+      },
+      {
+        "name": "عبدالله فرغلي",
+        "character": "عبدالمقصود",
+        "profile_image": "https://image.tmdb.org/t/p/w185/gM8eNT5xncTTOk6lN8I86Hh4nOJ.jpg"
+      },
+      {
+        "name": "نعيمة الصغير",
+        "character": "نظلة",
+        "profile_image": "https://image.tmdb.org/t/p/w185/s1fVNL6G0eEcUlatHbdtBsdrnwF.jpg"
+      },
+      {
+        "name": "محمد الشويحي",
+        "character": "عم مغاوري",
+        "profile_image": "https://image.tmdb.org/t/p/w185/vs4dMyRsUv6Qhz44uXuAe0Gx1Do.jpg"
+      },
+      {
+        "name": "عثمان عبدالمنعم",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/gxdNJyLLiLEGcGX2U2dXO7JczSz.jpg"
+      },
+      {
+        "name": "جورج سيدهم",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/6saaUS66LzUs4hiIpmwNrO6wpq.jpg"
+      },
+      {
+        "name": "هانم محمد",
+        "character": null,
+        "profile_image": "https://image.tmdb.org/t/p/w185/3XHMHUQ5UsL6fhgsXFUOp8xKrL.jpg"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=Bmj75jtxuKg",
     "seasons_count": null,
     "episodes_count": null,
     "status": "Released",
